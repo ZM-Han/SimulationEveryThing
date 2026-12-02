@@ -1,0 +1,31 @@
+
+Brusselator ODE test problem:
+    initial conditions:  u0 = 1.2,  v0 = 3.1,  w0 = 3
+    problem parameters:  a = 1,  b = 3.5,  ep = 5e-06
+    reltol = 1.0e-06,  abstol = 1.0e-10
+
+        t           u           v           w
+   -------------------------------------------
+    0.000000    1.200000    3.100000    3.000000
+    1.000000    1.103964    3.013047    3.499981
+    2.000000    0.687991    3.521389    3.499988
+    3.000000    0.409463    4.277900    3.499993
+    4.000000    0.367940    4.941980    3.499994
+    5.000000    0.413875    5.510599    3.499993
+    6.000000    0.589265    5.855644    3.499990
+    7.000000    4.756395    0.735528    3.499917
+    8.000000    1.813423    1.575787    3.499969
+    9.000000    0.527867    2.807409    3.499991
+   10.000000    0.305625    3.657371    3.499995
+   -------------------------------------------
+
+Final Solver Statistics:
+   Internal solver steps = 146 (attempted = 183)
+   Total RHS evals:  Fe = 0,  Fi = 1525
+   Total linear solver setups = 184
+   Total RHS evals for setting up the linear system = 0
+   Total number of Jacobian evaluations = 119
+   Total number of Newton iterations = 2476
+   Total number of nonlinear solver convergence failures = 116
+   Total number of error test failures = 14
+   Total number of failed steps from solver failure = 23

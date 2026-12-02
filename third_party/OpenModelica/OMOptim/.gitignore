@@ -1,0 +1,6 @@
+OMOptim*/bin/
+OMOptim/omc_config.h
+OMOptim/Core/OMC/omc_communication.cpp
+OMOptim/Core/OMC/omc_communication.h
+OMOptim/Core/OMC/omc_config.h
+ParadisEO-2.0.1/build/

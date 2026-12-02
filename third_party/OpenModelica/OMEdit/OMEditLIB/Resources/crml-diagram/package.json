@@ -1,0 +1,23 @@
+{
+  "name": "crml-diagram-generator",
+  "version": "1.0.0",
+  "description": "Generates draw.io class-object diagrams from CRML files",
+  "type": "module",
+  "bin": {
+    "crml-diagram": "bin/crml-diagram.js"
+  },
+  "scripts": {
+    "generate": "node scripts/generate-parser.mjs",
+    "bundle": "node scripts/build-bundle.mjs",
+    "build": "npm run generate && npm run bundle",
+    "test": "node test/run.mjs"
+  },
+  "private": true,
+  "license": "SEE LICENSE IN OSMC-License.txt",
+  "dependencies": {
+    "antlr4": "4.13.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}

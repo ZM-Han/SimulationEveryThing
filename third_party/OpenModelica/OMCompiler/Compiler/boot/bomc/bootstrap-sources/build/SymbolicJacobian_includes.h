@@ -1,0 +1,50 @@
+#ifdef __cplusplus
+extern "C" {
+#endif
+#include "openmodelica.h"       // Defines OPENMODELICA_H_ for libraries to test if called from OpenModelica.
+#include "ModelicaUtilities.h"  // Make Modelica C util functions available for external includes.
+
+#include "Array.h"
+#include "AvlTreePathFunction.h"
+#include "BackendDAEOptimize.h"
+#include "BackendDAETransform.h"
+#include "BackendDAEUtil.h"
+#include "BackendDump.h"
+#include "BackendEquation.h"
+#include "BackendVarTransform.h"
+#include "BackendVariable.h"
+#include "BaseHashSet.h"
+#include "Ceval.h"
+#include "Coloring.h"
+#include "ComponentReference.h"
+#include "ComponentReferenceBasics.h"
+#include "Config.h"
+#include "DAEUtil.h"
+#include "Debug.h"
+#include "Differentiate.h"
+#include "DynamicOptimization.h"
+#include "ElementSource.h"
+#include "Error.h"
+#include "ExpandableArray.h"
+#include "Expression.h"
+#include "ExpressionBasics.h"
+#include "ExpressionSimplify.h"
+#include "FCore.h"
+#include "FGraph.h"
+#include "Flags.h"
+#include "FlagsUtil.h"
+#include "GCExt.h"
+#include "HashSet.h"
+#include "IndexReduction.h"
+#include "List.h"
+#include "StringUtil.h"
+#include "SymbolicJacobian.h"
+#include "System.h"
+#include "UnorderedMap.h"
+#include "UnorderedSet.h"
+#include "Util.h"
+#include "ValuesUtil.h"
+#include "Vector.h"
+#ifdef __cplusplus
+}
+#endif

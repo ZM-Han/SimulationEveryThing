@@ -1,0 +1,4626 @@
+#ifndef CodegenCFunctions__H
+#define CodegenCFunctions__H
+#include "meta/meta_modelica.h"
+#include "util/modelica.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <errno.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+extern struct record_description Absyn_Path_IDENT__desc;
+
+extern struct record_description ClassInf_State_RECORD__desc;
+
+extern struct record_description DAE_ComponentRef_CREF__IDENT__desc;
+
+extern struct record_description DAE_Exp_ICONST__desc;
+
+extern struct record_description DAE_Type_T__COMPLEX__desc;
+
+extern struct record_description DAE_VarKind_VARIABLE__desc;
+
+extern struct record_description DAE_VarParallelism_NON__PARALLEL__desc;
+
+extern struct record_description Flags_ConfigFlag_CONFIG__FLAG__desc;
+
+extern struct record_description Flags_DebugFlag_DEBUG__FLAG__desc;
+
+extern struct record_description Flags_FlagData_BOOL__FLAG__desc;
+
+extern struct record_description Flags_FlagVisibility_EXTERNAL__desc;
+
+extern struct record_description SimCodeFunction_Context_FUNCTION__CONTEXT__desc;
+
+extern struct record_description SimCodeFunction_Context_OTHER__CONTEXT__desc;
+
+extern struct record_description SimCodeFunction_Context_SIMULATION__CONTEXT__desc;
+
+extern struct record_description SimCodeFunction_Variable_VARIABLE__desc;
+
+extern struct record_description SourceInfo_SOURCEINFO__desc;
+
+extern struct record_description Tpl_BlockType_BT__INDENT__desc;
+
+extern struct record_description Tpl_IterOptions_ITER__OPTIONS__desc;
+
+extern struct record_description Tpl_StringToken_ST__LINE__desc;
+
+extern struct record_description Tpl_StringToken_ST__NEW__LINE__desc;
+
+extern struct record_description Tpl_StringToken_ST__STRING__desc;
+
+extern struct record_description Tpl_StringToken_ST__STRING__LIST__desc;
+
+extern struct record_description Tpl_Text_MEM__TEXT__desc;
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_typeCastContextInt(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_context, modelica_metatype _in_a_ty);
+#define boxptr_CodegenCFunctions_typeCastContextInt omc_CodegenCFunctions_typeCastContextInt
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_typeCastContextInt,2,0) {(void*) boxptr_CodegenCFunctions_typeCastContextInt,0}};
+#define boxvar_CodegenCFunctions_typeCastContextInt MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_typeCastContextInt)
+
+
+#define boxptr_CodegenCFunctions_fun__1442 omc_CodegenCFunctions_fun__1442
+
+
+#define boxptr_CodegenCFunctions_fun__1441 omc_CodegenCFunctions_fun__1441
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_typeCastContext(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_context, modelica_metatype _in_a_ty);
+#define boxptr_CodegenCFunctions_typeCastContext omc_CodegenCFunctions_typeCastContext
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_typeCastContext,2,0) {(void*) boxptr_CodegenCFunctions_typeCastContext,0}};
+#define boxvar_CodegenCFunctions_typeCastContext MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_typeCastContext)
+
+
+#define boxptr_CodegenCFunctions_fun__1439 omc_CodegenCFunctions_fun__1439
+
+
+#define boxptr_CodegenCFunctions_fun__1438 omc_CodegenCFunctions_fun__1438
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefAttributes(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr);
+#define boxptr_CodegenCFunctions_crefAttributes omc_CodegenCFunctions_crefAttributes
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefAttributes,2,0) {(void*) boxptr_CodegenCFunctions_crefAttributes,0}};
+#define boxvar_CodegenCFunctions_crefAttributes MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefAttributes)
+
+
+#define boxptr_CodegenCFunctions_fun__1436 omc_CodegenCFunctions_fun__1436
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_varAttributes(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var, modelica_metatype _a_sub, modelica_metatype *out_out_a_sub);
+#define boxptr_CodegenCFunctions_varAttributes omc_CodegenCFunctions_varAttributes
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varAttributes,2,0) {(void*) boxptr_CodegenCFunctions_varAttributes,0}};
+#define boxvar_CodegenCFunctions_varAttributes MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varAttributes)
+
+
+#define boxptr_CodegenCFunctions_fun__1433 omc_CodegenCFunctions_fun__1433
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefIndexWithComment(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr);
+#define boxptr_CodegenCFunctions_crefIndexWithComment omc_CodegenCFunctions_crefIndexWithComment
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefIndexWithComment,2,0) {(void*) boxptr_CodegenCFunctions_crefIndexWithComment,0}};
+#define boxvar_CodegenCFunctions_crefIndexWithComment MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefIndexWithComment)
+
+
+#define boxptr_CodegenCFunctions_fun__1430 omc_CodegenCFunctions_fun__1430
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_initializeStaticLSVars(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_vars, modelica_integer _a_index);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_initializeStaticLSVars(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_vars, modelica_metatype _a_index);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_initializeStaticLSVars,2,0) {(void*) boxptr_CodegenCFunctions_initializeStaticLSVars,0}};
+#define boxvar_CodegenCFunctions_initializeStaticLSVars MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_initializeStaticLSVars)
+
+
+#define boxptr_CodegenCFunctions_lm__1428 omc_CodegenCFunctions_lm__1428
+
+
+#define boxptr_CodegenCFunctions_lm__1427 omc_CodegenCFunctions_lm__1427
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_lsVarKind(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var);
+#define boxptr_CodegenCFunctions_lsVarKind omc_CodegenCFunctions_lsVarKind
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_lsVarKind,2,0) {(void*) boxptr_CodegenCFunctions_lsVarKind,0}};
+#define boxvar_CodegenCFunctions_lsVarKind MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_lsVarKind)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefVarDimension(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr);
+#define boxptr_CodegenCFunctions_crefVarDimension omc_CodegenCFunctions_crefVarDimension
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefVarDimension,2,0) {(void*) boxptr_CodegenCFunctions_crefVarDimension,0}};
+#define boxvar_CodegenCFunctions_crefVarDimension MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefVarDimension)
+
+
+#define boxptr_CodegenCFunctions_fun__1424 omc_CodegenCFunctions_fun__1424
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefVarInfo(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr);
+#define boxptr_CodegenCFunctions_crefVarInfo omc_CodegenCFunctions_crefVarInfo
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefVarInfo,2,0) {(void*) boxptr_CodegenCFunctions_crefVarInfo,0}};
+#define boxvar_CodegenCFunctions_crefVarInfo MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefVarInfo)
+
+
+#define boxptr_CodegenCFunctions_fun__1421 omc_CodegenCFunctions_fun__1421
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_varArrayName(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var);
+#define boxptr_CodegenCFunctions_varArrayName omc_CodegenCFunctions_varArrayName
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varArrayName,2,0) {(void*) boxptr_CodegenCFunctions_varArrayName,0}};
+#define boxvar_CodegenCFunctions_varArrayName MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varArrayName)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_startArrayElement(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_type, modelica_metatype _a_idx, modelica_metatype *out_out_a_type, modelica_metatype *out_out_a_idx);
+#define boxptr_CodegenCFunctions_startArrayElement omc_CodegenCFunctions_startArrayElement
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_startArrayElement,2,0) {(void*) boxptr_CodegenCFunctions_startArrayElement,0}};
+#define boxvar_CodegenCFunctions_startArrayElement MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_startArrayElement)
+
+
+#define boxptr_CodegenCFunctions_fun__1417 omc_CodegenCFunctions_fun__1417
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_startArrayScatter(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_type, modelica_metatype _a_arr, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_type, modelica_metatype *out_out_a_arr, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_startArrayScatter omc_CodegenCFunctions_startArrayScatter
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_startArrayScatter,2,0) {(void*) boxptr_CodegenCFunctions_startArrayScatter,0}};
+#define boxvar_CodegenCFunctions_startArrayScatter MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_startArrayScatter)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_startArrayGather(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_type, modelica_metatype _a_arr, modelica_metatype _a_ndims, modelica_metatype _a_dims, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_type, modelica_metatype *out_out_a_arr, modelica_metatype *out_out_a_ndims, modelica_metatype *out_out_a_dims, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_startArrayGather omc_CodegenCFunctions_startArrayGather
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_startArrayGather,2,0) {(void*) boxptr_CodegenCFunctions_startArrayGather,0}};
+#define boxvar_CodegenCFunctions_startArrayGather MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_startArrayGather)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_varArrayNameValues(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var, modelica_integer _a_ix, modelica_boolean _a_isPre, modelica_boolean _a_isStart, modelica_metatype _a_sub, modelica_metatype *out_out_a_sub);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_varArrayNameValues(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var, modelica_metatype _a_ix, modelica_metatype _a_isPre, modelica_metatype _a_isStart, modelica_metatype _a_sub, modelica_metatype *out_out_a_sub);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varArrayNameValues,2,0) {(void*) boxptr_CodegenCFunctions_varArrayNameValues,0}};
+#define boxvar_CodegenCFunctions_varArrayNameValues MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varArrayNameValues)
+
+
+#define boxptr_CodegenCFunctions_fun__1406 omc_CodegenCFunctions_fun__1406
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefShortType(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cr);
+#define boxptr_CodegenCFunctions_crefShortType omc_CodegenCFunctions_crefShortType
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefShortType,2,0) {(void*) boxptr_CodegenCFunctions_crefShortType,0}};
+#define boxvar_CodegenCFunctions_crefShortType MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefShortType)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeSubscriptExp(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeSubscriptExp omc_CodegenCFunctions_daeSubscriptExp
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeSubscriptExp,2,0) {(void*) boxptr_CodegenCFunctions_daeSubscriptExp,0}};
+#define boxvar_CodegenCFunctions_daeSubscriptExp MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeSubscriptExp)
+
+
+#define boxptr_CodegenCFunctions_fun__1397 omc_CodegenCFunctions_fun__1397
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeSubscript(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_sub, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeSubscript omc_CodegenCFunctions_daeSubscript
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeSubscript,2,0) {(void*) boxptr_CodegenCFunctions_daeSubscript,0}};
+#define boxvar_CodegenCFunctions_daeSubscript MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeSubscript)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpSharedLiteral(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp);
+#define boxptr_CodegenCFunctions_daeExpSharedLiteral omc_CodegenCFunctions_daeExpSharedLiteral
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpSharedLiteral,2,0) {(void*) boxptr_CodegenCFunctions_daeExpSharedLiteral,0}};
+#define boxvar_CodegenCFunctions_daeExpSharedLiteral MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpSharedLiteral)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpUnbox(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpUnbox omc_CodegenCFunctions_daeExpUnbox
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpUnbox,2,0) {(void*) boxptr_CodegenCFunctions_daeExpUnbox,0}};
+#define boxvar_CodegenCFunctions_daeExpUnbox MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpUnbox)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpBox(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpBox omc_CodegenCFunctions_daeExpBox
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpBox,2,0) {(void*) boxptr_CodegenCFunctions_daeExpBox,0}};
+#define boxvar_CodegenCFunctions_daeExpBox MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpBox)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_switchIndex(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_pattern, modelica_integer _in_a_extraArg);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_switchIndex(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_pattern, modelica_metatype _in_a_extraArg);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_switchIndex,2,0) {(void*) boxptr_CodegenCFunctions_switchIndex,0}};
+#define boxvar_CodegenCFunctions_switchIndex MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_switchIndex)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpMatchCases(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cases, modelica_metatype _a_tupleAssignExps, modelica_metatype _a_ty, modelica_metatype _a_ix, modelica_metatype _a_res, modelica_metatype _a_startIndexOutputs, modelica_metatype _a_prefix, modelica_metatype _a_startIndexInputs, modelica_metatype _a_inputs, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_integer _a_startTmpTickIndex, modelica_metatype *out_out_a_ix, modelica_metatype *out_out_a_res, modelica_metatype *out_out_a_startIndexOutputs, modelica_metatype *out_out_a_prefix, modelica_metatype *out_out_a_startIndexInputs, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_daeExpMatchCases(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cases, modelica_metatype _a_tupleAssignExps, modelica_metatype _a_ty, modelica_metatype _a_ix, modelica_metatype _a_res, modelica_metatype _a_startIndexOutputs, modelica_metatype _a_prefix, modelica_metatype _a_startIndexInputs, modelica_metatype _a_inputs, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype _a_startTmpTickIndex, modelica_metatype *out_out_a_ix, modelica_metatype *out_out_a_res, modelica_metatype *out_out_a_startIndexOutputs, modelica_metatype *out_out_a_prefix, modelica_metatype *out_out_a_startIndexInputs, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMatchCases,2,0) {(void*) boxptr_CodegenCFunctions_daeExpMatchCases,0}};
+#define boxvar_CodegenCFunctions_daeExpMatchCases MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMatchCases)
+
+
+#define boxptr_CodegenCFunctions_fun__1387 omc_CodegenCFunctions_fun__1387
+
+
+#define boxptr_CodegenCFunctions_fun__1384 omc_CodegenCFunctions_fun__1384
+
+
+#define boxptr_CodegenCFunctions_lm__1383 omc_CodegenCFunctions_lm__1383
+
+
+#define boxptr_CodegenCFunctions_fun__1382 omc_CodegenCFunctions_fun__1382
+
+
+#define boxptr_CodegenCFunctions_fun__1381 omc_CodegenCFunctions_fun__1381
+
+
+#define boxptr_CodegenCFunctions_fun__1380 omc_CodegenCFunctions_fun__1380
+
+
+#define boxptr_CodegenCFunctions_lm__1379 omc_CodegenCFunctions_lm__1379
+
+
+#define boxptr_CodegenCFunctions_lm__1378 omc_CodegenCFunctions_lm__1378
+
+
+#define boxptr_CodegenCFunctions_fun__1377 omc_CodegenCFunctions_fun__1377
+
+
+#define boxptr_CodegenCFunctions_lm__1376 omc_CodegenCFunctions_lm__1376
+
+
+#define boxptr_CodegenCFunctions_lm__1375 omc_CodegenCFunctions_lm__1375
+
+
+#define boxptr_CodegenCFunctions_fun__1374 omc_CodegenCFunctions_fun__1374
+
+
+#define boxptr_CodegenCFunctions_fun__1373 omc_CodegenCFunctions_fun__1373
+
+
+#define boxptr_CodegenCFunctions_fun__1371 omc_CodegenCFunctions_fun__1371
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpMatch2(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp, modelica_metatype _a_tupleAssignExps, modelica_metatype _a_res, modelica_metatype _a_startIndexOutputs, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_res, modelica_metatype *out_out_a_startIndexOutputs, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpMatch2 omc_CodegenCFunctions_daeExpMatch2
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMatch2,2,0) {(void*) boxptr_CodegenCFunctions_daeExpMatch2,0}};
+#define boxvar_CodegenCFunctions_daeExpMatch2 MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMatch2)
+
+
+#define boxptr_CodegenCFunctions_fun__1369 omc_CodegenCFunctions_fun__1369
+
+
+#define boxptr_CodegenCFunctions_fun__1368 omc_CodegenCFunctions_fun__1368
+
+
+#define boxptr_CodegenCFunctions_fun__1367 omc_CodegenCFunctions_fun__1367
+
+
+#define boxptr_CodegenCFunctions_fun__1366 omc_CodegenCFunctions_fun__1366
+
+
+#define boxptr_CodegenCFunctions_fun__1365 omc_CodegenCFunctions_fun__1365
+
+
+#define boxptr_CodegenCFunctions_fun__1364 omc_CodegenCFunctions_fun__1364
+
+
+#define boxptr_CodegenCFunctions_fun__1363 omc_CodegenCFunctions_fun__1363
+
+
+#define boxptr_CodegenCFunctions_lm__1362 omc_CodegenCFunctions_lm__1362
+
+
+#define boxptr_CodegenCFunctions_lm__1361 omc_CodegenCFunctions_lm__1361
+
+
+#define boxptr_CodegenCFunctions_fun__1360 omc_CodegenCFunctions_fun__1360
+
+
+#define boxptr_CodegenCFunctions_lm__1359 omc_CodegenCFunctions_lm__1359
+
+
+#define boxptr_CodegenCFunctions_lm__1358 omc_CodegenCFunctions_lm__1358
+
+
+#define boxptr_CodegenCFunctions_lm__1357 omc_CodegenCFunctions_lm__1357
+
+
+#define boxptr_CodegenCFunctions_fun__1356 omc_CodegenCFunctions_fun__1356
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpMatch(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpMatch omc_CodegenCFunctions_daeExpMatch
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMatch,2,0) {(void*) boxptr_CodegenCFunctions_daeExpMatch,0}};
+#define boxvar_CodegenCFunctions_daeExpMatch MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMatch)
+
+
+#define boxptr_CodegenCFunctions_fun__1354 omc_CodegenCFunctions_fun__1354
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpReduction(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpReduction omc_CodegenCFunctions_daeExpReduction
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpReduction,2,0) {(void*) boxptr_CodegenCFunctions_daeExpReduction,0}};
+#define boxvar_CodegenCFunctions_daeExpReduction MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpReduction)
+
+
+#define boxptr_CodegenCFunctions_fun__1352 omc_CodegenCFunctions_fun__1352
+
+
+#define boxptr_CodegenCFunctions_fun__1351 omc_CodegenCFunctions_fun__1351
+
+
+#define boxptr_CodegenCFunctions_fun__1350 omc_CodegenCFunctions_fun__1350
+
+
+#define boxptr_CodegenCFunctions_fun__1349 omc_CodegenCFunctions_fun__1349
+
+
+#define boxptr_CodegenCFunctions_fun__1348 omc_CodegenCFunctions_fun__1348
+
+
+#define boxptr_CodegenCFunctions_fun__1347 omc_CodegenCFunctions_fun__1347
+
+
+#define boxptr_CodegenCFunctions_fun__1346 omc_CodegenCFunctions_fun__1346
+
+
+#define boxptr_CodegenCFunctions_lm__1345 omc_CodegenCFunctions_lm__1345
+
+
+#define boxptr_CodegenCFunctions_fun__1344 omc_CodegenCFunctions_fun__1344
+
+
+#define boxptr_CodegenCFunctions_lm__1343 omc_CodegenCFunctions_lm__1343
+
+
+#define boxptr_CodegenCFunctions_fun__1342 omc_CodegenCFunctions_fun__1342
+
+
+#define boxptr_CodegenCFunctions_fun__1341 omc_CodegenCFunctions_fun__1341
+
+
+#define boxptr_CodegenCFunctions_lm__1339 omc_CodegenCFunctions_lm__1339
+
+
+#define boxptr_CodegenCFunctions_fun__1338 omc_CodegenCFunctions_fun__1338
+
+
+#define boxptr_CodegenCFunctions_fun__1337 omc_CodegenCFunctions_fun__1337
+
+
+#define boxptr_CodegenCFunctions_fun__1335 omc_CodegenCFunctions_fun__1335
+
+
+#define boxptr_CodegenCFunctions_fun__1329 omc_CodegenCFunctions_fun__1329
+
+
+#define boxptr_CodegenCFunctions_fun__1328 omc_CodegenCFunctions_fun__1328
+
+
+#define boxptr_CodegenCFunctions_fun__1327 omc_CodegenCFunctions_fun__1327
+
+
+#define boxptr_CodegenCFunctions_fun__1326 omc_CodegenCFunctions_fun__1326
+
+
+#define boxptr_CodegenCFunctions_fun__1325 omc_CodegenCFunctions_fun__1325
+
+
+#define boxptr_CodegenCFunctions_fun__1324 omc_CodegenCFunctions_fun__1324
+
+
+#define boxptr_CodegenCFunctions_fun__1323 omc_CodegenCFunctions_fun__1323
+
+
+#define boxptr_CodegenCFunctions_fun__1322 omc_CodegenCFunctions_fun__1322
+
+
+#define boxptr_CodegenCFunctions_fun__1321 omc_CodegenCFunctions_fun__1321
+
+
+#define boxptr_CodegenCFunctions_fun__1320 omc_CodegenCFunctions_fun__1320
+
+
+#define boxptr_CodegenCFunctions_fun__1319 omc_CodegenCFunctions_fun__1319
+
+
+#define boxptr_CodegenCFunctions_fun__1318 omc_CodegenCFunctions_fun__1318
+
+
+#define boxptr_CodegenCFunctions_fun__1317 omc_CodegenCFunctions_fun__1317
+
+
+#define boxptr_CodegenCFunctions_fun__1316 omc_CodegenCFunctions_fun__1316
+
+
+#define boxptr_CodegenCFunctions_fun__1315 omc_CodegenCFunctions_fun__1315
+
+
+#define boxptr_CodegenCFunctions_fun__1314 omc_CodegenCFunctions_fun__1314
+
+
+#define boxptr_CodegenCFunctions_fun__1313 omc_CodegenCFunctions_fun__1313
+
+
+#define boxptr_CodegenCFunctions_fun__1312 omc_CodegenCFunctions_fun__1312
+
+
+#define boxptr_CodegenCFunctions_fun__1310 omc_CodegenCFunctions_fun__1310
+
+
+#define boxptr_CodegenCFunctions_fun__1309 omc_CodegenCFunctions_fun__1309
+
+
+#define boxptr_CodegenCFunctions_fun__1308 omc_CodegenCFunctions_fun__1308
+
+
+#define boxptr_CodegenCFunctions_fun__1307 omc_CodegenCFunctions_fun__1307
+
+
+#define boxptr_CodegenCFunctions_fun__1306 omc_CodegenCFunctions_fun__1306
+
+
+#define boxptr_CodegenCFunctions_fun__1305 omc_CodegenCFunctions_fun__1305
+
+
+#define boxptr_CodegenCFunctions_fun__1304 omc_CodegenCFunctions_fun__1304
+
+
+#define boxptr_CodegenCFunctions_fun__1303 omc_CodegenCFunctions_fun__1303
+
+
+#define boxptr_CodegenCFunctions_fun__1302 omc_CodegenCFunctions_fun__1302
+
+
+#define boxptr_CodegenCFunctions_lm__1301 omc_CodegenCFunctions_lm__1301
+
+
+#define boxptr_CodegenCFunctions_fun__1300 omc_CodegenCFunctions_fun__1300
+
+
+#define boxptr_CodegenCFunctions_fun__1299 omc_CodegenCFunctions_fun__1299
+
+
+#define boxptr_CodegenCFunctions_fun__1298 omc_CodegenCFunctions_fun__1298
+
+
+#define boxptr_CodegenCFunctions_fun__1297 omc_CodegenCFunctions_fun__1297
+
+
+#define boxptr_CodegenCFunctions_fun__1296 omc_CodegenCFunctions_fun__1296
+
+
+#define boxptr_CodegenCFunctions_fun__1295 omc_CodegenCFunctions_fun__1295
+
+
+#define boxptr_CodegenCFunctions_fun__1294 omc_CodegenCFunctions_fun__1294
+
+
+#define boxptr_CodegenCFunctions_fun__1293 omc_CodegenCFunctions_fun__1293
+
+
+#define boxptr_CodegenCFunctions_fun__1292 omc_CodegenCFunctions_fun__1292
+
+
+#define boxptr_CodegenCFunctions_fun__1291 omc_CodegenCFunctions_fun__1291
+
+
+#define boxptr_CodegenCFunctions_fun__1290 omc_CodegenCFunctions_fun__1290
+
+
+#define boxptr_CodegenCFunctions_fun__1289 omc_CodegenCFunctions_fun__1289
+
+
+#define boxptr_CodegenCFunctions_fun__1288 omc_CodegenCFunctions_fun__1288
+
+
+#define boxptr_CodegenCFunctions_lm__1287 omc_CodegenCFunctions_lm__1287
+
+
+#define boxptr_CodegenCFunctions_fun__1286 omc_CodegenCFunctions_fun__1286
+
+
+#define boxptr_CodegenCFunctions_lm__1285 omc_CodegenCFunctions_lm__1285
+
+
+#define boxptr_CodegenCFunctions_fun__1284 omc_CodegenCFunctions_fun__1284
+
+
+#define boxptr_CodegenCFunctions_fun__1283 omc_CodegenCFunctions_fun__1283
+
+
+#define boxptr_CodegenCFunctions_lm__1281 omc_CodegenCFunctions_lm__1281
+
+
+#define boxptr_CodegenCFunctions_fun__1280 omc_CodegenCFunctions_fun__1280
+
+
+#define boxptr_CodegenCFunctions_fun__1279 omc_CodegenCFunctions_fun__1279
+
+
+#define boxptr_CodegenCFunctions_fun__1277 omc_CodegenCFunctions_fun__1277
+
+
+#define boxptr_CodegenCFunctions_fun__1271 omc_CodegenCFunctions_fun__1271
+
+
+#define boxptr_CodegenCFunctions_fun__1270 omc_CodegenCFunctions_fun__1270
+
+
+#define boxptr_CodegenCFunctions_fun__1269 omc_CodegenCFunctions_fun__1269
+
+
+#define boxptr_CodegenCFunctions_fun__1268 omc_CodegenCFunctions_fun__1268
+
+
+#define boxptr_CodegenCFunctions_fun__1267 omc_CodegenCFunctions_fun__1267
+
+
+#define boxptr_CodegenCFunctions_fun__1266 omc_CodegenCFunctions_fun__1266
+
+
+#define boxptr_CodegenCFunctions_fun__1265 omc_CodegenCFunctions_fun__1265
+
+
+#define boxptr_CodegenCFunctions_fun__1264 omc_CodegenCFunctions_fun__1264
+
+
+#define boxptr_CodegenCFunctions_fun__1263 omc_CodegenCFunctions_fun__1263
+
+
+#define boxptr_CodegenCFunctions_fun__1262 omc_CodegenCFunctions_fun__1262
+
+
+#define boxptr_CodegenCFunctions_fun__1261 omc_CodegenCFunctions_fun__1261
+
+
+#define boxptr_CodegenCFunctions_fun__1260 omc_CodegenCFunctions_fun__1260
+
+
+#define boxptr_CodegenCFunctions_fun__1259 omc_CodegenCFunctions_fun__1259
+
+
+#define boxptr_CodegenCFunctions_fun__1258 omc_CodegenCFunctions_fun__1258
+
+
+#define boxptr_CodegenCFunctions_fun__1257 omc_CodegenCFunctions_fun__1257
+
+
+#define boxptr_CodegenCFunctions_fun__1256 omc_CodegenCFunctions_fun__1256
+
+
+#define boxptr_CodegenCFunctions_fun__1255 omc_CodegenCFunctions_fun__1255
+
+
+#define boxptr_CodegenCFunctions_fun__1254 omc_CodegenCFunctions_fun__1254
+
+
+#define boxptr_CodegenCFunctions_fun__1252 omc_CodegenCFunctions_fun__1252
+
+
+#define boxptr_CodegenCFunctions_fun__1251 omc_CodegenCFunctions_fun__1251
+
+
+#define boxptr_CodegenCFunctions_fun__1250 omc_CodegenCFunctions_fun__1250
+
+
+#define boxptr_CodegenCFunctions_fun__1249 omc_CodegenCFunctions_fun__1249
+
+
+#define boxptr_CodegenCFunctions_fun__1248 omc_CodegenCFunctions_fun__1248
+
+
+#define boxptr_CodegenCFunctions_fun__1247 omc_CodegenCFunctions_fun__1247
+
+
+#define boxptr_CodegenCFunctions_fun__1246 omc_CodegenCFunctions_fun__1246
+
+
+#define boxptr_CodegenCFunctions_fun__1245 omc_CodegenCFunctions_fun__1245
+
+
+#define boxptr_CodegenCFunctions_fun__1244 omc_CodegenCFunctions_fun__1244
+
+
+#define boxptr_CodegenCFunctions_lm__1243 omc_CodegenCFunctions_lm__1243
+
+
+#define boxptr_CodegenCFunctions_fun__1242 omc_CodegenCFunctions_fun__1242
+
+
+#define boxptr_CodegenCFunctions_fun__1241 omc_CodegenCFunctions_fun__1241
+
+
+#define boxptr_CodegenCFunctions_fun__1240 omc_CodegenCFunctions_fun__1240
+
+
+#define boxptr_CodegenCFunctions_fun__1239 omc_CodegenCFunctions_fun__1239
+
+
+#define boxptr_CodegenCFunctions_fun__1238 omc_CodegenCFunctions_fun__1238
+
+
+#define boxptr_CodegenCFunctions_fun__1237 omc_CodegenCFunctions_fun__1237
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpSize(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpSize omc_CodegenCFunctions_daeExpSize
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpSize,2,0) {(void*) boxptr_CodegenCFunctions_daeExpSize,0}};
+#define boxvar_CodegenCFunctions_daeExpSize MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpSize)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCallPre(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCallPre omc_CodegenCFunctions_daeExpCallPre
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCallPre,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCallPre,0}};
+#define boxvar_CodegenCFunctions_daeExpCallPre MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCallPre)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpASubIndex(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpASubIndex omc_CodegenCFunctions_daeExpASubIndex
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpASubIndex,2,0) {(void*) boxptr_CodegenCFunctions_daeExpASubIndex,0}};
+#define boxvar_CodegenCFunctions_daeExpASubIndex MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpASubIndex)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeSubscriptASubIndex(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_sub, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeSubscriptASubIndex omc_CodegenCFunctions_daeSubscriptASubIndex
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeSubscriptASubIndex,2,0) {(void*) boxptr_CodegenCFunctions_daeSubscriptASubIndex,0}};
+#define boxvar_CodegenCFunctions_daeSubscriptASubIndex MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeSubscriptASubIndex)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpAsub(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_inExp, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpAsub omc_CodegenCFunctions_daeExpAsub
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpAsub,2,0) {(void*) boxptr_CodegenCFunctions_daeExpAsub,0}};
+#define boxvar_CodegenCFunctions_daeExpAsub MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpAsub)
+
+
+#define boxptr_CodegenCFunctions_fun__1231 omc_CodegenCFunctions_fun__1231
+
+
+#define boxptr_CodegenCFunctions_fun__1230 omc_CodegenCFunctions_fun__1230
+
+
+#define boxptr_CodegenCFunctions_fun__1229 omc_CodegenCFunctions_fun__1229
+
+
+#define boxptr_CodegenCFunctions_lm__1227 omc_CodegenCFunctions_lm__1227
+
+
+#define boxptr_CodegenCFunctions_lm__1226 omc_CodegenCFunctions_lm__1226
+
+
+#define boxptr_CodegenCFunctions_lm__1225 omc_CodegenCFunctions_lm__1225
+
+
+#define boxptr_CodegenCFunctions_fun__1224 omc_CodegenCFunctions_fun__1224
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpRsub(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_inExp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpRsub omc_CodegenCFunctions_daeExpRsub
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpRsub,2,0) {(void*) boxptr_CodegenCFunctions_daeExpRsub,0}};
+#define boxvar_CodegenCFunctions_daeExpRsub MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpRsub)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpTsub(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_inExp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpTsub omc_CodegenCFunctions_daeExpTsub
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpTsub,2,0) {(void*) boxptr_CodegenCFunctions_daeExpTsub,0}};
+#define boxvar_CodegenCFunctions_daeExpTsub MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpTsub)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCast(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCast omc_CodegenCFunctions_daeExpCast
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCast,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCast,0}};
+#define boxvar_CodegenCFunctions_daeExpCast MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCast)
+
+
+#define boxptr_CodegenCFunctions_fun__1217 omc_CodegenCFunctions_fun__1217
+
+
+#define boxptr_CodegenCFunctions_fun__1216 omc_CodegenCFunctions_fun__1216
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpRange(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpRange omc_CodegenCFunctions_daeExpRange
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpRange,2,0) {(void*) boxptr_CodegenCFunctions_daeExpRange,0}};
+#define boxvar_CodegenCFunctions_daeExpRange MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpRange)
+
+
+#define boxptr_CodegenCFunctions_fun__1213 omc_CodegenCFunctions_fun__1213
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpMatrixRow(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_row, modelica_string _a_arrayTypeStr, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpMatrixRow omc_CodegenCFunctions_daeExpMatrixRow
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMatrixRow,2,0) {(void*) boxptr_CodegenCFunctions_daeExpMatrixRow,0}};
+#define boxvar_CodegenCFunctions_daeExpMatrixRow MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMatrixRow)
+
+
+#define boxptr_CodegenCFunctions_lm__1211 omc_CodegenCFunctions_lm__1211
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpMatrix(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpMatrix omc_CodegenCFunctions_daeExpMatrix
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMatrix,2,0) {(void*) boxptr_CodegenCFunctions_daeExpMatrix,0}};
+#define boxvar_CodegenCFunctions_daeExpMatrix MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMatrix)
+
+
+#define boxptr_CodegenCFunctions_fun__1209 omc_CodegenCFunctions_fun__1209
+
+
+#define boxptr_CodegenCFunctions_lm__1208 omc_CodegenCFunctions_lm__1208
+
+
+#define boxptr_CodegenCFunctions_lm__1207 omc_CodegenCFunctions_lm__1207
+
+
+#define boxptr_CodegenCFunctions_lm__1205 omc_CodegenCFunctions_lm__1205
+
+
+#define boxptr_CodegenCFunctions_lm__1203 omc_CodegenCFunctions_lm__1203
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpArray(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpArray omc_CodegenCFunctions_daeExpArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpArray,2,0) {(void*) boxptr_CodegenCFunctions_daeExpArray,0}};
+#define boxvar_CodegenCFunctions_daeExpArray MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpArray)
+
+
+#define boxptr_CodegenCFunctions_fun__1200 omc_CodegenCFunctions_fun__1200
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpTailCall(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_es, modelica_metatype _in_a_vs, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_postExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_postExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpTailCall omc_CodegenCFunctions_daeExpTailCall
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpTailCall,2,0) {(void*) boxptr_CodegenCFunctions_daeExpTailCall,0}};
+#define boxvar_CodegenCFunctions_daeExpTailCall MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpTailCall)
+
+
+#define boxptr_CodegenCFunctions_fun__1192 omc_CodegenCFunctions_fun__1192
+
+
+#define boxptr_CodegenCFunctions_fun__1191 omc_CodegenCFunctions_fun__1191
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_generateTypeCastFromType(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty, modelica_boolean _a_isClosure);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_generateTypeCastFromType(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty, modelica_metatype _a_isClosure);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_generateTypeCastFromType,2,0) {(void*) boxptr_CodegenCFunctions_generateTypeCastFromType,0}};
+#define boxvar_CodegenCFunctions_generateTypeCastFromType MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_generateTypeCastFromType)
+
+
+#define boxptr_CodegenCFunctions_fun__1184 omc_CodegenCFunctions_fun__1184
+
+
+#define boxptr_CodegenCFunctions_lm__1183 omc_CodegenCFunctions_lm__1183
+
+
+#define boxptr_CodegenCFunctions_fun__1182 omc_CodegenCFunctions_fun__1182
+
+
+#define boxptr_CodegenCFunctions_lm__1181 omc_CodegenCFunctions_lm__1181
+
+
+#define boxptr_CodegenCFunctions_fun__1180 omc_CodegenCFunctions_fun__1180
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_generateTypeCast(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty, modelica_metatype _a_es, modelica_boolean _a_isClosure);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_generateTypeCast(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty, modelica_metatype _a_es, modelica_metatype _a_isClosure);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_generateTypeCast,2,0) {(void*) boxptr_CodegenCFunctions_generateTypeCast,0}};
+#define boxvar_CodegenCFunctions_generateTypeCast MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_generateTypeCast)
+
+
+#define boxptr_CodegenCFunctions_fun__1176 omc_CodegenCFunctions_fun__1176
+
+
+#define boxptr_CodegenCFunctions_lm__1175 omc_CodegenCFunctions_lm__1175
+
+
+#define boxptr_CodegenCFunctions_lm__1174 omc_CodegenCFunctions_lm__1174
+
+
+#define boxptr_CodegenCFunctions_fun__1173 omc_CodegenCFunctions_fun__1173
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionReferenceOutputTypes(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_ty);
+#define boxptr_CodegenCFunctions_functionReferenceOutputTypes omc_CodegenCFunctions_functionReferenceOutputTypes
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionReferenceOutputTypes,2,0) {(void*) boxptr_CodegenCFunctions_functionReferenceOutputTypes,0}};
+#define boxvar_CodegenCFunctions_functionReferenceOutputTypes MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionReferenceOutputTypes)
+
+
+#define boxptr_CodegenCFunctions_lm__1171 omc_CodegenCFunctions_lm__1171
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionReferenceReturnType(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_ty);
+#define boxptr_CodegenCFunctions_functionReferenceReturnType omc_CodegenCFunctions_functionReferenceReturnType
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionReferenceReturnType,2,0) {(void*) boxptr_CodegenCFunctions_functionReferenceReturnType,0}};
+#define boxvar_CodegenCFunctions_functionReferenceReturnType MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionReferenceReturnType)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_unboxedFunctionReferences(threadData_t *threadData, modelica_metatype _txt);
+#define boxptr_CodegenCFunctions_unboxedFunctionReferences omc_CodegenCFunctions_unboxedFunctionReferences
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_unboxedFunctionReferences,2,0) {(void*) boxptr_CodegenCFunctions_unboxedFunctionReferences,0}};
+#define boxvar_CodegenCFunctions_unboxedFunctionReferences MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_unboxedFunctionReferences)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCallFunctionReference(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_call, modelica_metatype _a_additionalOutputs, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_additionalOutputs, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCallFunctionReference omc_CodegenCFunctions_daeExpCallFunctionReference
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCallFunctionReference,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCallFunctionReference,0}};
+#define boxvar_CodegenCFunctions_daeExpCallFunctionReference MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCallFunctionReference)
+
+
+#define boxptr_CodegenCFunctions_fun__1166 omc_CodegenCFunctions_fun__1166
+
+
+#define boxptr_CodegenCFunctions_fun__1165 omc_CodegenCFunctions_fun__1165
+
+
+#define boxptr_CodegenCFunctions_lm__1164 omc_CodegenCFunctions_lm__1164
+
+
+#define boxptr_CodegenCFunctions_lm__1163 omc_CodegenCFunctions_lm__1163
+
+
+#define boxptr_CodegenCFunctions_fun__1162 omc_CodegenCFunctions_fun__1162
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcCallResult(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_callTxt, modelica_metatype _a_ty, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_callTxt, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_rcCallResult omc_CodegenCFunctions_rcCallResult
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcCallResult,2,0) {(void*) boxptr_CodegenCFunctions_rcCallResult,0}};
+#define boxvar_CodegenCFunctions_rcCallResult MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcCallResult)
+
+
+#define boxptr_CodegenCFunctions_fun__1160 omc_CodegenCFunctions_fun__1160
+
+
+#define boxptr_CodegenCFunctions_fun__1159 omc_CodegenCFunctions_fun__1159
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCallTuple(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_call, modelica_metatype _in_a_additionalOutputs, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_additionalOutputs, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCallTuple omc_CodegenCFunctions_daeExpCallTuple
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCallTuple,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCallTuple,0}};
+#define boxvar_CodegenCFunctions_daeExpCallTuple MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCallTuple)
+
+
+#define boxptr_CodegenCFunctions_lm__1155 omc_CodegenCFunctions_lm__1155
+
+
+#define boxptr_CodegenCFunctions_lm__1154 omc_CodegenCFunctions_lm__1154
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_callSpillAndCheck(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_res, modelica_metatype _a_ty, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_res, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_callSpillAndCheck omc_CodegenCFunctions_callSpillAndCheck
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_callSpillAndCheck,2,0) {(void*) boxptr_CodegenCFunctions_callSpillAndCheck,0}};
+#define boxvar_CodegenCFunctions_callSpillAndCheck MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_callSpillAndCheck)
+
+
+#define boxptr_CodegenCFunctions_fun__1152 omc_CodegenCFunctions_fun__1152
+
+
+#define boxptr_CodegenCFunctions_fun__1151 omc_CodegenCFunctions_fun__1151
+
+
+#define boxptr_CodegenCFunctions_fun__1150 omc_CodegenCFunctions_fun__1150
+
+
+#define boxptr_CodegenCFunctions_fun__1149 omc_CodegenCFunctions_fun__1149
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCall(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_call, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCall omc_CodegenCFunctions_daeExpCall
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCall,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCall,0}};
+#define boxvar_CodegenCFunctions_daeExpCall MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCall)
+
+
+#define boxptr_CodegenCFunctions_fun__1147 omc_CodegenCFunctions_fun__1147
+
+
+#define boxptr_CodegenCFunctions_fun__1144 omc_CodegenCFunctions_fun__1144
+
+
+#define boxptr_CodegenCFunctions_fun__1143 omc_CodegenCFunctions_fun__1143
+
+
+#define boxptr_CodegenCFunctions_fun__1137 omc_CodegenCFunctions_fun__1137
+
+
+#define boxptr_CodegenCFunctions_lm__1136 omc_CodegenCFunctions_lm__1136
+
+
+#define boxptr_CodegenCFunctions_fun__1135 omc_CodegenCFunctions_fun__1135
+
+
+#define boxptr_CodegenCFunctions_fun__1134 omc_CodegenCFunctions_fun__1134
+
+
+#define boxptr_CodegenCFunctions_fun__1133 omc_CodegenCFunctions_fun__1133
+
+
+#define boxptr_CodegenCFunctions_fun__1132 omc_CodegenCFunctions_fun__1132
+
+
+#define boxptr_CodegenCFunctions_fun__1131 omc_CodegenCFunctions_fun__1131
+
+
+#define boxptr_CodegenCFunctions_fun__1130 omc_CodegenCFunctions_fun__1130
+
+
+#define boxptr_CodegenCFunctions_fun__1128 omc_CodegenCFunctions_fun__1128
+
+
+#define boxptr_CodegenCFunctions_fun__1127 omc_CodegenCFunctions_fun__1127
+
+
+#define boxptr_CodegenCFunctions_fun__1126 omc_CodegenCFunctions_fun__1126
+
+
+#define boxptr_CodegenCFunctions_lm__1125 omc_CodegenCFunctions_lm__1125
+
+
+#define boxptr_CodegenCFunctions_lm__1124 omc_CodegenCFunctions_lm__1124
+
+
+#define boxptr_CodegenCFunctions_lm__1123 omc_CodegenCFunctions_lm__1123
+
+
+#define boxptr_CodegenCFunctions_lm__1121 omc_CodegenCFunctions_lm__1121
+
+
+#define boxptr_CodegenCFunctions_fun__1120 omc_CodegenCFunctions_fun__1120
+
+
+#define boxptr_CodegenCFunctions_fun__1118 omc_CodegenCFunctions_fun__1118
+
+
+#define boxptr_CodegenCFunctions_fun__1117 omc_CodegenCFunctions_fun__1117
+
+
+#define boxptr_CodegenCFunctions_fun__1116 omc_CodegenCFunctions_fun__1116
+
+
+#define boxptr_CodegenCFunctions_fun__1115 omc_CodegenCFunctions_fun__1115
+
+
+#define boxptr_CodegenCFunctions_fun__1114 omc_CodegenCFunctions_fun__1114
+
+
+#define boxptr_CodegenCFunctions_fun__1113 omc_CodegenCFunctions_fun__1113
+
+
+#define boxptr_CodegenCFunctions_fun__1112 omc_CodegenCFunctions_fun__1112
+
+
+#define boxptr_CodegenCFunctions_fun__1111 omc_CodegenCFunctions_fun__1111
+
+
+#define boxptr_CodegenCFunctions_fun__1110 omc_CodegenCFunctions_fun__1110
+
+
+#define boxptr_CodegenCFunctions_fun__1109 omc_CodegenCFunctions_fun__1109
+
+
+#define boxptr_CodegenCFunctions_fun__1108 omc_CodegenCFunctions_fun__1108
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpPartEvalFunctionBoxed(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpPartEvalFunctionBoxed omc_CodegenCFunctions_daeExpPartEvalFunctionBoxed
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpPartEvalFunctionBoxed,2,0) {(void*) boxptr_CodegenCFunctions_daeExpPartEvalFunctionBoxed,0}};
+#define boxvar_CodegenCFunctions_daeExpPartEvalFunctionBoxed MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpPartEvalFunctionBoxed)
+
+
+#define boxptr_CodegenCFunctions_lm__1103 omc_CodegenCFunctions_lm__1103
+
+
+#define boxptr_CodegenCFunctions_lm__1102 omc_CodegenCFunctions_lm__1102
+
+
+#define boxptr_CodegenCFunctions_lm__1101 omc_CodegenCFunctions_lm__1101
+
+
+#define boxptr_CodegenCFunctions_lm__1100 omc_CodegenCFunctions_lm__1100
+
+
+#define boxptr_CodegenCFunctions_lm__1099 omc_CodegenCFunctions_lm__1099
+
+
+#define boxptr_CodegenCFunctions_fun__1098 omc_CodegenCFunctions_fun__1098
+
+
+#define boxptr_CodegenCFunctions_lm__1095 omc_CodegenCFunctions_lm__1095
+
+
+#define boxptr_CodegenCFunctions_fun__1094 omc_CodegenCFunctions_fun__1094
+
+
+#define boxptr_CodegenCFunctions_fun__1093 omc_CodegenCFunctions_fun__1093
+
+
+#define boxptr_CodegenCFunctions_lm__1092 omc_CodegenCFunctions_lm__1092
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpClosure(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpClosure omc_CodegenCFunctions_daeExpClosure
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpClosure,2,0) {(void*) boxptr_CodegenCFunctions_daeExpClosure,0}};
+#define boxvar_CodegenCFunctions_daeExpClosure MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpClosure)
+
+
+#define boxptr_CodegenCFunctions_lm__1089 omc_CodegenCFunctions_lm__1089
+
+
+#define boxptr_CodegenCFunctions_lm__1088 omc_CodegenCFunctions_lm__1088
+
+
+#define boxptr_CodegenCFunctions_lm__1087 omc_CodegenCFunctions_lm__1087
+
+
+#define boxptr_CodegenCFunctions_lm__1084 omc_CodegenCFunctions_lm__1084
+
+
+#define boxptr_CodegenCFunctions_lm__1082 omc_CodegenCFunctions_lm__1082
+
+
+#define boxptr_CodegenCFunctions_lm__1081 omc_CodegenCFunctions_lm__1081
+
+
+#define boxptr_CodegenCFunctions_fun__1080 omc_CodegenCFunctions_fun__1080
+
+
+#define boxptr_CodegenCFunctions_lm__1079 omc_CodegenCFunctions_lm__1079
+
+
+#define boxptr_CodegenCFunctions_fun__1078 omc_CodegenCFunctions_fun__1078
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpPartEvalFunction(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpPartEvalFunction omc_CodegenCFunctions_daeExpPartEvalFunction
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpPartEvalFunction,2,0) {(void*) boxptr_CodegenCFunctions_daeExpPartEvalFunction,0}};
+#define boxvar_CodegenCFunctions_daeExpPartEvalFunction MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpPartEvalFunction)
+
+
+#define boxptr_CodegenCFunctions_fun__1076 omc_CodegenCFunctions_fun__1076
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpRecord(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_rec, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpRecord omc_CodegenCFunctions_daeExpRecord
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpRecord,2,0) {(void*) boxptr_CodegenCFunctions_daeExpRecord,0}};
+#define boxvar_CodegenCFunctions_daeExpRecord MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpRecord)
+
+
+#define boxptr_CodegenCFunctions_lm__1074 omc_CodegenCFunctions_lm__1074
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_resultVarAssignment(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_ty, modelica_metatype _in_a_lhs, modelica_metatype _in_a_rhs, modelica_metatype *out_out_a_lhs, modelica_metatype *out_out_a_rhs);
+#define boxptr_CodegenCFunctions_resultVarAssignment omc_CodegenCFunctions_resultVarAssignment
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_resultVarAssignment,2,0) {(void*) boxptr_CodegenCFunctions_resultVarAssignment,0}};
+#define boxvar_CodegenCFunctions_resultVarAssignment MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_resultVarAssignment)
+
+
+#define boxptr_CodegenCFunctions_lm__1072 omc_CodegenCFunctions_lm__1072
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_iteratedCrefStr(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cref);
+#define boxptr_CodegenCFunctions_iteratedCrefStr omc_CodegenCFunctions_iteratedCrefStr
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_iteratedCrefStr,2,0) {(void*) boxptr_CodegenCFunctions_iteratedCrefStr,0}};
+#define boxvar_CodegenCFunctions_iteratedCrefStr MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_iteratedCrefStr)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpIf(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpIf omc_CodegenCFunctions_daeExpIf
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpIf,2,0) {(void*) boxptr_CodegenCFunctions_daeExpIf,0}};
+#define boxvar_CodegenCFunctions_daeExpIf MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpIf)
+
+
+#define boxptr_CodegenCFunctions_fun__1069 omc_CodegenCFunctions_fun__1069
+
+
+#define boxptr_CodegenCFunctions_fun__1068 omc_CodegenCFunctions_fun__1068
+
+
+#define boxptr_CodegenCFunctions_fun__1067 omc_CodegenCFunctions_fun__1067
+
+
+#define boxptr_CodegenCFunctions_fun__1066 omc_CodegenCFunctions_fun__1066
+
+
+#define boxptr_CodegenCFunctions_fun__1065 omc_CodegenCFunctions_fun__1065
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpNominalTmp(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_tmp1, modelica_string _a_tmp2, modelica_metatype _a_exp1, modelica_metatype _a_exp2, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpNominalTmp omc_CodegenCFunctions_daeExpNominalTmp
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpNominalTmp,2,0) {(void*) boxptr_CodegenCFunctions_daeExpNominalTmp,0}};
+#define boxvar_CodegenCFunctions_daeExpNominalTmp MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpNominalTmp)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpRelationSim(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpRelationSim omc_CodegenCFunctions_daeExpRelationSim
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpRelationSim,2,0) {(void*) boxptr_CodegenCFunctions_daeExpRelationSim,0}};
+#define boxvar_CodegenCFunctions_daeExpRelationSim MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpRelationSim)
+
+
+#define boxptr_CodegenCFunctions_fun__1052 omc_CodegenCFunctions_fun__1052
+
+
+#define boxptr_CodegenCFunctions_fun__1044 omc_CodegenCFunctions_fun__1044
+
+
+#define boxptr_CodegenCFunctions_fun__1036 omc_CodegenCFunctions_fun__1036
+
+
+#define boxptr_CodegenCFunctions_fun__1028 omc_CodegenCFunctions_fun__1028
+
+
+#define boxptr_CodegenCFunctions_fun__1025 omc_CodegenCFunctions_fun__1025
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpRelation(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpRelation omc_CodegenCFunctions_daeExpRelation
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpRelation,2,0) {(void*) boxptr_CodegenCFunctions_daeExpRelation,0}};
+#define boxvar_CodegenCFunctions_daeExpRelation MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpRelation)
+
+
+#define boxptr_CodegenCFunctions_fun__1023 omc_CodegenCFunctions_fun__1023
+
+
+#define boxptr_CodegenCFunctions_fun__1022 omc_CodegenCFunctions_fun__1022
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpLunary(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpLunary omc_CodegenCFunctions_daeExpLunary
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpLunary,2,0) {(void*) boxptr_CodegenCFunctions_daeExpLunary,0}};
+#define boxvar_CodegenCFunctions_daeExpLunary MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpLunary)
+
+
+#define boxptr_CodegenCFunctions_fun__1020 omc_CodegenCFunctions_fun__1020
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpLbinary(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpLbinary omc_CodegenCFunctions_daeExpLbinary
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpLbinary,2,0) {(void*) boxptr_CodegenCFunctions_daeExpLbinary,0}};
+#define boxvar_CodegenCFunctions_daeExpLbinary MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpLbinary)
+
+
+#define boxptr_CodegenCFunctions_fun__1018 omc_CodegenCFunctions_fun__1018
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpUnary(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpUnary omc_CodegenCFunctions_daeExpUnary
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpUnary,2,0) {(void*) boxptr_CodegenCFunctions_daeExpUnary,0}};
+#define boxvar_CodegenCFunctions_daeExpUnary MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpUnary)
+
+
+#define boxptr_CodegenCFunctions_fun__1016 omc_CodegenCFunctions_fun__1016
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpBinary(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpBinary omc_CodegenCFunctions_daeExpBinary
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpBinary,2,0) {(void*) boxptr_CodegenCFunctions_daeExpBinary,0}};
+#define boxvar_CodegenCFunctions_daeExpBinary MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpBinary)
+
+
+#define boxptr_CodegenCFunctions_fun__1013 omc_CodegenCFunctions_fun__1013
+
+
+#define boxptr_CodegenCFunctions_fun__1012 omc_CodegenCFunctions_fun__1012
+
+
+#define boxptr_CodegenCFunctions_fun__1011 omc_CodegenCFunctions_fun__1011
+
+
+#define boxptr_CodegenCFunctions_fun__1010 omc_CodegenCFunctions_fun__1010
+
+
+#define boxptr_CodegenCFunctions_fun__1009 omc_CodegenCFunctions_fun__1009
+
+
+#define boxptr_CodegenCFunctions_fun__1008 omc_CodegenCFunctions_fun__1008
+
+
+#define boxptr_CodegenCFunctions_fun__1007 omc_CodegenCFunctions_fun__1007
+
+
+#define boxptr_CodegenCFunctions_fun__1006 omc_CodegenCFunctions_fun__1006
+
+
+#define boxptr_CodegenCFunctions_fun__1004 omc_CodegenCFunctions_fun__1004
+
+
+#define boxptr_CodegenCFunctions_fun__1002 omc_CodegenCFunctions_fun__1002
+
+
+#define boxptr_CodegenCFunctions_fun__1001 omc_CodegenCFunctions_fun__1001
+
+
+#define boxptr_CodegenCFunctions_fun__1000 omc_CodegenCFunctions_fun__1000
+
+
+#define boxptr_CodegenCFunctions_fun__999 omc_CodegenCFunctions_fun__999
+
+
+#define boxptr_CodegenCFunctions_fun__998 omc_CodegenCFunctions_fun__998
+
+
+#define boxptr_CodegenCFunctions_fun__996 omc_CodegenCFunctions_fun__996
+
+
+#define boxptr_CodegenCFunctions_fun__995 omc_CodegenCFunctions_fun__995
+
+
+#define boxptr_CodegenCFunctions_fun__994 omc_CodegenCFunctions_fun__994
+
+
+#define boxptr_CodegenCFunctions_fun__993 omc_CodegenCFunctions_fun__993
+
+
+#define boxptr_CodegenCFunctions_fun__992 omc_CodegenCFunctions_fun__992
+
+
+#define boxptr_CodegenCFunctions_fun__991 omc_CodegenCFunctions_fun__991
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpOperand(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp, modelica_metatype _a_expText, modelica_metatype _a_ty, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_expText, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_daeExpOperand omc_CodegenCFunctions_daeExpOperand
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpOperand,2,0) {(void*) boxptr_CodegenCFunctions_daeExpOperand,0}};
+#define boxvar_CodegenCFunctions_daeExpOperand MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpOperand)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCrefIndexSpec(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_subs, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCrefIndexSpec omc_CodegenCFunctions_daeExpCrefIndexSpec
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefIndexSpec,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCrefIndexSpec,0}};
+#define boxvar_CodegenCFunctions_daeExpCrefIndexSpec MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefIndexSpec)
+
+
+#define boxptr_CodegenCFunctions_lm__985 omc_CodegenCFunctions_lm__985
+
+
+#define boxptr_CodegenCFunctions_fun__984 omc_CodegenCFunctions_fun__984
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCrefLhsFunContextParModExpl(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_ecr, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCrefLhsFunContextParModExpl omc_CodegenCFunctions_daeExpCrefLhsFunContextParModExpl
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefLhsFunContextParModExpl,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCrefLhsFunContextParModExpl,0}};
+#define boxvar_CodegenCFunctions_daeExpCrefLhsFunContextParModExpl MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefLhsFunContextParModExpl)
+
+
+#define boxptr_CodegenCFunctions_lm__980 omc_CodegenCFunctions_lm__980
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCrefLhsFunContextNormal(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_ecr, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCrefLhsFunContextNormal omc_CodegenCFunctions_daeExpCrefLhsFunContextNormal
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefLhsFunContextNormal,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCrefLhsFunContextNormal,0}};
+#define boxvar_CodegenCFunctions_daeExpCrefLhsFunContextNormal MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefLhsFunContextNormal)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCrefLhsFunContext(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ecr, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCrefLhsFunContext omc_CodegenCFunctions_daeExpCrefLhsFunContext
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefLhsFunContext,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCrefLhsFunContext,0}};
+#define boxvar_CodegenCFunctions_daeExpCrefLhsFunContext MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefLhsFunContext)
+
+
+#define boxptr_CodegenCFunctions_fun__975 omc_CodegenCFunctions_fun__975
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_indexSubRecursive(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_dims, modelica_metatype _a_subs, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_indexSubRecursive omc_CodegenCFunctions_indexSubRecursive
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_indexSubRecursive,2,0) {(void*) boxptr_CodegenCFunctions_indexSubRecursive,0}};
+#define boxvar_CodegenCFunctions_indexSubRecursive MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_indexSubRecursive)
+
+
+#define boxptr_CodegenCFunctions_fun__973 omc_CodegenCFunctions_fun__973
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_indexSubs(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_dims, modelica_metatype _a_subs, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_indexSubs omc_CodegenCFunctions_indexSubs
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_indexSubs,2,0) {(void*) boxptr_CodegenCFunctions_indexSubs,0}};
+#define boxvar_CodegenCFunctions_indexSubs MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_indexSubs)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCrefLhsSimContext(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_ecr, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_boolean _in_a_isPre, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_daeExpCrefLhsSimContext(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_ecr, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype _in_a_isPre, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefLhsSimContext,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCrefLhsSimContext,0}};
+#define boxvar_CodegenCFunctions_daeExpCrefLhsSimContext MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefLhsSimContext)
+
+
+#define boxptr_CodegenCFunctions_lm__964 omc_CodegenCFunctions_lm__964
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCrefLhs(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_boolean _in_a_isPre, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_daeExpCrefLhs(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype _in_a_isPre, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefLhs,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCrefLhs,0}};
+#define boxvar_CodegenCFunctions_daeExpCrefLhs MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefLhs)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_arrayScalarRhs(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty, modelica_metatype _a_subs, modelica_string _a_arrName, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_arrayScalarRhs omc_CodegenCFunctions_arrayScalarRhs
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_arrayScalarRhs,2,0) {(void*) boxptr_CodegenCFunctions_arrayScalarRhs,0}};
+#define boxvar_CodegenCFunctions_arrayScalarRhs MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_arrayScalarRhs)
+
+
+#define boxptr_CodegenCFunctions_fun__960 omc_CodegenCFunctions_fun__960
+
+
+#define boxptr_CodegenCFunctions_fun__959 omc_CodegenCFunctions_fun__959
+
+
+#define boxptr_CodegenCFunctions_lm__957 omc_CodegenCFunctions_lm__957
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCrefRhsFunContextParallel(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ecr, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCrefRhsFunContextParallel omc_CodegenCFunctions_daeExpCrefRhsFunContextParallel
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefRhsFunContextParallel,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCrefRhsFunContextParallel,0}};
+#define boxvar_CodegenCFunctions_daeExpCrefRhsFunContextParallel MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefRhsFunContextParallel)
+
+
+#define boxptr_CodegenCFunctions_fun__955 omc_CodegenCFunctions_fun__955
+
+
+#define boxptr_CodegenCFunctions_lm__952 omc_CodegenCFunctions_lm__952
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCrefRhsFunContext(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ecr, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCrefRhsFunContext omc_CodegenCFunctions_daeExpCrefRhsFunContext
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefRhsFunContext,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCrefRhsFunContext,0}};
+#define boxvar_CodegenCFunctions_daeExpCrefRhsFunContext MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefRhsFunContext)
+
+
+#define boxptr_CodegenCFunctions_fun__950 omc_CodegenCFunctions_fun__950
+
+
+#define boxptr_CodegenCFunctions_fun__947 omc_CodegenCFunctions_fun__947
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCrefRhsArrayElems(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_string _a_type, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCrefRhsArrayElems omc_CodegenCFunctions_daeExpCrefRhsArrayElems
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefRhsArrayElems,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCrefRhsArrayElems,0}};
+#define boxvar_CodegenCFunctions_daeExpCrefRhsArrayElems MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefRhsArrayElems)
+
+
+#define boxptr_CodegenCFunctions_lm__945 omc_CodegenCFunctions_lm__945
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCrefRhsSimContext(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_ecr, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCrefRhsSimContext omc_CodegenCFunctions_daeExpCrefRhsSimContext
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefRhsSimContext,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCrefRhsSimContext,0}};
+#define boxvar_CodegenCFunctions_daeExpCrefRhsSimContext MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefRhsSimContext)
+
+
+#define boxptr_CodegenCFunctions_fun__940 omc_CodegenCFunctions_fun__940
+
+
+#define boxptr_CodegenCFunctions_lm__933 omc_CodegenCFunctions_lm__933
+
+
+#define boxptr_CodegenCFunctions_lm__931 omc_CodegenCFunctions_lm__931
+
+
+#define boxptr_CodegenCFunctions_lm__930 omc_CodegenCFunctions_lm__930
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_constVarOrDaeExp(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var, modelica_metatype _in_a_cr, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_constVarOrDaeExp omc_CodegenCFunctions_constVarOrDaeExp
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_constVarOrDaeExp,2,0) {(void*) boxptr_CodegenCFunctions_constVarOrDaeExp,0}};
+#define boxvar_CodegenCFunctions_constVarOrDaeExp MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_constVarOrDaeExp)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCrefRhs(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCrefRhs omc_CodegenCFunctions_daeExpCrefRhs
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefRhs,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCrefRhs,0}};
+#define boxvar_CodegenCFunctions_daeExpCrefRhs MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCrefRhs)
+
+
+#define boxptr_CodegenCFunctions_fun__927 omc_CodegenCFunctions_fun__927
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_generateThrow(threadData_t *threadData, modelica_metatype _txt);
+#define boxptr_CodegenCFunctions_generateThrow omc_CodegenCFunctions_generateThrow
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_generateThrow,2,0) {(void*) boxptr_CodegenCFunctions_generateThrow,0}};
+#define boxvar_CodegenCFunctions_generateThrow MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_generateThrow)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_subscriptToMStr(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_subscript);
+#define boxptr_CodegenCFunctions_subscriptToMStr omc_CodegenCFunctions_subscriptToMStr
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_subscriptToMStr,2,0) {(void*) boxptr_CodegenCFunctions_subscriptToMStr,0}};
+#define boxvar_CodegenCFunctions_subscriptToMStr MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_subscriptToMStr)
+
+
+#define boxptr_CodegenCFunctions_fun__923 omc_CodegenCFunctions_fun__923
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_subscriptsToMStr(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_subscripts);
+#define boxptr_CodegenCFunctions_subscriptsToMStr omc_CodegenCFunctions_subscriptsToMStr
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_subscriptsToMStr,2,0) {(void*) boxptr_CodegenCFunctions_subscriptsToMStr,0}};
+#define boxvar_CodegenCFunctions_subscriptsToMStr MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_subscriptsToMStr)
+
+
+#define boxptr_CodegenCFunctions_lm__921 omc_CodegenCFunctions_lm__921
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefToMStr(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cr);
+#define boxptr_CodegenCFunctions_crefToMStr omc_CodegenCFunctions_crefToMStr
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefToMStr,2,0) {(void*) boxptr_CodegenCFunctions_crefToMStr,0}};
+#define boxvar_CodegenCFunctions_crefToMStr MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefToMStr)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpMetaHelperBoxStart(threadData_t *threadData, modelica_metatype _txt, modelica_integer _a_numVariables);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_daeExpMetaHelperBoxStart(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_numVariables);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMetaHelperBoxStart,2,0) {(void*) boxptr_CodegenCFunctions_daeExpMetaHelperBoxStart,0}};
+#define boxvar_CodegenCFunctions_daeExpMetaHelperBoxStart MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMetaHelperBoxStart)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpMetarecordcall(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpMetarecordcall omc_CodegenCFunctions_daeExpMetarecordcall
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMetarecordcall,2,0) {(void*) boxptr_CodegenCFunctions_daeExpMetarecordcall,0}};
+#define boxvar_CodegenCFunctions_daeExpMetarecordcall MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMetarecordcall)
+
+
+#define boxptr_CodegenCFunctions_fun__916 omc_CodegenCFunctions_fun__916
+
+
+#define boxptr_CodegenCFunctions_lm__915 omc_CodegenCFunctions_lm__915
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpMetaOption(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpMetaOption omc_CodegenCFunctions_daeExpMetaOption
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMetaOption,2,0) {(void*) boxptr_CodegenCFunctions_daeExpMetaOption,0}};
+#define boxvar_CodegenCFunctions_daeExpMetaOption MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMetaOption)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpMetaTuple(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpMetaTuple omc_CodegenCFunctions_daeExpMetaTuple
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMetaTuple,2,0) {(void*) boxptr_CodegenCFunctions_daeExpMetaTuple,0}};
+#define boxvar_CodegenCFunctions_daeExpMetaTuple MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpMetaTuple)
+
+
+#define boxptr_CodegenCFunctions_fun__912 omc_CodegenCFunctions_fun__912
+
+
+#define boxptr_CodegenCFunctions_lm__911 omc_CodegenCFunctions_lm__911
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpTuple(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpTuple omc_CodegenCFunctions_daeExpTuple
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpTuple,2,0) {(void*) boxptr_CodegenCFunctions_daeExpTuple,0}};
+#define boxvar_CodegenCFunctions_daeExpTuple MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpTuple)
+
+
+#define boxptr_CodegenCFunctions_lm__909 omc_CodegenCFunctions_lm__909
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_tempDeclTuple(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_inType, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_tempDeclTuple omc_CodegenCFunctions_tempDeclTuple
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempDeclTuple,2,0) {(void*) boxptr_CodegenCFunctions_tempDeclTuple,0}};
+#define boxvar_CodegenCFunctions_tempDeclTuple MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempDeclTuple)
+
+
+#define boxptr_CodegenCFunctions_lm__907 omc_CodegenCFunctions_lm__907
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpCons(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpCons omc_CodegenCFunctions_daeExpCons
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCons,2,0) {(void*) boxptr_CodegenCFunctions_daeExpCons,0}};
+#define boxvar_CodegenCFunctions_daeExpCons MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpCons)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpListToCons(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_listItems, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpListToCons omc_CodegenCFunctions_daeExpListToCons
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpListToCons,2,0) {(void*) boxptr_CodegenCFunctions_daeExpListToCons,0}};
+#define boxvar_CodegenCFunctions_daeExpListToCons MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpListToCons)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpList(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpList omc_CodegenCFunctions_daeExpList
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpList,2,0) {(void*) boxptr_CodegenCFunctions_daeExpList,0}};
+#define boxvar_CodegenCFunctions_daeExpList MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpList)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpSconst(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_string, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_daeExpSconst omc_CodegenCFunctions_daeExpSconst
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpSconst,2,0) {(void*) boxptr_CodegenCFunctions_daeExpSconst,0}};
+#define boxvar_CodegenCFunctions_daeExpSconst MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpSconst)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExternalF77Exp(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExternalF77Exp omc_CodegenCFunctions_daeExternalF77Exp
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExternalF77Exp,2,0) {(void*) boxptr_CodegenCFunctions_daeExternalF77Exp,0}};
+#define boxvar_CodegenCFunctions_daeExternalF77Exp MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExternalF77Exp)
+
+
+#define boxptr_CodegenCFunctions_fun__900 omc_CodegenCFunctions_fun__900
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExternalCExp(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExternalCExp omc_CodegenCFunctions_daeExternalCExp
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExternalCExp,2,0) {(void*) boxptr_CodegenCFunctions_daeExternalCExp,0}};
+#define boxvar_CodegenCFunctions_daeExternalCExp MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExternalCExp)
+
+
+#define boxptr_CodegenCFunctions_fun__898 omc_CodegenCFunctions_fun__898
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpAsLValue(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExpAsLValue omc_CodegenCFunctions_daeExpAsLValue
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpAsLValue,2,0) {(void*) boxptr_CodegenCFunctions_daeExpAsLValue,0}};
+#define boxvar_CodegenCFunctions_daeExpAsLValue MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpAsLValue)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExpSimpleLiteral(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp);
+#define boxptr_CodegenCFunctions_daeExpSimpleLiteral omc_CodegenCFunctions_daeExpSimpleLiteral
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpSimpleLiteral,2,0) {(void*) boxptr_CodegenCFunctions_daeExpSimpleLiteral,0}};
+#define boxvar_CodegenCFunctions_daeExpSimpleLiteral MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExpSimpleLiteral)
+
+
+#define boxptr_CodegenCFunctions_fun__894 omc_CodegenCFunctions_fun__894
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_daeExp(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_daeExp omc_CodegenCFunctions_daeExp
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExp,2,0) {(void*) boxptr_CodegenCFunctions_daeExp,0}};
+#define boxvar_CodegenCFunctions_daeExp MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_daeExp)
+
+
+#define boxptr_CodegenCFunctions_fun__892 omc_CodegenCFunctions_fun__892
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_getTempDeclMatchOutputName(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_outputs, modelica_string _a_prefix, modelica_string _a_startIndex, modelica_integer _a_index);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_getTempDeclMatchOutputName(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_outputs, modelica_metatype _a_prefix, modelica_metatype _a_startIndex, modelica_metatype _a_index);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_getTempDeclMatchOutputName,2,0) {(void*) boxptr_CodegenCFunctions_getTempDeclMatchOutputName,0}};
+#define boxvar_CodegenCFunctions_getTempDeclMatchOutputName MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_getTempDeclMatchOutputName)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_tempDeclMatchOutput(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_string _a_prefix, modelica_string _a_startIndex, modelica_string _a_index, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_tempDeclMatchOutput omc_CodegenCFunctions_tempDeclMatchOutput
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempDeclMatchOutput,2,0) {(void*) boxptr_CodegenCFunctions_tempDeclMatchOutput,0}};
+#define boxvar_CodegenCFunctions_tempDeclMatchOutput MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempDeclMatchOutput)
+
+
+#define boxptr_CodegenCFunctions_fun__888 omc_CodegenCFunctions_fun__888
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_getTempDeclMatchInputName(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_startIndex, modelica_integer _a_index);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_getTempDeclMatchInputName(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_startIndex, modelica_metatype _a_index);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_getTempDeclMatchInputName,2,0) {(void*) boxptr_CodegenCFunctions_getTempDeclMatchInputName,0}};
+#define boxvar_CodegenCFunctions_getTempDeclMatchInputName MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_getTempDeclMatchInputName)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_tempDeclMatchInput(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_matchTy, modelica_string _a_ty, modelica_string _a_startIndex, modelica_string _a_index, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_tempDeclMatchInput omc_CodegenCFunctions_tempDeclMatchInput
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempDeclMatchInput,2,0) {(void*) boxptr_CodegenCFunctions_tempDeclMatchInput,0}};
+#define boxvar_CodegenCFunctions_tempDeclMatchInput MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempDeclMatchInput)
+
+
+#define boxptr_CodegenCFunctions_fun__885 omc_CodegenCFunctions_fun__885
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_tempDeclZero(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_tempDeclZero omc_CodegenCFunctions_tempDeclZero
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempDeclZero,2,0) {(void*) boxptr_CodegenCFunctions_tempDeclZero,0}};
+#define boxvar_CodegenCFunctions_tempDeclZero MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempDeclZero)
+
+
+#define boxptr_CodegenCFunctions_fun__883 omc_CodegenCFunctions_fun__883
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_tempDeclArray(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_metatype _a_len, modelica_metatype _a_elts, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_len, modelica_metatype *out_out_a_elts, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_tempDeclArray omc_CodegenCFunctions_tempDeclArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempDeclArray,2,0) {(void*) boxptr_CodegenCFunctions_tempDeclArray,0}};
+#define boxvar_CodegenCFunctions_tempDeclArray MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempDeclArray)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcZeroAssign(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_metatype _a_name, modelica_metatype *out_out_a_name);
+#define boxptr_CodegenCFunctions_rcZeroAssign omc_CodegenCFunctions_rcZeroAssign
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcZeroAssign,2,0) {(void*) boxptr_CodegenCFunctions_rcZeroAssign,0}};
+#define boxvar_CodegenCFunctions_rcZeroAssign MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcZeroAssign)
+
+
+#define boxptr_CodegenCFunctions_fun__880 omc_CodegenCFunctions_fun__880
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcZeroInit(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty);
+#define boxptr_CodegenCFunctions_rcZeroInit omc_CodegenCFunctions_rcZeroInit
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcZeroInit,2,0) {(void*) boxptr_CodegenCFunctions_rcZeroInit,0}};
+#define boxvar_CodegenCFunctions_rcZeroInit MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcZeroInit)
+
+
+#define boxptr_CodegenCFunctions_fun__878 omc_CodegenCFunctions_fun__878
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcSpillArray(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_metatype _a_call, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_call, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_rcSpillArray omc_CodegenCFunctions_rcSpillArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcSpillArray,2,0) {(void*) boxptr_CodegenCFunctions_rcSpillArray,0}};
+#define boxvar_CodegenCFunctions_rcSpillArray MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcSpillArray)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcReleaseBefore(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_metatype _a_name, modelica_metatype *out_out_a_name);
+#define boxptr_CodegenCFunctions_rcReleaseBefore omc_CodegenCFunctions_rcReleaseBefore
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcReleaseBefore,2,0) {(void*) boxptr_CodegenCFunctions_rcReleaseBefore,0}};
+#define boxvar_CodegenCFunctions_rcReleaseBefore MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcReleaseBefore)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcAssignRetain(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_metatype _a_lhs, modelica_metatype _a_rhs, modelica_metatype *out_out_a_lhs, modelica_metatype *out_out_a_rhs);
+#define boxptr_CodegenCFunctions_rcAssignRetain omc_CodegenCFunctions_rcAssignRetain
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcAssignRetain,2,0) {(void*) boxptr_CodegenCFunctions_rcAssignRetain,0}};
+#define boxvar_CodegenCFunctions_rcAssignRetain MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcAssignRetain)
+
+
+#define boxptr_CodegenCFunctions_fun__874 omc_CodegenCFunctions_fun__874
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcCallResultType(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_ty);
+#define boxptr_CodegenCFunctions_rcCallResultType omc_CodegenCFunctions_rcCallResultType
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcCallResultType,2,0) {(void*) boxptr_CodegenCFunctions_rcCallResultType,0}};
+#define boxvar_CodegenCFunctions_rcCallResultType MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcCallResultType)
+
+
+#define boxptr_CodegenCFunctions_fun__871 omc_CodegenCFunctions_fun__871
+
+
+#define boxptr_CodegenCFunctions_fun__870 omc_CodegenCFunctions_fun__870
+
+
+#define boxptr_CodegenCFunctions_fun__869 omc_CodegenCFunctions_fun__869
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_deviceCallResult(threadData_t *threadData, modelica_metatype _txt);
+#define boxptr_CodegenCFunctions_deviceCallResult omc_CodegenCFunctions_deviceCallResult
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_deviceCallResult,2,0) {(void*) boxptr_CodegenCFunctions_deviceCallResult,0}};
+#define boxvar_CodegenCFunctions_deviceCallResult MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_deviceCallResult)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcRetainOut(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var);
+#define boxptr_CodegenCFunctions_rcRetainOut omc_CodegenCFunctions_rcRetainOut
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcRetainOut,2,0) {(void*) boxptr_CodegenCFunctions_rcRetainOut,0}};
+#define boxvar_CodegenCFunctions_rcRetainOut MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcRetainOut)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcArrayRetain(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_metatype _a_name, modelica_metatype *out_out_a_name);
+#define boxptr_CodegenCFunctions_rcArrayRetain omc_CodegenCFunctions_rcArrayRetain
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcArrayRetain,2,0) {(void*) boxptr_CodegenCFunctions_rcArrayRetain,0}};
+#define boxvar_CodegenCFunctions_rcArrayRetain MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcArrayRetain)
+
+
+#define boxptr_CodegenCFunctions_fun__864 omc_CodegenCFunctions_fun__864
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcDisown(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_metatype _a_name, modelica_metatype *out_out_a_name);
+#define boxptr_CodegenCFunctions_rcDisown omc_CodegenCFunctions_rcDisown
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcDisown,2,0) {(void*) boxptr_CodegenCFunctions_rcDisown,0}};
+#define boxvar_CodegenCFunctions_rcDisown MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcDisown)
+
+
+#define boxptr_CodegenCFunctions_fun__862 omc_CodegenCFunctions_fun__862
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcRetain(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_metatype _a_name, modelica_metatype *out_out_a_name);
+#define boxptr_CodegenCFunctions_rcRetain omc_CodegenCFunctions_rcRetain
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcRetain,2,0) {(void*) boxptr_CodegenCFunctions_rcRetain,0}};
+#define boxvar_CodegenCFunctions_rcRetain MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcRetain)
+
+
+#define boxptr_CodegenCFunctions_fun__860 omc_CodegenCFunctions_fun__860
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcRelease(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_metatype _a_name, modelica_metatype *out_out_a_name);
+#define boxptr_CodegenCFunctions_rcRelease omc_CodegenCFunctions_rcRelease
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcRelease,2,0) {(void*) boxptr_CodegenCFunctions_rcRelease,0}};
+#define boxvar_CodegenCFunctions_rcRelease MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcRelease)
+
+
+#define boxptr_CodegenCFunctions_fun__858 omc_CodegenCFunctions_fun__858
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcKind(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty);
+#define boxptr_CodegenCFunctions_rcKind omc_CodegenCFunctions_rcKind
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcKind,2,0) {(void*) boxptr_CodegenCFunctions_rcKind,0}};
+#define boxvar_CodegenCFunctions_rcKind MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcKind)
+
+
+#define boxptr_CodegenCFunctions_fun__856 omc_CodegenCFunctions_fun__856
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_isRecordCType(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty);
+#define boxptr_CodegenCFunctions_isRecordCType omc_CodegenCFunctions_isRecordCType
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_isRecordCType,2,0) {(void*) boxptr_CodegenCFunctions_isRecordCType,0}};
+#define boxvar_CodegenCFunctions_isRecordCType MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_isRecordCType)
+
+
+#define boxptr_CodegenCFunctions_fun__846 omc_CodegenCFunctions_fun__846
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_rcKindCounted(threadData_t *threadData, modelica_metatype _in_txt, modelica_string _in_a_ty);
+#define boxptr_CodegenCFunctions_rcKindCounted omc_CodegenCFunctions_rcKindCounted
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcKindCounted,2,0) {(void*) boxptr_CodegenCFunctions_rcKindCounted,0}};
+#define boxvar_CodegenCFunctions_rcKindCounted MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_rcKindCounted)
+
+
+#define boxptr_CodegenCFunctions_fun__842 omc_CodegenCFunctions_fun__842
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_litArrayTag(threadData_t *threadData, modelica_metatype _txt, modelica_integer _a_nslots);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_litArrayTag(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_nslots);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litArrayTag,2,0) {(void*) boxptr_CodegenCFunctions_litArrayTag,0}};
+#define boxvar_CodegenCFunctions_litArrayTag MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litArrayTag)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_litRefReal(threadData_t *threadData, modelica_metatype _txt);
+#define boxptr_CodegenCFunctions_litRefReal omc_CodegenCFunctions_litRefReal
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litRefReal,2,0) {(void*) boxptr_CodegenCFunctions_litRefReal,0}};
+#define boxvar_CodegenCFunctions_litRefReal MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litRefReal)
+
+
+#define boxptr_CodegenCFunctions_fun__838 omc_CodegenCFunctions_fun__838
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_litDefReal(threadData_t *threadData, modelica_metatype _txt);
+#define boxptr_CodegenCFunctions_litDefReal omc_CodegenCFunctions_litDefReal
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litDefReal,2,0) {(void*) boxptr_CodegenCFunctions_litDefReal,0}};
+#define boxvar_CodegenCFunctions_litDefReal MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litDefReal)
+
+
+#define boxptr_CodegenCFunctions_fun__836 omc_CodegenCFunctions_fun__836
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_litRefBox(threadData_t *threadData, modelica_metatype _txt);
+#define boxptr_CodegenCFunctions_litRefBox omc_CodegenCFunctions_litRefBox
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litRefBox,2,0) {(void*) boxptr_CodegenCFunctions_litRefBox,0}};
+#define boxvar_CodegenCFunctions_litRefBox MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litRefBox)
+
+
+#define boxptr_CodegenCFunctions_fun__834 omc_CodegenCFunctions_fun__834
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_litDefBox(threadData_t *threadData, modelica_metatype _txt);
+#define boxptr_CodegenCFunctions_litDefBox omc_CodegenCFunctions_litDefBox
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litDefBox,2,0) {(void*) boxptr_CodegenCFunctions_litDefBox,0}};
+#define boxvar_CodegenCFunctions_litDefBox MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litDefBox)
+
+
+#define boxptr_CodegenCFunctions_fun__832 omc_CodegenCFunctions_fun__832
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_litRefString(threadData_t *threadData, modelica_metatype _txt);
+#define boxptr_CodegenCFunctions_litRefString omc_CodegenCFunctions_litRefString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litRefString,2,0) {(void*) boxptr_CodegenCFunctions_litRefString,0}};
+#define boxvar_CodegenCFunctions_litRefString MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litRefString)
+
+
+#define boxptr_CodegenCFunctions_fun__830 omc_CodegenCFunctions_fun__830
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_litDefString(threadData_t *threadData, modelica_metatype _txt);
+#define boxptr_CodegenCFunctions_litDefString omc_CodegenCFunctions_litDefString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litDefString,2,0) {(void*) boxptr_CodegenCFunctions_litDefString,0}};
+#define boxvar_CodegenCFunctions_litDefString MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_litDefString)
+
+
+#define boxptr_CodegenCFunctions_fun__828 omc_CodegenCFunctions_fun__828
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_errorCheck(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_context);
+#define boxptr_CodegenCFunctions_errorCheck omc_CodegenCFunctions_errorCheck
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_errorCheck,2,0) {(void*) boxptr_CodegenCFunctions_errorCheck,0}};
+#define boxvar_CodegenCFunctions_errorCheck MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_errorCheck)
+
+
+#define boxptr_CodegenCFunctions_fun__826 omc_CodegenCFunctions_fun__826
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_metaModelicaRuntime(threadData_t *threadData, modelica_metatype _txt);
+#define boxptr_CodegenCFunctions_metaModelicaRuntime omc_CodegenCFunctions_metaModelicaRuntime
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_metaModelicaRuntime,2,0) {(void*) boxptr_CodegenCFunctions_metaModelicaRuntime,0}};
+#define boxvar_CodegenCFunctions_metaModelicaRuntime MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_metaModelicaRuntime)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_tempDecl(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_tempDecl omc_CodegenCFunctions_tempDecl
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempDecl,2,0) {(void*) boxptr_CodegenCFunctions_tempDecl,0}};
+#define boxvar_CodegenCFunctions_tempDecl MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempDecl)
+
+
+#define boxptr_CodegenCFunctions_fun__821 omc_CodegenCFunctions_fun__821
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_endModelicaLine(threadData_t *threadData, modelica_metatype _txt);
+#define boxptr_CodegenCFunctions_endModelicaLine omc_CodegenCFunctions_endModelicaLine
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_endModelicaLine,2,0) {(void*) boxptr_CodegenCFunctions_endModelicaLine,0}};
+#define boxvar_CodegenCFunctions_endModelicaLine MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_endModelicaLine)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_modelicaLine(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_info);
+#define boxptr_CodegenCFunctions_modelicaLine omc_CodegenCFunctions_modelicaLine
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_modelicaLine,2,0) {(void*) boxptr_CodegenCFunctions_modelicaLine,0}};
+#define boxvar_CodegenCFunctions_modelicaLine MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_modelicaLine)
+
+
+#define boxptr_CodegenCFunctions_fun__815 omc_CodegenCFunctions_fun__815
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_addRootsTempArray(threadData_t *threadData, modelica_metatype _txt);
+#define boxptr_CodegenCFunctions_addRootsTempArray omc_CodegenCFunctions_addRootsTempArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_addRootsTempArray,2,0) {(void*) boxptr_CodegenCFunctions_addRootsTempArray,0}};
+#define boxvar_CodegenCFunctions_addRootsTempArray MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_addRootsTempArray)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefFunctionName(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cr);
+#define boxptr_CodegenCFunctions_crefFunctionName omc_CodegenCFunctions_crefFunctionName
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefFunctionName,2,0) {(void*) boxptr_CodegenCFunctions_crefFunctionName,0}};
+#define boxvar_CodegenCFunctions_crefFunctionName MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefFunctionName)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_arrayCrefStr(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cr);
+#define boxptr_CodegenCFunctions_arrayCrefStr omc_CodegenCFunctions_arrayCrefStr
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_arrayCrefStr,2,0) {(void*) boxptr_CodegenCFunctions_arrayCrefStr,0}};
+#define boxvar_CodegenCFunctions_arrayCrefStr MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_arrayCrefStr)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_contextArrayCref(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_context);
+#define boxptr_CodegenCFunctions_contextArrayCref omc_CodegenCFunctions_contextArrayCref
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_contextArrayCref,2,0) {(void*) boxptr_CodegenCFunctions_contextArrayCref,0}};
+#define boxvar_CodegenCFunctions_contextArrayCref MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_contextArrayCref)
+
+
+#define boxptr_CodegenCFunctions_fun__808 omc_CodegenCFunctions_fun__808
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefTypeNameOMSIC(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_type);
+#define boxptr_CodegenCFunctions_crefTypeNameOMSIC omc_CodegenCFunctions_crefTypeNameOMSIC
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefTypeNameOMSIC,2,0) {(void*) boxptr_CodegenCFunctions_crefTypeNameOMSIC,0}};
+#define boxvar_CodegenCFunctions_crefTypeNameOMSIC MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefTypeNameOMSIC)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefTypeOMSIC(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cr);
+#define boxptr_CodegenCFunctions_crefTypeOMSIC omc_CodegenCFunctions_crefTypeOMSIC
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefTypeOMSIC,2,0) {(void*) boxptr_CodegenCFunctions_crefTypeOMSIC,0}};
+#define boxvar_CodegenCFunctions_crefTypeOMSIC MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefTypeOMSIC)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefToIndex(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr);
+#define boxptr_CodegenCFunctions_crefToIndex omc_CodegenCFunctions_crefToIndex
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefToIndex,2,0) {(void*) boxptr_CodegenCFunctions_crefToIndex,0}};
+#define boxvar_CodegenCFunctions_crefToIndex MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefToIndex)
+
+
+#define boxptr_CodegenCFunctions_fun__804 omc_CodegenCFunctions_fun__804
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefToCStr(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cr, modelica_integer _in_a_ix, modelica_boolean _in_a_isPre, modelica_boolean _in_a_isStart, modelica_metatype _in_a_sub, modelica_metatype *out_out_a_sub);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_crefToCStr(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cr, modelica_metatype _in_a_ix, modelica_metatype _in_a_isPre, modelica_metatype _in_a_isStart, modelica_metatype _in_a_sub, modelica_metatype *out_out_a_sub);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefToCStr,2,0) {(void*) boxptr_CodegenCFunctions_crefToCStr,0}};
+#define boxvar_CodegenCFunctions_crefToCStr MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefToCStr)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefNonSimVar(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr);
+#define boxptr_CodegenCFunctions_crefNonSimVar omc_CodegenCFunctions_crefNonSimVar
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefNonSimVar,2,0) {(void*) boxptr_CodegenCFunctions_crefNonSimVar,0}};
+#define boxvar_CodegenCFunctions_crefNonSimVar MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefNonSimVar)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefDefine(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cr);
+#define boxptr_CodegenCFunctions_crefDefine omc_CodegenCFunctions_crefDefine
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefDefine,2,0) {(void*) boxptr_CodegenCFunctions_crefDefine,0}};
+#define boxvar_CodegenCFunctions_crefDefine MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefDefine)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefPre(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr);
+#define boxptr_CodegenCFunctions_crefPre omc_CodegenCFunctions_crefPre
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefPre,2,0) {(void*) boxptr_CodegenCFunctions_crefPre,0}};
+#define boxvar_CodegenCFunctions_crefPre MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefPre)
+
+
+#define boxptr_CodegenCFunctions_fun__795 omc_CodegenCFunctions_fun__795
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefOldSub(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cr, modelica_integer _in_a_ix, modelica_metatype _in_a_sub, modelica_metatype *out_out_a_sub);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_crefOldSub(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cr, modelica_metatype _in_a_ix, modelica_metatype _in_a_sub, modelica_metatype *out_out_a_sub);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefOldSub,2,0) {(void*) boxptr_CodegenCFunctions_crefOldSub,0}};
+#define boxvar_CodegenCFunctions_crefOldSub MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefOldSub)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefOld(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_integer _a_ix);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_crefOld(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_ix);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefOld,2,0) {(void*) boxptr_CodegenCFunctions_crefOld,0}};
+#define boxvar_CodegenCFunctions_crefOld MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefOld)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_cref(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cr, modelica_metatype _in_a_sub, modelica_metatype *out_out_a_sub);
+#define boxptr_CodegenCFunctions_cref omc_CodegenCFunctions_cref
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_cref,2,0) {(void*) boxptr_CodegenCFunctions_cref,0}};
+#define boxvar_CodegenCFunctions_cref MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_cref)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_contextIteratorName(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_name, modelica_metatype _a_context);
+#define boxptr_CodegenCFunctions_contextIteratorName omc_CodegenCFunctions_contextIteratorName
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_contextIteratorName,2,0) {(void*) boxptr_CodegenCFunctions_contextIteratorName,0}};
+#define boxvar_CodegenCFunctions_contextIteratorName MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_contextIteratorName)
+
+
+#define boxptr_CodegenCFunctions_fun__790 omc_CodegenCFunctions_fun__790
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_contextCrefIsPre(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_context, modelica_metatype _a_auxFunction, modelica_boolean _a_isPre, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_contextCrefIsPre(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_context, modelica_metatype _a_auxFunction, modelica_metatype _a_isPre, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_contextCrefIsPre,2,0) {(void*) boxptr_CodegenCFunctions_contextCrefIsPre,0}};
+#define boxvar_CodegenCFunctions_contextCrefIsPre MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_contextCrefIsPre)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_jacSparsityIndex(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_context);
+#define boxptr_CodegenCFunctions_jacSparsityIndex omc_CodegenCFunctions_jacSparsityIndex
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_jacSparsityIndex,2,0) {(void*) boxptr_CodegenCFunctions_jacSparsityIndex,0}};
+#define boxvar_CodegenCFunctions_jacSparsityIndex MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_jacSparsityIndex)
+
+
+#define boxptr_CodegenCFunctions_fun__786 omc_CodegenCFunctions_fun__786
+
+
+#define boxptr_CodegenCFunctions_fun__785 omc_CodegenCFunctions_fun__785
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_jacCrefs(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_context, modelica_integer _a_ix, modelica_metatype _a_sub, modelica_metatype *out_out_a_sub);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_jacCrefs(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_context, modelica_metatype _a_ix, modelica_metatype _a_sub, modelica_metatype *out_out_a_sub);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_jacCrefs,2,0) {(void*) boxptr_CodegenCFunctions_jacCrefs,0}};
+#define boxvar_CodegenCFunctions_jacCrefs MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_jacCrefs)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_contextCrefOld(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_context, modelica_metatype _a_auxFunction, modelica_integer _a_ix, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_contextCrefOld(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_context, modelica_metatype _a_auxFunction, modelica_metatype _a_ix, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_contextCrefOld,2,0) {(void*) boxptr_CodegenCFunctions_contextCrefOld,0}};
+#define boxvar_CodegenCFunctions_contextCrefOld MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_contextCrefOld)
+
+
+#define boxptr_CodegenCFunctions_fun__771 omc_CodegenCFunctions_fun__771
+
+
+#define boxptr_CodegenCFunctions_lm__770 omc_CodegenCFunctions_lm__770
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionContextCrefFirstIdentNoUnderscore(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_context, modelica_metatype _a_pref, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_pref, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_functionContextCrefFirstIdentNoUnderscore omc_CodegenCFunctions_functionContextCrefFirstIdentNoUnderscore
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionContextCrefFirstIdentNoUnderscore,2,0) {(void*) boxptr_CodegenCFunctions_functionContextCrefFirstIdentNoUnderscore,0}};
+#define boxvar_CodegenCFunctions_functionContextCrefFirstIdentNoUnderscore MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionContextCrefFirstIdentNoUnderscore)
+
+
+#define boxptr_CodegenCFunctions_fun__768 omc_CodegenCFunctions_fun__768
+
+
+#define boxptr_CodegenCFunctions_lm__767 omc_CodegenCFunctions_lm__767
+
+
+#define boxptr_CodegenCFunctions_lm__766 omc_CodegenCFunctions_lm__766
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionContextCref(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_context, modelica_metatype _a_pref, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_pref, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_functionContextCref omc_CodegenCFunctions_functionContextCref
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionContextCref,2,0) {(void*) boxptr_CodegenCFunctions_functionContextCref,0}};
+#define boxvar_CodegenCFunctions_functionContextCref MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionContextCref)
+
+
+#define boxptr_CodegenCFunctions_fun__764 omc_CodegenCFunctions_fun__764
+
+
+#define boxptr_CodegenCFunctions_lm__763 omc_CodegenCFunctions_lm__763
+
+
+#define boxptr_CodegenCFunctions_lm__762 omc_CodegenCFunctions_lm__762
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_stringConstLiteral(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_str, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_stringConstLiteral omc_CodegenCFunctions_stringConstLiteral
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_stringConstLiteral,2,0) {(void*) boxptr_CodegenCFunctions_stringConstLiteral,0}};
+#define boxvar_CodegenCFunctions_stringConstLiteral MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_stringConstLiteral)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_contextCref(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype _a_sub, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction, modelica_metatype *out_out_a_sub);
+#define boxptr_CodegenCFunctions_contextCref omc_CodegenCFunctions_contextCref
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_contextCref,2,0) {(void*) boxptr_CodegenCFunctions_contextCref,0}};
+#define boxvar_CodegenCFunctions_contextCref MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_contextCref)
+
+
+#define boxptr_CodegenCFunctions_fun__759 omc_CodegenCFunctions_fun__759
+
+
+#define boxptr_CodegenCFunctions_fun__758 omc_CodegenCFunctions_fun__758
+
+
+#define boxptr_CodegenCFunctions_fun__757 omc_CodegenCFunctions_fun__757
+
+
+#define boxptr_CodegenCFunctions_fun__756 omc_CodegenCFunctions_fun__756
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_contextCrefNoPrevExp(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr, modelica_metatype _a_context, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_contextCrefNoPrevExp omc_CodegenCFunctions_contextCrefNoPrevExp
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_contextCrefNoPrevExp,2,0) {(void*) boxptr_CodegenCFunctions_contextCrefNoPrevExp,0}};
+#define boxvar_CodegenCFunctions_contextCrefNoPrevExp MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_contextCrefNoPrevExp)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_assertCommonVar(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_condVar, modelica_metatype _a_msgVar, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_info, modelica_metatype *out_out_a_condVar, modelica_metatype *out_out_a_msgVar, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_assertCommonVar omc_CodegenCFunctions_assertCommonVar
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_assertCommonVar,2,0) {(void*) boxptr_CodegenCFunctions_assertCommonVar,0}};
+#define boxvar_CodegenCFunctions_assertCommonVar MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_assertCommonVar)
+
+
+#define boxptr_CodegenCFunctions_fun__753 omc_CodegenCFunctions_fun__753
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expToFormatString(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_expToFormatString omc_CodegenCFunctions_expToFormatString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expToFormatString,2,0) {(void*) boxptr_CodegenCFunctions_expToFormatString,0}};
+#define boxvar_CodegenCFunctions_expToFormatString MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expToFormatString)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_assertCommon(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_condition, modelica_metatype _a_messages, modelica_metatype _a_level, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype _a_info, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_assertCommon omc_CodegenCFunctions_assertCommon
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_assertCommon,2,0) {(void*) boxptr_CodegenCFunctions_assertCommon,0}};
+#define boxvar_CodegenCFunctions_assertCommon MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_assertCommon)
+
+
+#define boxptr_CodegenCFunctions_fun__750 omc_CodegenCFunctions_fun__750
+
+
+#define boxptr_CodegenCFunctions_fun__749 omc_CodegenCFunctions_fun__749
+
+
+#define boxptr_CodegenCFunctions_fun__748 omc_CodegenCFunctions_fun__748
+
+
+#define boxptr_CodegenCFunctions_fun__747 omc_CodegenCFunctions_fun__747
+
+
+#define boxptr_CodegenCFunctions_fun__746 omc_CodegenCFunctions_fun__746
+
+
+#define boxptr_CodegenCFunctions_fun__745 omc_CodegenCFunctions_fun__745
+
+
+#define boxptr_CodegenCFunctions_fun__744 omc_CodegenCFunctions_fun__744
+
+
+#define boxptr_CodegenCFunctions_lm__743 omc_CodegenCFunctions_lm__743
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_infoArgs(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_info);
+#define boxptr_CodegenCFunctions_infoArgs omc_CodegenCFunctions_infoArgs
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_infoArgs,2,0) {(void*) boxptr_CodegenCFunctions_infoArgs,0}};
+#define boxvar_CodegenCFunctions_infoArgs MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_infoArgs)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_patternMatch(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_pat, modelica_metatype _in_a_rhs, modelica_metatype _in_a_onPatternFail, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_assignments, modelica_metatype *out_out_a_rhs, modelica_metatype *out_out_a_onPatternFail, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_assignments);
+#define boxptr_CodegenCFunctions_patternMatch omc_CodegenCFunctions_patternMatch
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_patternMatch,2,0) {(void*) boxptr_CodegenCFunctions_patternMatch,0}};
+#define boxvar_CodegenCFunctions_patternMatch MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_patternMatch)
+
+
+#define boxptr_CodegenCFunctions_lm__739 omc_CodegenCFunctions_lm__739
+
+
+#define boxptr_CodegenCFunctions_lm__736 omc_CodegenCFunctions_lm__736
+
+
+#define boxptr_CodegenCFunctions_fun__735 omc_CodegenCFunctions_fun__735
+
+
+#define boxptr_CodegenCFunctions_lm__734 omc_CodegenCFunctions_lm__734
+
+
+#define boxptr_CodegenCFunctions_lm__732 omc_CodegenCFunctions_lm__732
+
+
+#define boxptr_CodegenCFunctions_fun__730 omc_CodegenCFunctions_fun__730
+
+
+#define boxptr_CodegenCFunctions_fun__729 omc_CodegenCFunctions_fun__729
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtAssignPattern(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtAssignPattern omc_CodegenCFunctions_algStmtAssignPattern
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssignPattern,2,0) {(void*) boxptr_CodegenCFunctions_algStmtAssignPattern,0}};
+#define boxvar_CodegenCFunctions_algStmtAssignPattern MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssignPattern)
+
+
+#define boxptr_CodegenCFunctions_fun__727 omc_CodegenCFunctions_fun__727
+
+
+#define boxptr_CodegenCFunctions_lm__726 omc_CodegenCFunctions_lm__726
+
+
+#define boxptr_CodegenCFunctions_fun__725 omc_CodegenCFunctions_fun__725
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_dimension(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_d, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_dimension omc_CodegenCFunctions_dimension
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_dimension,2,0) {(void*) boxptr_CodegenCFunctions_dimension,0}};
+#define boxvar_CodegenCFunctions_dimension MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_dimension)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expTypeFromOpFlag(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_op, modelica_integer _in_a_flag);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_expTypeFromOpFlag(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_op, modelica_metatype _in_a_flag);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFromOpFlag,2,0) {(void*) boxptr_CodegenCFunctions_expTypeFromOpFlag,0}};
+#define boxvar_CodegenCFunctions_expTypeFromOpFlag MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFromOpFlag)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expTypeFromExpFlag(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_integer _in_a_flag);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_expTypeFromExpFlag(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_exp, modelica_metatype _in_a_flag);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFromExpFlag,2,0) {(void*) boxptr_CodegenCFunctions_expTypeFromExpFlag,0}};
+#define boxvar_CodegenCFunctions_expTypeFromExpFlag MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFromExpFlag)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expTypeFlag(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty, modelica_integer _a_flag);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_expTypeFlag(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty, modelica_metatype _a_flag);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFlag,2,0) {(void*) boxptr_CodegenCFunctions_expTypeFlag,0}};
+#define boxvar_CodegenCFunctions_expTypeFlag MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFlag)
+
+
+#define boxptr_CodegenCFunctions_fun__703 omc_CodegenCFunctions_fun__703
+
+
+#define boxptr_CodegenCFunctions_fun__702 omc_CodegenCFunctions_fun__702
+
+
+#define boxptr_CodegenCFunctions_fun__701 omc_CodegenCFunctions_fun__701
+
+
+#define boxptr_CodegenCFunctions_fun__700 omc_CodegenCFunctions_fun__700
+
+
+#define boxptr_CodegenCFunctions_fun__699 omc_CodegenCFunctions_fun__699
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expTypeFromExpArrayIf(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp);
+#define boxptr_CodegenCFunctions_expTypeFromExpArrayIf omc_CodegenCFunctions_expTypeFromExpArrayIf
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFromExpArrayIf,2,0) {(void*) boxptr_CodegenCFunctions_expTypeFromExpArrayIf,0}};
+#define boxvar_CodegenCFunctions_expTypeFromExpArrayIf MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFromExpArrayIf)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expTypeFromExpArray(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp);
+#define boxptr_CodegenCFunctions_expTypeFromExpArray omc_CodegenCFunctions_expTypeFromExpArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFromExpArray,2,0) {(void*) boxptr_CodegenCFunctions_expTypeFromExpArray,0}};
+#define boxvar_CodegenCFunctions_expTypeFromExpArray MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFromExpArray)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expTypeFromExpModelica(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp);
+#define boxptr_CodegenCFunctions_expTypeFromExpModelica omc_CodegenCFunctions_expTypeFromExpModelica
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFromExpModelica,2,0) {(void*) boxptr_CodegenCFunctions_expTypeFromExpModelica,0}};
+#define boxvar_CodegenCFunctions_expTypeFromExpModelica MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFromExpModelica)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expTypeFromExpShort(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp);
+#define boxptr_CodegenCFunctions_expTypeFromExpShort omc_CodegenCFunctions_expTypeFromExpShort
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFromExpShort,2,0) {(void*) boxptr_CodegenCFunctions_expTypeFromExpShort,0}};
+#define boxvar_CodegenCFunctions_expTypeFromExpShort MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeFromExpShort)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expTypeArrayIf(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty);
+#define boxptr_CodegenCFunctions_expTypeArrayIf omc_CodegenCFunctions_expTypeArrayIf
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeArrayIf,2,0) {(void*) boxptr_CodegenCFunctions_expTypeArrayIf,0}};
+#define boxvar_CodegenCFunctions_expTypeArrayIf MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeArrayIf)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expTypeArray(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty);
+#define boxptr_CodegenCFunctions_expTypeArray omc_CodegenCFunctions_expTypeArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeArray,2,0) {(void*) boxptr_CodegenCFunctions_expTypeArray,0}};
+#define boxvar_CodegenCFunctions_expTypeArray MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeArray)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expTypeModelica(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty);
+#define boxptr_CodegenCFunctions_expTypeModelica omc_CodegenCFunctions_expTypeModelica
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeModelica,2,0) {(void*) boxptr_CodegenCFunctions_expTypeModelica,0}};
+#define boxvar_CodegenCFunctions_expTypeModelica MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeModelica)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expType(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty, modelica_boolean _a_array);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_expType(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty, modelica_metatype _a_array);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expType,2,0) {(void*) boxptr_CodegenCFunctions_expType,0}};
+#define boxvar_CodegenCFunctions_expType MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expType)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_mmcTypeShort(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_type);
+#define boxptr_CodegenCFunctions_mmcTypeShort omc_CodegenCFunctions_mmcTypeShort
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_mmcTypeShort,2,0) {(void*) boxptr_CodegenCFunctions_mmcTypeShort,0}};
+#define boxvar_CodegenCFunctions_mmcTypeShort MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_mmcTypeShort)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expTypeShort(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_type);
+#define boxptr_CodegenCFunctions_expTypeShort omc_CodegenCFunctions_expTypeShort
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeShort,2,0) {(void*) boxptr_CodegenCFunctions_expTypeShort,0}};
+#define boxvar_CodegenCFunctions_expTypeShort MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeShort)
+
+
+#define boxptr_CodegenCFunctions_fun__687 omc_CodegenCFunctions_fun__687
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_unsafeSubs(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_subs);
+#define boxptr_CodegenCFunctions_unsafeSubs omc_CodegenCFunctions_unsafeSubs
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_unsafeSubs,2,0) {(void*) boxptr_CodegenCFunctions_unsafeSubs,0}};
+#define boxvar_CodegenCFunctions_unsafeSubs MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_unsafeSubs)
+
+
+#define boxptr_CodegenCFunctions_lm__685 omc_CodegenCFunctions_lm__685
+
+
+#define boxptr_CodegenCFunctions_fun__684 omc_CodegenCFunctions_fun__684
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_arrayGetSuffix(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_arrayType, modelica_metatype _in_a_subs);
+#define boxptr_CodegenCFunctions_arrayGetSuffix omc_CodegenCFunctions_arrayGetSuffix
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_arrayGetSuffix,2,0) {(void*) boxptr_CodegenCFunctions_arrayGetSuffix,0}};
+#define boxvar_CodegenCFunctions_arrayGetSuffix MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_arrayGetSuffix)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_expTypeRW(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_type);
+#define boxptr_CodegenCFunctions_expTypeRW omc_CodegenCFunctions_expTypeRW
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeRW,2,0) {(void*) boxptr_CodegenCFunctions_expTypeRW,0}};
+#define boxvar_CodegenCFunctions_expTypeRW MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_expTypeRW)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefToOMSICStr(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cref, modelica_metatype _in_a_hashTable);
+#define boxptr_CodegenCFunctions_crefToOMSICStr omc_CodegenCFunctions_crefToOMSICStr
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefToOMSICStr,2,0) {(void*) boxptr_CodegenCFunctions_crefToOMSICStr,0}};
+#define boxvar_CodegenCFunctions_crefToOMSICStr MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefToOMSICStr)
+
+
+#define boxptr_CodegenCFunctions_fun__677 omc_CodegenCFunctions_fun__677
+
+
+#define boxptr_CodegenCFunctions_fun__676 omc_CodegenCFunctions_fun__676
+
+
+#define boxptr_CodegenCFunctions_fun__675 omc_CodegenCFunctions_fun__675
+
+
+#define boxptr_CodegenCFunctions_fun__674 omc_CodegenCFunctions_fun__674
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_crefOMSI(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_cref, modelica_metatype _in_a_context);
+#define boxptr_CodegenCFunctions_crefOMSI omc_CodegenCFunctions_crefOMSI
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefOMSI,2,0) {(void*) boxptr_CodegenCFunctions_crefOMSI,0}};
+#define boxvar_CodegenCFunctions_crefOMSI MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_crefOMSI)
+
+
+#define boxptr_CodegenCFunctions_fun__672 omc_CodegenCFunctions_fun__672
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_retVarType(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var);
+#define boxptr_CodegenCFunctions_retVarType omc_CodegenCFunctions_retVarType
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_retVarType,2,0) {(void*) boxptr_CodegenCFunctions_retVarType,0}};
+#define boxvar_CodegenCFunctions_retVarType MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_retVarType)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_varTypeBoxed(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var);
+#define boxptr_CodegenCFunctions_varTypeBoxed omc_CodegenCFunctions_varTypeBoxed
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varTypeBoxed,2,0) {(void*) boxptr_CodegenCFunctions_varTypeBoxed,0}};
+#define boxvar_CodegenCFunctions_varTypeBoxed MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varTypeBoxed)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_varType(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var);
+#define boxptr_CodegenCFunctions_varType omc_CodegenCFunctions_varType
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varType,2,0) {(void*) boxptr_CodegenCFunctions_varType,0}};
+#define boxvar_CodegenCFunctions_varType MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varType)
+
+
+#define boxptr_CodegenCFunctions_fun__668 omc_CodegenCFunctions_fun__668
+
+
+#define boxptr_CodegenCFunctions_fun__667 omc_CodegenCFunctions_fun__667
+
+
+#define boxptr_CodegenCFunctions_fun__666 omc_CodegenCFunctions_fun__666
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_literalExpConstArrayVal(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_lit);
+#define boxptr_CodegenCFunctions_literalExpConstArrayVal omc_CodegenCFunctions_literalExpConstArrayVal
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_literalExpConstArrayVal,2,0) {(void*) boxptr_CodegenCFunctions_literalExpConstArrayVal,0}};
+#define boxvar_CodegenCFunctions_literalExpConstArrayVal MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_literalExpConstArrayVal)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_literalExpConstBoxedValPreLit(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_lit, modelica_metatype _in_a_index, modelica_metatype *out_out_a_index);
+#define boxptr_CodegenCFunctions_literalExpConstBoxedValPreLit omc_CodegenCFunctions_literalExpConstBoxedValPreLit
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_literalExpConstBoxedValPreLit,2,0) {(void*) boxptr_CodegenCFunctions_literalExpConstBoxedValPreLit,0}};
+#define boxvar_CodegenCFunctions_literalExpConstBoxedValPreLit MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_literalExpConstBoxedValPreLit)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_literalExpConstBoxedVal(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_lit, modelica_metatype _a_index, modelica_metatype *out_out_a_index);
+#define boxptr_CodegenCFunctions_literalExpConstBoxedVal omc_CodegenCFunctions_literalExpConstBoxedVal
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_literalExpConstBoxedVal,2,0) {(void*) boxptr_CodegenCFunctions_literalExpConstBoxedVal,0}};
+#define boxvar_CodegenCFunctions_literalExpConstBoxedVal MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_literalExpConstBoxedVal)
+
+
+#define boxptr_CodegenCFunctions_fun__662 omc_CodegenCFunctions_fun__662
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_literalExpConst(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_lit, modelica_integer _a_litindex);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_literalExpConst(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_lit, modelica_metatype _a_litindex);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_literalExpConst,2,0) {(void*) boxptr_CodegenCFunctions_literalExpConst,0}};
+#define boxvar_CodegenCFunctions_literalExpConst MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_literalExpConst)
+
+
+#define boxptr_CodegenCFunctions_lm__651 omc_CodegenCFunctions_lm__651
+
+
+#define boxptr_CodegenCFunctions_fun__649 omc_CodegenCFunctions_fun__649
+
+
+#define boxptr_CodegenCFunctions_lm__648 omc_CodegenCFunctions_lm__648
+
+
+#define boxptr_CodegenCFunctions_lm__647 omc_CodegenCFunctions_lm__647
+
+
+#define boxptr_CodegenCFunctions_fun__646 omc_CodegenCFunctions_fun__646
+
+
+#define boxptr_CodegenCFunctions_lm__645 omc_CodegenCFunctions_lm__645
+
+
+#define boxptr_CodegenCFunctions_lm__644 omc_CodegenCFunctions_lm__644
+
+
+#define boxptr_CodegenCFunctions_lm__643 omc_CodegenCFunctions_lm__643
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordsFile(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_filePrefix, modelica_metatype _a_recordDecls, modelica_boolean _a_isSimulation);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_recordsFile(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_filePrefix, modelica_metatype _a_recordDecls, modelica_metatype _a_isSimulation);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordsFile,2,0) {(void*) boxptr_CodegenCFunctions_recordsFile,0}};
+#define boxvar_CodegenCFunctions_recordsFile MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordsFile)
+
+
+#define boxptr_CodegenCFunctions_lm__641 omc_CodegenCFunctions_lm__641
+
+
+#define boxptr_CodegenCFunctions_fun__640 omc_CodegenCFunctions_fun__640
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionsParModelicaKernelsFile(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_filePrefix, modelica_metatype _a_mainFunction, modelica_metatype _a_functions);
+#define boxptr_CodegenCFunctions_functionsParModelicaKernelsFile omc_CodegenCFunctions_functionsParModelicaKernelsFile
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionsParModelicaKernelsFile,2,0) {(void*) boxptr_CodegenCFunctions_functionsParModelicaKernelsFile,0}};
+#define boxvar_CodegenCFunctions_functionsParModelicaKernelsFile MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionsParModelicaKernelsFile)
+
+
+#define boxptr_CodegenCFunctions_fun__637 omc_CodegenCFunctions_fun__637
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_elseExpr(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_else__, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_elseExpr omc_CodegenCFunctions_elseExpr
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_elseExpr,2,0) {(void*) boxptr_CodegenCFunctions_elseExpr,0}};
+#define boxvar_CodegenCFunctions_elseExpr MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_elseExpr)
+
+
+#define boxptr_CodegenCFunctions_lm__635 omc_CodegenCFunctions_lm__635
+
+
+#define boxptr_CodegenCFunctions_lm__634 omc_CodegenCFunctions_lm__634
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtReinit(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtReinit omc_CodegenCFunctions_algStmtReinit
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtReinit,2,0) {(void*) boxptr_CodegenCFunctions_algStmtReinit,0}};
+#define boxvar_CodegenCFunctions_algStmtReinit MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtReinit)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStatementWhenElse(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_stmt, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStatementWhenElse omc_CodegenCFunctions_algStatementWhenElse
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStatementWhenElse,2,0) {(void*) boxptr_CodegenCFunctions_algStatementWhenElse,0}};
+#define boxvar_CodegenCFunctions_algStatementWhenElse MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStatementWhenElse)
+
+
+#define boxptr_CodegenCFunctions_fun__631 omc_CodegenCFunctions_fun__631
+
+
+#define boxptr_CodegenCFunctions_lm__630 omc_CodegenCFunctions_lm__630
+
+
+#define boxptr_CodegenCFunctions_lm__628 omc_CodegenCFunctions_lm__628
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtWhen(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_when, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtWhen omc_CodegenCFunctions_algStmtWhen
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtWhen,2,0) {(void*) boxptr_CodegenCFunctions_algStmtWhen,0}};
+#define boxvar_CodegenCFunctions_algStmtWhen MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtWhen)
+
+
+#define boxptr_CodegenCFunctions_fun__626 omc_CodegenCFunctions_fun__626
+
+
+#define boxptr_CodegenCFunctions_fun__625 omc_CodegenCFunctions_fun__625
+
+
+#define boxptr_CodegenCFunctions_lm__624 omc_CodegenCFunctions_lm__624
+
+
+#define boxptr_CodegenCFunctions_lm__622 omc_CodegenCFunctions_lm__622
+
+
+#define boxptr_CodegenCFunctions_fun__621 omc_CodegenCFunctions_fun__621
+
+
+#define boxptr_CodegenCFunctions_lm__620 omc_CodegenCFunctions_lm__620
+
+
+#define boxptr_CodegenCFunctions_lm__618 omc_CodegenCFunctions_lm__618
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtNoretcall(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtNoretcall omc_CodegenCFunctions_algStmtNoretcall
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtNoretcall,2,0) {(void*) boxptr_CodegenCFunctions_algStmtNoretcall,0}};
+#define boxvar_CodegenCFunctions_algStmtNoretcall MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtNoretcall)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtFailure(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtFailure omc_CodegenCFunctions_algStmtFailure
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtFailure,2,0) {(void*) boxptr_CodegenCFunctions_algStmtFailure,0}};
+#define boxvar_CodegenCFunctions_algStmtFailure MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtFailure)
+
+
+#define boxptr_CodegenCFunctions_lm__614 omc_CodegenCFunctions_lm__614
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtTerminate(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtTerminate omc_CodegenCFunctions_algStmtTerminate
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtTerminate,2,0) {(void*) boxptr_CodegenCFunctions_algStmtTerminate,0}};
+#define boxvar_CodegenCFunctions_algStmtTerminate MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtTerminate)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtAssert(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtAssert omc_CodegenCFunctions_algStmtAssert
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssert,2,0) {(void*) boxptr_CodegenCFunctions_algStmtAssert,0}};
+#define boxvar_CodegenCFunctions_algStmtAssert MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssert)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtWhile(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtWhile omc_CodegenCFunctions_algStmtWhile
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtWhile,2,0) {(void*) boxptr_CodegenCFunctions_algStmtWhile,0}};
+#define boxvar_CodegenCFunctions_algStmtWhile MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtWhile)
+
+
+#define boxptr_CodegenCFunctions_lm__610 omc_CodegenCFunctions_lm__610
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtForGeneric__impl(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp, modelica_string _a_iterator, modelica_string _a_type, modelica_string _a_arrayType, modelica_boolean _a_iterIsArray, modelica_metatype _a_body, modelica_metatype _a_tvar, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_body, modelica_metatype *out_out_a_tvar, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_algStmtForGeneric__impl(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_exp, modelica_metatype _a_iterator, modelica_metatype _a_type, modelica_metatype _a_arrayType, modelica_metatype _a_iterIsArray, modelica_metatype _a_body, modelica_metatype _a_tvar, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_body, modelica_metatype *out_out_a_tvar, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtForGeneric__impl,2,0) {(void*) boxptr_CodegenCFunctions_algStmtForGeneric__impl,0}};
+#define boxvar_CodegenCFunctions_algStmtForGeneric__impl MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtForGeneric__impl)
+
+
+#define boxptr_CodegenCFunctions_fun__606 omc_CodegenCFunctions_fun__606
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtForGeneric(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtForGeneric omc_CodegenCFunctions_algStmtForGeneric
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtForGeneric,2,0) {(void*) boxptr_CodegenCFunctions_algStmtForGeneric,0}};
+#define boxvar_CodegenCFunctions_algStmtForGeneric MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtForGeneric)
+
+
+#define boxptr_CodegenCFunctions_lm__604 omc_CodegenCFunctions_lm__604
+
+
+#define boxptr_CodegenCFunctions_fun__603 omc_CodegenCFunctions_fun__603
+
+
+#define boxptr_CodegenCFunctions_fun__602 omc_CodegenCFunctions_fun__602
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtForRange__impl(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_range, modelica_string _a_iterator, modelica_string _a_type, modelica_string _a_shortType, modelica_metatype _a_body, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_body, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtForRange__impl omc_CodegenCFunctions_algStmtForRange__impl
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtForRange__impl,2,0) {(void*) boxptr_CodegenCFunctions_algStmtForRange__impl,0}};
+#define boxvar_CodegenCFunctions_algStmtForRange__impl MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtForRange__impl)
+
+
+#define boxptr_CodegenCFunctions_fun__600 omc_CodegenCFunctions_fun__600
+
+
+#define boxptr_CodegenCFunctions_fun__599 omc_CodegenCFunctions_fun__599
+
+
+#define boxptr_CodegenCFunctions_fun__598 omc_CodegenCFunctions_fun__598
+
+
+#define boxptr_CodegenCFunctions_fun__597 omc_CodegenCFunctions_fun__597
+
+
+#define boxptr_CodegenCFunctions_fun__596 omc_CodegenCFunctions_fun__596
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtForRange(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtForRange omc_CodegenCFunctions_algStmtForRange
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtForRange,2,0) {(void*) boxptr_CodegenCFunctions_algStmtForRange,0}};
+#define boxvar_CodegenCFunctions_algStmtForRange MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtForRange)
+
+
+#define boxptr_CodegenCFunctions_lm__594 omc_CodegenCFunctions_lm__594
+
+
+#define boxptr_CodegenCFunctions_lm__593 omc_CodegenCFunctions_lm__593
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtFor(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtFor omc_CodegenCFunctions_algStmtFor
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtFor,2,0) {(void*) boxptr_CodegenCFunctions_algStmtFor,0}};
+#define boxvar_CodegenCFunctions_algStmtFor MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtFor)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_subIterator(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_iter, modelica_string _in_a_parent__iter, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype _in_a_sub, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction, modelica_metatype *out_out_a_sub);
+#define boxptr_CodegenCFunctions_subIterator omc_CodegenCFunctions_subIterator
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_subIterator,2,0) {(void*) boxptr_CodegenCFunctions_subIterator,0}};
+#define boxvar_CodegenCFunctions_subIterator MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_subIterator)
+
+
+#define boxptr_CodegenCFunctions_lm__590 omc_CodegenCFunctions_lm__590
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtParForRangeInterface__impl(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_range, modelica_string _a_iterator, modelica_string _a_type, modelica_string _a_shortType, modelica_metatype _a_loopPrlVars, modelica_metatype _a_body, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_body, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtParForRangeInterface__impl omc_CodegenCFunctions_algStmtParForRangeInterface__impl
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtParForRangeInterface__impl,2,0) {(void*) boxptr_CodegenCFunctions_algStmtParForRangeInterface__impl,0}};
+#define boxvar_CodegenCFunctions_algStmtParForRangeInterface__impl MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtParForRangeInterface__impl)
+
+
+#define boxptr_CodegenCFunctions_fun__588 omc_CodegenCFunctions_fun__588
+
+
+#define boxptr_CodegenCFunctions_lm__587 omc_CodegenCFunctions_lm__587
+
+
+#define boxptr_CodegenCFunctions_fun__586 omc_CodegenCFunctions_fun__586
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtParForRangeInterface(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtParForRangeInterface omc_CodegenCFunctions_algStmtParForRangeInterface
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtParForRangeInterface,2,0) {(void*) boxptr_CodegenCFunctions_algStmtParForRangeInterface,0}};
+#define boxvar_CodegenCFunctions_algStmtParForRangeInterface MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtParForRangeInterface)
+
+
+#define boxptr_CodegenCFunctions_lm__584 omc_CodegenCFunctions_lm__584
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtParForInterface(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtParForInterface omc_CodegenCFunctions_algStmtParForInterface
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtParForInterface,2,0) {(void*) boxptr_CodegenCFunctions_algStmtParForInterface,0}};
+#define boxvar_CodegenCFunctions_algStmtParForInterface MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtParForInterface)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtParForRangeBody(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_stmt, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtParForRangeBody omc_CodegenCFunctions_algStmtParForRangeBody
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtParForRangeBody,2,0) {(void*) boxptr_CodegenCFunctions_algStmtParForRangeBody,0}};
+#define boxvar_CodegenCFunctions_algStmtParForRangeBody MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtParForRangeBody)
+
+
+#define boxptr_CodegenCFunctions_fun__581 omc_CodegenCFunctions_fun__581
+
+
+#define boxptr_CodegenCFunctions_lm__580 omc_CodegenCFunctions_lm__580
+
+
+#define boxptr_CodegenCFunctions_lm__579 omc_CodegenCFunctions_lm__579
+
+
+#define boxptr_CodegenCFunctions_lm__578 omc_CodegenCFunctions_lm__578
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtParForBody(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtParForBody omc_CodegenCFunctions_algStmtParForBody
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtParForBody,2,0) {(void*) boxptr_CodegenCFunctions_algStmtParForBody,0}};
+#define boxvar_CodegenCFunctions_algStmtParForBody MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtParForBody)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtIf(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtIf omc_CodegenCFunctions_algStmtIf
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtIf,2,0) {(void*) boxptr_CodegenCFunctions_algStmtIf,0}};
+#define boxvar_CodegenCFunctions_algStmtIf MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtIf)
+
+
+#define boxptr_CodegenCFunctions_lm__575 omc_CodegenCFunctions_lm__575
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_tupleReturnVariableUpdates(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_inExp, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varCopy, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varCopy, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_tupleReturnVariableUpdates omc_CodegenCFunctions_tupleReturnVariableUpdates
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tupleReturnVariableUpdates,2,0) {(void*) boxptr_CodegenCFunctions_tupleReturnVariableUpdates,0}};
+#define boxvar_CodegenCFunctions_tupleReturnVariableUpdates MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tupleReturnVariableUpdates)
+
+
+#define boxptr_CodegenCFunctions_lm__571 omc_CodegenCFunctions_lm__571
+
+
+#define boxptr_CodegenCFunctions_lm__570 omc_CodegenCFunctions_lm__570
+
+
+#define boxptr_CodegenCFunctions_lm__569 omc_CodegenCFunctions_lm__569
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtTupleAssign(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtTupleAssign omc_CodegenCFunctions_algStmtTupleAssign
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtTupleAssign,2,0) {(void*) boxptr_CodegenCFunctions_algStmtTupleAssign,0}};
+#define boxvar_CodegenCFunctions_algStmtTupleAssign MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtTupleAssign)
+
+
+#define boxptr_CodegenCFunctions_lm__567 omc_CodegenCFunctions_lm__567
+
+
+#define boxptr_CodegenCFunctions_lm__566 omc_CodegenCFunctions_lm__566
+
+
+#define boxptr_CodegenCFunctions_lm__565 omc_CodegenCFunctions_lm__565
+
+
+#define boxptr_CodegenCFunctions_lm__564 omc_CodegenCFunctions_lm__564
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_indexedAssign(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_lhs, modelica_string _a_exp, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_indexedAssign omc_CodegenCFunctions_indexedAssign
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_indexedAssign,2,0) {(void*) boxptr_CodegenCFunctions_indexedAssign,0}};
+#define boxvar_CodegenCFunctions_indexedAssign MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_indexedAssign)
+
+
+#define boxptr_CodegenCFunctions_fun__562 omc_CodegenCFunctions_fun__562
+
+
+#define boxptr_CodegenCFunctions_fun__561 omc_CodegenCFunctions_fun__561
+
+
+#define boxptr_CodegenCFunctions_lm__560 omc_CodegenCFunctions_lm__560
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_fillArrayFromRange(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty, modelica_metatype _a_exp, modelica_metatype _a_cr, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_fillArrayFromRange omc_CodegenCFunctions_fillArrayFromRange
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_fillArrayFromRange,2,0) {(void*) boxptr_CodegenCFunctions_fillArrayFromRange,0}};
+#define boxvar_CodegenCFunctions_fillArrayFromRange MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_fillArrayFromRange)
+
+
+#define boxptr_CodegenCFunctions_fun__558 omc_CodegenCFunctions_fun__558
+
+
+#define boxptr_CodegenCFunctions_fun__557 omc_CodegenCFunctions_fun__557
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtAssignArrWithRhsExpStr(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_lhsexp, modelica_metatype _a_rhsExpStr, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_rhsExpStr, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtAssignArrWithRhsExpStr omc_CodegenCFunctions_algStmtAssignArrWithRhsExpStr
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssignArrWithRhsExpStr,2,0) {(void*) boxptr_CodegenCFunctions_algStmtAssignArrWithRhsExpStr,0}};
+#define boxvar_CodegenCFunctions_algStmtAssignArrWithRhsExpStr MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssignArrWithRhsExpStr)
+
+
+#define boxptr_CodegenCFunctions_fun__555 omc_CodegenCFunctions_fun__555
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtAssignRecordWithRhsExpStr(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_lhsexp, modelica_metatype _in_a_rhsExpStr, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_rhsExpStr, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtAssignRecordWithRhsExpStr omc_CodegenCFunctions_algStmtAssignRecordWithRhsExpStr
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssignRecordWithRhsExpStr,2,0) {(void*) boxptr_CodegenCFunctions_algStmtAssignRecordWithRhsExpStr,0}};
+#define boxvar_CodegenCFunctions_algStmtAssignRecordWithRhsExpStr MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssignRecordWithRhsExpStr)
+
+
+#define boxptr_CodegenCFunctions_lm__552 omc_CodegenCFunctions_lm__552
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtAssignWithRhsExpStr(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_lhsexp, modelica_metatype _a_rhsExpStr, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_postExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_rhsExpStr, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_postExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtAssignWithRhsExpStr omc_CodegenCFunctions_algStmtAssignWithRhsExpStr
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssignWithRhsExpStr,2,0) {(void*) boxptr_CodegenCFunctions_algStmtAssignWithRhsExpStr,0}};
+#define boxvar_CodegenCFunctions_algStmtAssignWithRhsExpStr MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssignWithRhsExpStr)
+
+
+#define boxptr_CodegenCFunctions_fun__550 omc_CodegenCFunctions_fun__550
+
+
+#define boxptr_CodegenCFunctions_lm__549 omc_CodegenCFunctions_lm__549
+
+
+#define boxptr_CodegenCFunctions_lm__548 omc_CodegenCFunctions_lm__548
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtAssignArr(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtAssignArr omc_CodegenCFunctions_algStmtAssignArr
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssignArr,2,0) {(void*) boxptr_CodegenCFunctions_algStmtAssignArr,0}};
+#define boxvar_CodegenCFunctions_algStmtAssignArr MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssignArr)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_assignRhsExpToRecordCrefFunctionContext(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_lhs__cref, modelica_metatype _a_rhs__exp, modelica_metatype _a_rec__type, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_assignRhsExpToRecordCrefFunctionContext omc_CodegenCFunctions_assignRhsExpToRecordCrefFunctionContext
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_assignRhsExpToRecordCrefFunctionContext,2,0) {(void*) boxptr_CodegenCFunctions_assignRhsExpToRecordCrefFunctionContext,0}};
+#define boxvar_CodegenCFunctions_assignRhsExpToRecordCrefFunctionContext MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_assignRhsExpToRecordCrefFunctionContext)
+
+
+#define boxptr_CodegenCFunctions_fun__545 omc_CodegenCFunctions_fun__545
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_assignRhsExpToRecordCrefSimContext(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_lhs__cref, modelica_metatype _a_rhs__exp, modelica_metatype _a_rec__type, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_assignRhsExpToRecordCrefSimContext omc_CodegenCFunctions_assignRhsExpToRecordCrefSimContext
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_assignRhsExpToRecordCrefSimContext,2,0) {(void*) boxptr_CodegenCFunctions_assignRhsExpToRecordCrefSimContext,0}};
+#define boxvar_CodegenCFunctions_assignRhsExpToRecordCrefSimContext MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_assignRhsExpToRecordCrefSimContext)
+
+
+#define boxptr_CodegenCFunctions_fun__543 omc_CodegenCFunctions_fun__543
+
+
+#define boxptr_CodegenCFunctions_lm__542 omc_CodegenCFunctions_lm__542
+
+
+#define boxptr_CodegenCFunctions_lm__541 omc_CodegenCFunctions_lm__541
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_assignRhsExpToRecordCref(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_lhs__cref, modelica_metatype _a_rhs__exp, modelica_metatype _a_rec__type, modelica_metatype _a_context, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_assignRhsExpToRecordCref omc_CodegenCFunctions_assignRhsExpToRecordCref
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_assignRhsExpToRecordCref,2,0) {(void*) boxptr_CodegenCFunctions_assignRhsExpToRecordCref,0}};
+#define boxvar_CodegenCFunctions_assignRhsExpToRecordCref MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_assignRhsExpToRecordCref)
+
+
+#define boxptr_CodegenCFunctions_fun__539 omc_CodegenCFunctions_fun__539
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtAssignRecord(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtAssignRecord omc_CodegenCFunctions_algStmtAssignRecord
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssignRecord,2,0) {(void*) boxptr_CodegenCFunctions_algStmtAssignRecord,0}};
+#define boxvar_CodegenCFunctions_algStmtAssignRecord MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssignRecord)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStmtAssign(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_stmt, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStmtAssign omc_CodegenCFunctions_algStmtAssign
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssign,2,0) {(void*) boxptr_CodegenCFunctions_algStmtAssign,0}};
+#define boxvar_CodegenCFunctions_algStmtAssign MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStmtAssign)
+
+
+#define boxptr_CodegenCFunctions_fun__536 omc_CodegenCFunctions_fun__536
+
+
+#define boxptr_CodegenCFunctions_fun__535 omc_CodegenCFunctions_fun__535
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_algStatement(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_stmt, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_algStatement omc_CodegenCFunctions_algStatement
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStatement,2,0) {(void*) boxptr_CodegenCFunctions_algStatement,0}};
+#define boxvar_CodegenCFunctions_algStatement MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_algStatement)
+
+
+#define boxptr_CodegenCFunctions_fun__532 omc_CodegenCFunctions_fun__532
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extractParFors__impl(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_stmt, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extractParFors__impl omc_CodegenCFunctions_extractParFors__impl
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extractParFors__impl,2,0) {(void*) boxptr_CodegenCFunctions_extractParFors__impl,0}};
+#define boxvar_CodegenCFunctions_extractParFors__impl MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extractParFors__impl)
+
+
+#define boxptr_CodegenCFunctions_fun__530 omc_CodegenCFunctions_fun__530
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extractParFors(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_statementLst, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extractParFors omc_CodegenCFunctions_extractParFors
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extractParFors,2,0) {(void*) boxptr_CodegenCFunctions_extractParFors,0}};
+#define boxvar_CodegenCFunctions_extractParFors MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extractParFors)
+
+
+#define boxptr_CodegenCFunctions_lm__528 omc_CodegenCFunctions_lm__528
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_parModelicafunStatement(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_statementLst, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_parModelicafunStatement omc_CodegenCFunctions_parModelicafunStatement
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_parModelicafunStatement,2,0) {(void*) boxptr_CodegenCFunctions_parModelicafunStatement,0}};
+#define boxvar_CodegenCFunctions_parModelicafunStatement MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_parModelicafunStatement)
+
+
+#define boxptr_CodegenCFunctions_lm__526 omc_CodegenCFunctions_lm__526
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_funStatement(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_statementLst, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_funStatement omc_CodegenCFunctions_funStatement
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funStatement,2,0) {(void*) boxptr_CodegenCFunctions_funStatement,0}};
+#define boxvar_CodegenCFunctions_funStatement MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funStatement)
+
+
+#define boxptr_CodegenCFunctions_lm__524 omc_CodegenCFunctions_lm__524
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_tempSizeVarName(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_c, modelica_metatype _a_indices, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_tempSizeVarName omc_CodegenCFunctions_tempSizeVarName
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempSizeVarName,2,0) {(void*) boxptr_CodegenCFunctions_tempSizeVarName,0}};
+#define boxvar_CodegenCFunctions_tempSizeVarName MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tempSizeVarName)
+
+
+#define boxptr_CodegenCFunctions_fun__522 omc_CodegenCFunctions_fun__522
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extArgF77(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_extArg, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extArgF77 omc_CodegenCFunctions_extArgF77
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extArgF77,2,0) {(void*) boxptr_CodegenCFunctions_extArgF77,0}};
+#define boxvar_CodegenCFunctions_extArgF77 MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extArgF77)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extArg(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_extArg, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extArg omc_CodegenCFunctions_extArg
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extArg,2,0) {(void*) boxptr_CodegenCFunctions_extArg,0}};
+#define boxvar_CodegenCFunctions_extArg MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extArg)
+
+
+#define boxptr_CodegenCFunctions_fun__517 omc_CodegenCFunctions_fun__517
+
+
+#define boxptr_CodegenCFunctions_fun__515 omc_CodegenCFunctions_fun__515
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunCallVarcopyF77(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_arg, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extFunCallVarcopyF77 omc_CodegenCFunctions_extFunCallVarcopyF77
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallVarcopyF77,2,0) {(void*) boxptr_CodegenCFunctions_extFunCallVarcopyF77,0}};
+#define boxvar_CodegenCFunctions_extFunCallVarcopyF77 MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallVarcopyF77)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunCallVarcopy(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_arg, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extFunCallVarcopy omc_CodegenCFunctions_extFunCallVarcopy
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallVarcopy,2,0) {(void*) boxptr_CodegenCFunctions_extFunCallVarcopy,0}};
+#define boxvar_CodegenCFunctions_extFunCallVarcopy MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallVarcopy)
+
+
+#define boxptr_CodegenCFunctions_fun__510 omc_CodegenCFunctions_fun__510
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunCallBiVarF77(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extFunCallBiVarF77 omc_CodegenCFunctions_extFunCallBiVarF77
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallBiVarF77,2,0) {(void*) boxptr_CodegenCFunctions_extFunCallBiVarF77,0}};
+#define boxvar_CodegenCFunctions_extFunCallBiVarF77 MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallBiVarF77)
+
+
+#define boxptr_CodegenCFunctions_fun__506 omc_CodegenCFunctions_fun__506
+
+
+#define boxptr_CodegenCFunctions_fun__505 omc_CodegenCFunctions_fun__505
+
+
+#define boxptr_CodegenCFunctions_fun__504 omc_CodegenCFunctions_fun__504
+
+
+#define boxptr_CodegenCFunctions_lm__503 omc_CodegenCFunctions_lm__503
+
+
+#define boxptr_CodegenCFunctions_fun__502 omc_CodegenCFunctions_fun__502
+
+
+#define boxptr_CodegenCFunctions_fun__501 omc_CodegenCFunctions_fun__501
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunCallBiVar(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extFunCallBiVar omc_CodegenCFunctions_extFunCallBiVar
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallBiVar,2,0) {(void*) boxptr_CodegenCFunctions_extFunCallBiVar,0}};
+#define boxvar_CodegenCFunctions_extFunCallBiVar MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallBiVar)
+
+
+#define boxptr_CodegenCFunctions_fun__499 omc_CodegenCFunctions_fun__499
+
+
+#define boxptr_CodegenCFunctions_fun__498 omc_CodegenCFunctions_fun__498
+
+
+#define boxptr_CodegenCFunctions_fun__497 omc_CodegenCFunctions_fun__497
+
+
+#define boxptr_CodegenCFunctions_lm__496 omc_CodegenCFunctions_lm__496
+
+
+#define boxptr_CodegenCFunctions_fun__495 omc_CodegenCFunctions_fun__495
+
+
+#define boxptr_CodegenCFunctions_fun__494 omc_CodegenCFunctions_fun__494
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_typeDefaultValue(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_ty);
+#define boxptr_CodegenCFunctions_typeDefaultValue omc_CodegenCFunctions_typeDefaultValue
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_typeDefaultValue,2,0) {(void*) boxptr_CodegenCFunctions_typeDefaultValue,0}};
+#define boxvar_CodegenCFunctions_typeDefaultValue MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_typeDefaultValue)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_boolStrC(threadData_t *threadData, modelica_metatype _in_txt, modelica_boolean _in_a_v);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_boolStrC(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_v);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_boolStrC,2,0) {(void*) boxptr_CodegenCFunctions_boolStrC,0}};
+#define boxvar_CodegenCFunctions_boolStrC MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_boolStrC)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunCallVardeclF77(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_arg, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extFunCallVardeclF77 omc_CodegenCFunctions_extFunCallVardeclF77
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallVardeclF77,2,0) {(void*) boxptr_CodegenCFunctions_extFunCallVardeclF77,0}};
+#define boxvar_CodegenCFunctions_extFunCallVardeclF77 MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallVardeclF77)
+
+
+#define boxptr_CodegenCFunctions_fun__487 omc_CodegenCFunctions_fun__487
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunCallVardecl(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_arg, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_boolean _a_isReturn, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_extFunCallVardecl(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_arg, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype _a_isReturn, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallVardecl,2,0) {(void*) boxptr_CodegenCFunctions_extFunCallVardecl,0}};
+#define boxvar_CodegenCFunctions_extFunCallVardecl MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallVardecl)
+
+
+#define boxptr_CodegenCFunctions_fun__485 omc_CodegenCFunctions_fun__485
+
+
+#define boxptr_CodegenCFunctions_fun__483 omc_CodegenCFunctions_fun__483
+
+
+#define boxptr_CodegenCFunctions_fun__482 omc_CodegenCFunctions_fun__482
+
+
+#define boxptr_CodegenCFunctions_fun__481 omc_CodegenCFunctions_fun__481
+
+
+#define boxptr_CodegenCFunctions_fun__480 omc_CodegenCFunctions_fun__480
+
+
+#define boxptr_CodegenCFunctions_fun__478 omc_CodegenCFunctions_fun__478
+
+
+#define boxptr_CodegenCFunctions_fun__477 omc_CodegenCFunctions_fun__477
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunCallF77(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fun, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_varInit, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_varInit, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extFunCallF77 omc_CodegenCFunctions_extFunCallF77
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallF77,2,0) {(void*) boxptr_CodegenCFunctions_extFunCallF77,0}};
+#define boxvar_CodegenCFunctions_extFunCallF77 MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallF77)
+
+
+#define boxptr_CodegenCFunctions_fun__475 omc_CodegenCFunctions_fun__475
+
+
+#define boxptr_CodegenCFunctions_lm__474 omc_CodegenCFunctions_lm__474
+
+
+#define boxptr_CodegenCFunctions_fun__473 omc_CodegenCFunctions_fun__473
+
+
+#define boxptr_CodegenCFunctions_fun__472 omc_CodegenCFunctions_fun__472
+
+
+#define boxptr_CodegenCFunctions_lm__471 omc_CodegenCFunctions_lm__471
+
+
+#define boxptr_CodegenCFunctions_lm__470 omc_CodegenCFunctions_lm__470
+
+
+#define boxptr_CodegenCFunctions_lm__469 omc_CodegenCFunctions_lm__469
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunCallFree(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_arg, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extFunCallFree omc_CodegenCFunctions_extFunCallFree
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallFree,2,0) {(void*) boxptr_CodegenCFunctions_extFunCallFree,0}};
+#define boxvar_CodegenCFunctions_extFunCallFree MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallFree)
+
+
+#define boxptr_CodegenCFunctions_fun__467 omc_CodegenCFunctions_fun__467
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunCallC(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fun, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extFunCallC omc_CodegenCFunctions_extFunCallC
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallC,2,0) {(void*) boxptr_CodegenCFunctions_extFunCallC,0}};
+#define boxvar_CodegenCFunctions_extFunCallC MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCallC)
+
+
+#define boxptr_CodegenCFunctions_lm__465 omc_CodegenCFunctions_lm__465
+
+
+#define boxptr_CodegenCFunctions_fun__464 omc_CodegenCFunctions_fun__464
+
+
+#define boxptr_CodegenCFunctions_lm__463 omc_CodegenCFunctions_lm__463
+
+
+#define boxptr_CodegenCFunctions_fun__462 omc_CodegenCFunctions_fun__462
+
+
+#define boxptr_CodegenCFunctions_fun__461 omc_CodegenCFunctions_fun__461
+
+
+#define boxptr_CodegenCFunctions_fun__460 omc_CodegenCFunctions_fun__460
+
+
+#define boxptr_CodegenCFunctions_fun__459 omc_CodegenCFunctions_fun__459
+
+
+#define boxptr_CodegenCFunctions_lm__458 omc_CodegenCFunctions_lm__458
+
+
+#define boxptr_CodegenCFunctions_lm__455 omc_CodegenCFunctions_lm__455
+
+
+#define boxptr_CodegenCFunctions_lm__454 omc_CodegenCFunctions_lm__454
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunCall(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fun, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_varInit, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_varInit, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_extFunCall omc_CodegenCFunctions_extFunCall
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCall,2,0) {(void*) boxptr_CodegenCFunctions_extFunCall,0}};
+#define boxvar_CodegenCFunctions_extFunCall MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunCall)
+
+
+#define boxptr_CodegenCFunctions_fun__452 omc_CodegenCFunctions_fun__452
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extVarName(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_cr);
+#define boxptr_CodegenCFunctions_extVarName omc_CodegenCFunctions_extVarName
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extVarName,2,0) {(void*) boxptr_CodegenCFunctions_extVarName,0}};
+#define boxvar_CodegenCFunctions_extVarName MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extVarName)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_initRecordMembers(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_varInits, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_varInits, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_initRecordMembers omc_CodegenCFunctions_initRecordMembers
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_initRecordMembers,2,0) {(void*) boxptr_CodegenCFunctions_initRecordMembers,0}};
+#define boxvar_CodegenCFunctions_initRecordMembers MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_initRecordMembers)
+
+
+#define boxptr_CodegenCFunctions_fun__449 omc_CodegenCFunctions_fun__449
+
+
+#define boxptr_CodegenCFunctions_lm__448 omc_CodegenCFunctions_lm__448
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_varOutputKernelInterface(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var, modelica_string _a_dest, modelica_integer _a_ix, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_varInits, modelica_metatype _a_varCopy, modelica_metatype _a_varAssign, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_varInits, modelica_metatype *out_out_a_varCopy, modelica_metatype *out_out_a_varAssign, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_varOutputKernelInterface(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var, modelica_metatype _a_dest, modelica_metatype _a_ix, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_varInits, modelica_metatype _a_varCopy, modelica_metatype _a_varAssign, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_varInits, modelica_metatype *out_out_a_varCopy, modelica_metatype *out_out_a_varAssign, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varOutputKernelInterface,2,0) {(void*) boxptr_CodegenCFunctions_varOutputKernelInterface,0}};
+#define boxvar_CodegenCFunctions_varOutputKernelInterface MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varOutputKernelInterface)
+
+
+#define boxptr_CodegenCFunctions_lm__444 omc_CodegenCFunctions_lm__444
+
+
+#define boxptr_CodegenCFunctions_lm__442 omc_CodegenCFunctions_lm__442
+
+
+#define boxptr_CodegenCFunctions_lm__440 omc_CodegenCFunctions_lm__440
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_varOutput(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var);
+#define boxptr_CodegenCFunctions_varOutput omc_CodegenCFunctions_varOutput
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varOutput,2,0) {(void*) boxptr_CodegenCFunctions_varOutput,0}};
+#define boxvar_CodegenCFunctions_varOutput MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varOutput)
+
+
+#define boxptr_CodegenCFunctions_fun__438 omc_CodegenCFunctions_fun__438
+
+
+#define boxptr_CodegenCFunctions_fun__437 omc_CodegenCFunctions_fun__437
+
+
+#define boxptr_CodegenCFunctions_fun__436 omc_CodegenCFunctions_fun__436
+
+
+#define boxptr_CodegenCFunctions_fun__435 omc_CodegenCFunctions_fun__435
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_varAllocDefaultValue(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var, modelica_metatype _a_context, modelica_string _a_lhsVarName, modelica_metatype _a_allocNoDefault, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_varInits, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_allocNoDefault, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_varInits, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_varAllocDefaultValue omc_CodegenCFunctions_varAllocDefaultValue
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varAllocDefaultValue,2,0) {(void*) boxptr_CodegenCFunctions_varAllocDefaultValue,0}};
+#define boxvar_CodegenCFunctions_varAllocDefaultValue MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varAllocDefaultValue)
+
+
+#define boxptr_CodegenCFunctions_fun__433 omc_CodegenCFunctions_fun__433
+
+
+#define boxptr_CodegenCFunctions_fun__432 omc_CodegenCFunctions_fun__432
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_varInitParallel(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var, modelica_string _in_a_outStruct, modelica_integer _in_a_i, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varInits, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varInits, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_varInitParallel(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var, modelica_metatype _in_a_outStruct, modelica_metatype _in_a_i, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varInits, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varInits, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varInitParallel,2,0) {(void*) boxptr_CodegenCFunctions_varInitParallel,0}};
+#define boxvar_CodegenCFunctions_varInitParallel MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varInitParallel)
+
+
+#define boxptr_CodegenCFunctions_fun__428 omc_CodegenCFunctions_fun__428
+
+
+#define boxptr_CodegenCFunctions_fun__427 omc_CodegenCFunctions_fun__427
+
+
+#define boxptr_CodegenCFunctions_lm__426 omc_CodegenCFunctions_lm__426
+
+
+#define boxptr_CodegenCFunctions_fun__424 omc_CodegenCFunctions_fun__424
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_parVarInit(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var, modelica_string _a_outStruct, modelica_metatype _a_varDecls, modelica_metatype _a_varInits, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varInits, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_parVarInit omc_CodegenCFunctions_parVarInit
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_parVarInit,2,0) {(void*) boxptr_CodegenCFunctions_parVarInit,0}};
+#define boxvar_CodegenCFunctions_parVarInit MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_parVarInit)
+
+
+#define boxptr_CodegenCFunctions_fun__422 omc_CodegenCFunctions_fun__422
+
+
+#define boxptr_CodegenCFunctions_fun__421 omc_CodegenCFunctions_fun__421
+
+
+#define boxptr_CodegenCFunctions_fun__420 omc_CodegenCFunctions_fun__420
+
+
+#define boxptr_CodegenCFunctions_lm__419 omc_CodegenCFunctions_lm__419
+
+
+#define boxptr_CodegenCFunctions_fun__418 omc_CodegenCFunctions_fun__418
+
+
+#define boxptr_CodegenCFunctions_fun__417 omc_CodegenCFunctions_fun__417
+
+
+#define boxptr_CodegenCFunctions_lm__416 omc_CodegenCFunctions_lm__416
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_varInit(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var, modelica_string _in_a_outStruct, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varInits, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varInits, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_varInit omc_CodegenCFunctions_varInit
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varInit,2,0) {(void*) boxptr_CodegenCFunctions_varInit,0}};
+#define boxvar_CodegenCFunctions_varInit MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varInit)
+
+
+#define boxptr_CodegenCFunctions_fun__414 omc_CodegenCFunctions_fun__414
+
+
+#define boxptr_CodegenCFunctions_fun__411 omc_CodegenCFunctions_fun__411
+
+
+#define boxptr_CodegenCFunctions_fun__410 omc_CodegenCFunctions_fun__410
+
+
+#define boxptr_CodegenCFunctions_fun__409 omc_CodegenCFunctions_fun__409
+
+
+#define boxptr_CodegenCFunctions_fun__408 omc_CodegenCFunctions_fun__408
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_writeOutVarRecordMembers(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_type, modelica_string _in_a_prefix);
+#define boxptr_CodegenCFunctions_writeOutVarRecordMembers omc_CodegenCFunctions_writeOutVarRecordMembers
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_writeOutVarRecordMembers,2,0) {(void*) boxptr_CodegenCFunctions_writeOutVarRecordMembers,0}};
+#define boxvar_CodegenCFunctions_writeOutVarRecordMembers MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_writeOutVarRecordMembers)
+
+
+#define boxptr_CodegenCFunctions_fun__406 omc_CodegenCFunctions_fun__406
+
+
+#define boxptr_CodegenCFunctions_lm__405 omc_CodegenCFunctions_lm__405
+
+
+#define boxptr_CodegenCFunctions_fun__404 omc_CodegenCFunctions_fun__404
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_writeOutVar(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var);
+#define boxptr_CodegenCFunctions_writeOutVar omc_CodegenCFunctions_writeOutVar
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_writeOutVar,2,0) {(void*) boxptr_CodegenCFunctions_writeOutVar,0}};
+#define boxvar_CodegenCFunctions_writeOutVar MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_writeOutVar)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_readInVarRecordMembers(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_type, modelica_string _in_a_prefix);
+#define boxptr_CodegenCFunctions_readInVarRecordMembers omc_CodegenCFunctions_readInVarRecordMembers
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_readInVarRecordMembers,2,0) {(void*) boxptr_CodegenCFunctions_readInVarRecordMembers,0}};
+#define boxvar_CodegenCFunctions_readInVarRecordMembers MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_readInVarRecordMembers)
+
+
+#define boxptr_CodegenCFunctions_lm__401 omc_CodegenCFunctions_lm__401
+
+
+#define boxptr_CodegenCFunctions_fun__400 omc_CodegenCFunctions_fun__400
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_readInVar(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var);
+#define boxptr_CodegenCFunctions_readInVar omc_CodegenCFunctions_readInVar
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_readInVar,2,0) {(void*) boxptr_CodegenCFunctions_readInVar,0}};
+#define boxvar_CodegenCFunctions_readInVar MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_readInVar)
+
+
+#define boxptr_CodegenCFunctions_fun__398 omc_CodegenCFunctions_fun__398
+
+
+#define boxptr_CodegenCFunctions_fun__397 omc_CodegenCFunctions_fun__397
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_mmcConstructor(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_type, modelica_string _in_a_varName, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_mmcConstructor omc_CodegenCFunctions_mmcConstructor
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_mmcConstructor,2,0) {(void*) boxptr_CodegenCFunctions_mmcConstructor,0}};
+#define boxvar_CodegenCFunctions_mmcConstructor MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_mmcConstructor)
+
+
+#define boxptr_CodegenCFunctions_lm__395 omc_CodegenCFunctions_lm__395
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_mmcConstructorType(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_type);
+#define boxptr_CodegenCFunctions_mmcConstructorType omc_CodegenCFunctions_mmcConstructorType
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_mmcConstructorType,2,0) {(void*) boxptr_CodegenCFunctions_mmcConstructorType,0}};
+#define boxvar_CodegenCFunctions_mmcConstructorType MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_mmcConstructorType)
+
+
+#define boxptr_CodegenCFunctions_fun__393 omc_CodegenCFunctions_fun__393
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_funArgBox(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_outName, modelica_string _a_varName, modelica_string _a_condition, modelica_metatype _a_ty, modelica_metatype _a_varUnbox, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_varUnbox, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_funArgBox omc_CodegenCFunctions_funArgBox
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgBox,2,0) {(void*) boxptr_CodegenCFunctions_funArgBox,0}};
+#define boxvar_CodegenCFunctions_funArgBox MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgBox)
+
+
+#define boxptr_CodegenCFunctions_fun__391 omc_CodegenCFunctions_fun__391
+
+
+#define boxptr_CodegenCFunctions_fun__390 omc_CodegenCFunctions_fun__390
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_unboxRecord(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_recordVar, modelica_metatype _a_ty, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_unboxRecord omc_CodegenCFunctions_unboxRecord
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_unboxRecord,2,0) {(void*) boxptr_CodegenCFunctions_unboxRecord,0}};
+#define boxvar_CodegenCFunctions_unboxRecord MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_unboxRecord)
+
+
+#define boxptr_CodegenCFunctions_fun__388 omc_CodegenCFunctions_fun__388
+
+
+#define boxptr_CodegenCFunctions_lm__387 omc_CodegenCFunctions_lm__387
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_unboxVariable(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_varName, modelica_metatype _a_varType, modelica_metatype _a_preExp, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees);
+#define boxptr_CodegenCFunctions_unboxVariable omc_CodegenCFunctions_unboxVariable
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_unboxVariable,2,0) {(void*) boxptr_CodegenCFunctions_unboxVariable,0}};
+#define boxvar_CodegenCFunctions_unboxVariable MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_unboxVariable)
+
+
+#define boxptr_CodegenCFunctions_fun__385 omc_CodegenCFunctions_fun__385
+
+
+#define boxptr_CodegenCFunctions_fun__384 omc_CodegenCFunctions_fun__384
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_funArgUnbox(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_varBox, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_varBox, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_funArgUnbox omc_CodegenCFunctions_funArgUnbox
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgUnbox,2,0) {(void*) boxptr_CodegenCFunctions_funArgUnbox,0}};
+#define boxvar_CodegenCFunctions_funArgUnbox MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgUnbox)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_boxRecordConstructor(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fn, modelica_boolean _a_isSimulation);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_boxRecordConstructor(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fn, modelica_metatype _a_isSimulation);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_boxRecordConstructor,2,0) {(void*) boxptr_CodegenCFunctions_boxRecordConstructor,0}};
+#define boxvar_CodegenCFunctions_boxRecordConstructor MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_boxRecordConstructor)
+
+
+#define boxptr_CodegenCFunctions_lm__379 omc_CodegenCFunctions_lm__379
+
+
+#define boxptr_CodegenCFunctions_fun__376 omc_CodegenCFunctions_fun__376
+
+
+#define boxptr_CodegenCFunctions_lm__375 omc_CodegenCFunctions_lm__375
+
+
+#define boxptr_CodegenCFunctions_fun__374 omc_CodegenCFunctions_fun__374
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionBodyBoxedImpl(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_name, modelica_metatype _a_funargs, modelica_metatype _a_outvars, modelica_metatype _a_visibility, modelica_boolean _a_isSimulation);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionBodyBoxedImpl(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_name, modelica_metatype _a_funargs, modelica_metatype _a_outvars, modelica_metatype _a_visibility, modelica_metatype _a_isSimulation);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyBoxedImpl,2,0) {(void*) boxptr_CodegenCFunctions_functionBodyBoxedImpl,0}};
+#define boxvar_CodegenCFunctions_functionBodyBoxedImpl MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyBoxedImpl)
+
+
+#define boxptr_CodegenCFunctions_fun__372 omc_CodegenCFunctions_fun__372
+
+
+#define boxptr_CodegenCFunctions_fun__371 omc_CodegenCFunctions_fun__371
+
+
+#define boxptr_CodegenCFunctions_lm__370 omc_CodegenCFunctions_lm__370
+
+
+#define boxptr_CodegenCFunctions_fun__369 omc_CodegenCFunctions_fun__369
+
+
+#define boxptr_CodegenCFunctions_fun__368 omc_CodegenCFunctions_fun__368
+
+
+#define boxptr_CodegenCFunctions_lm__367 omc_CodegenCFunctions_lm__367
+
+
+#define boxptr_CodegenCFunctions_fun__366 omc_CodegenCFunctions_fun__366
+
+
+#define boxptr_CodegenCFunctions_fun__365 omc_CodegenCFunctions_fun__365
+
+
+#define boxptr_CodegenCFunctions_lm__364 omc_CodegenCFunctions_lm__364
+
+
+#define boxptr_CodegenCFunctions_fun__363 omc_CodegenCFunctions_fun__363
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionBodyBoxed(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fn, modelica_boolean _a_isSimulation);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionBodyBoxed(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fn, modelica_metatype _a_isSimulation);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyBoxed,2,0) {(void*) boxptr_CodegenCFunctions_functionBodyBoxed,0}};
+#define boxvar_CodegenCFunctions_functionBodyBoxed MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyBoxed)
+
+
+#define boxptr_CodegenCFunctions_fun__358 omc_CodegenCFunctions_fun__358
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_varInitRecord(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var, modelica_string _in_a_prefix, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_varInits, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_varInits, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_varInitRecord omc_CodegenCFunctions_varInitRecord
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varInitRecord,2,0) {(void*) boxptr_CodegenCFunctions_varInitRecord,0}};
+#define boxvar_CodegenCFunctions_varInitRecord MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_varInitRecord)
+
+
+#define boxptr_CodegenCFunctions_fun__356 omc_CodegenCFunctions_fun__356
+
+
+#define boxptr_CodegenCFunctions_fun__355 omc_CodegenCFunctions_fun__355
+
+
+#define boxptr_CodegenCFunctions_lm__354 omc_CodegenCFunctions_lm__354
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionBodyRecordConstructor(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_boolean _in_a_isSimulation);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionBodyRecordConstructor(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_metatype _in_a_isSimulation);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyRecordConstructor,2,0) {(void*) boxptr_CodegenCFunctions_functionBodyRecordConstructor,0}};
+#define boxvar_CodegenCFunctions_functionBodyRecordConstructor MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyRecordConstructor)
+
+
+#define boxptr_CodegenCFunctions_lm__351 omc_CodegenCFunctions_lm__351
+
+
+#define boxptr_CodegenCFunctions_lm__350 omc_CodegenCFunctions_lm__350
+
+
+#define boxptr_CodegenCFunctions_lm__348 omc_CodegenCFunctions_lm__348
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionBodyExternalFunction(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_boolean _in_a_inFunc, modelica_boolean _in_a_isSimulation);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionBodyExternalFunction(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_metatype _in_a_inFunc, modelica_metatype _in_a_isSimulation);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyExternalFunction,2,0) {(void*) boxptr_CodegenCFunctions_functionBodyExternalFunction,0}};
+#define boxvar_CodegenCFunctions_functionBodyExternalFunction MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyExternalFunction)
+
+
+#define boxptr_CodegenCFunctions_fun__344 omc_CodegenCFunctions_fun__344
+
+
+#define boxptr_CodegenCFunctions_fun__343 omc_CodegenCFunctions_fun__343
+
+
+#define boxptr_CodegenCFunctions_fun__342 omc_CodegenCFunctions_fun__342
+
+
+#define boxptr_CodegenCFunctions_fun__341 omc_CodegenCFunctions_fun__341
+
+
+#define boxptr_CodegenCFunctions_fun__340 omc_CodegenCFunctions_fun__340
+
+
+#define boxptr_CodegenCFunctions_fun__339 omc_CodegenCFunctions_fun__339
+
+
+#define boxptr_CodegenCFunctions_fun__338 omc_CodegenCFunctions_fun__338
+
+
+#define boxptr_CodegenCFunctions_lm__337 omc_CodegenCFunctions_lm__337
+
+
+#define boxptr_CodegenCFunctions_lm__336 omc_CodegenCFunctions_lm__336
+
+
+#define boxptr_CodegenCFunctions_fun__335 omc_CodegenCFunctions_fun__335
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_setKernelArgFormTupleLoopVars__ith(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_tupleVar, modelica_metatype _a_KernelName, modelica_metatype _a_argNr, modelica_metatype _a_parVarList, modelica_metatype _a_context, modelica_metatype *out_out_a_KernelName, modelica_metatype *out_out_a_argNr, modelica_metatype *out_out_a_parVarList);
+#define boxptr_CodegenCFunctions_setKernelArgFormTupleLoopVars__ith omc_CodegenCFunctions_setKernelArgFormTupleLoopVars__ith
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_setKernelArgFormTupleLoopVars__ith,2,0) {(void*) boxptr_CodegenCFunctions_setKernelArgFormTupleLoopVars__ith,0}};
+#define boxvar_CodegenCFunctions_setKernelArgFormTupleLoopVars__ith MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_setKernelArgFormTupleLoopVars__ith)
+
+
+#define boxptr_CodegenCFunctions_fun__333 omc_CodegenCFunctions_fun__333
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_setKernelArg__ith(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var, modelica_metatype _a_KernelName, modelica_metatype _a_argNr, modelica_metatype _a_parVarList, modelica_metatype *out_out_a_KernelName, modelica_metatype *out_out_a_argNr, modelica_metatype *out_out_a_parVarList);
+#define boxptr_CodegenCFunctions_setKernelArg__ith omc_CodegenCFunctions_setKernelArg__ith
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_setKernelArg__ith,2,0) {(void*) boxptr_CodegenCFunctions_setKernelArg__ith,0}};
+#define boxvar_CodegenCFunctions_setKernelArg__ith MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_setKernelArg__ith)
+
+
+#define boxptr_CodegenCFunctions_fun__331 omc_CodegenCFunctions_fun__331
+
+
+#define boxptr_CodegenCFunctions_fun__330 omc_CodegenCFunctions_fun__330
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionBodyKernelFunctionInterface(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fn, modelica_boolean _a_inFunc);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionBodyKernelFunctionInterface(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fn, modelica_metatype _a_inFunc);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyKernelFunctionInterface,2,0) {(void*) boxptr_CodegenCFunctions_functionBodyKernelFunctionInterface,0}};
+#define boxvar_CodegenCFunctions_functionBodyKernelFunctionInterface MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyKernelFunctionInterface)
+
+
+#define boxptr_CodegenCFunctions_fun__328 omc_CodegenCFunctions_fun__328
+
+
+#define boxptr_CodegenCFunctions_fun__327 omc_CodegenCFunctions_fun__327
+
+
+#define boxptr_CodegenCFunctions_lm__326 omc_CodegenCFunctions_lm__326
+
+
+#define boxptr_CodegenCFunctions_lm__325 omc_CodegenCFunctions_lm__325
+
+
+#define boxptr_CodegenCFunctions_lm__324 omc_CodegenCFunctions_lm__324
+
+
+#define boxptr_CodegenCFunctions_lm__323 omc_CodegenCFunctions_lm__323
+
+
+#define boxptr_CodegenCFunctions_lm__322 omc_CodegenCFunctions_lm__322
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionBodyParallelFunction(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fn, modelica_boolean _a_inFunc);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionBodyParallelFunction(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fn, modelica_metatype _a_inFunc);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyParallelFunction,2,0) {(void*) boxptr_CodegenCFunctions_functionBodyParallelFunction,0}};
+#define boxvar_CodegenCFunctions_functionBodyParallelFunction MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyParallelFunction)
+
+
+#define boxptr_CodegenCFunctions_fun__320 omc_CodegenCFunctions_fun__320
+
+
+#define boxptr_CodegenCFunctions_fun__319 omc_CodegenCFunctions_fun__319
+
+
+#define boxptr_CodegenCFunctions_lm__318 omc_CodegenCFunctions_lm__318
+
+
+#define boxptr_CodegenCFunctions_lm__317 omc_CodegenCFunctions_lm__317
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionBodyKernelFunction(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fn, modelica_boolean _a_inFunc);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionBodyKernelFunction(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fn, modelica_metatype _a_inFunc);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyKernelFunction,2,0) {(void*) boxptr_CodegenCFunctions_functionBodyKernelFunction,0}};
+#define boxvar_CodegenCFunctions_functionBodyKernelFunction MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyKernelFunction)
+
+
+#define boxptr_CodegenCFunctions_fun__315 omc_CodegenCFunctions_fun__315
+
+
+#define boxptr_CodegenCFunctions_lm__314 omc_CodegenCFunctions_lm__314
+
+
+#define boxptr_CodegenCFunctions_lm__313 omc_CodegenCFunctions_lm__313
+
+
+#define boxptr_CodegenCFunctions_lm__312 omc_CodegenCFunctions_lm__312
+
+
+#define boxptr_CodegenCFunctions_lm__311 omc_CodegenCFunctions_lm__311
+
+
+#define boxptr_CodegenCFunctions_lm__310 omc_CodegenCFunctions_lm__310
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_generateInFunc(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fname, modelica_metatype _a_functionArguments, modelica_metatype _a_outVars, modelica_metatype *out_out_a_fname);
+#define boxptr_CodegenCFunctions_generateInFunc omc_CodegenCFunctions_generateInFunc
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_generateInFunc,2,0) {(void*) boxptr_CodegenCFunctions_generateInFunc,0}};
+#define boxvar_CodegenCFunctions_generateInFunc MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_generateInFunc)
+
+
+#define boxptr_CodegenCFunctions_lm__307 omc_CodegenCFunctions_lm__307
+
+
+#define boxptr_CodegenCFunctions_fun__306 omc_CodegenCFunctions_fun__306
+
+
+#define boxptr_CodegenCFunctions_lm__305 omc_CodegenCFunctions_lm__305
+
+
+#define boxptr_CodegenCFunctions_lm__304 omc_CodegenCFunctions_lm__304
+
+
+#define boxptr_CodegenCFunctions_fun__303 omc_CodegenCFunctions_fun__303
+
+
+#define boxptr_CodegenCFunctions_lm__302 omc_CodegenCFunctions_lm__302
+
+
+#define boxptr_CodegenCFunctions_lm__301 omc_CodegenCFunctions_lm__301
+
+
+#define boxptr_CodegenCFunctions_lm__300 omc_CodegenCFunctions_lm__300
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionHasExternalObject(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_vars);
+#define boxptr_CodegenCFunctions_functionHasExternalObject omc_CodegenCFunctions_functionHasExternalObject
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHasExternalObject,2,0) {(void*) boxptr_CodegenCFunctions_functionHasExternalObject,0}};
+#define boxvar_CodegenCFunctions_functionHasExternalObject MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHasExternalObject)
+
+
+#define boxptr_CodegenCFunctions_lm__298 omc_CodegenCFunctions_lm__298
+
+
+#define boxptr_CodegenCFunctions_fun__297 omc_CodegenCFunctions_fun__297
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_outVarHoldsHeapData(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var);
+#define boxptr_CodegenCFunctions_outVarHoldsHeapData omc_CodegenCFunctions_outVarHoldsHeapData
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_outVarHoldsHeapData,2,0) {(void*) boxptr_CodegenCFunctions_outVarHoldsHeapData,0}};
+#define boxvar_CodegenCFunctions_outVarHoldsHeapData MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_outVarHoldsHeapData)
+
+
+#define boxptr_CodegenCFunctions_fun__295 omc_CodegenCFunctions_fun__295
+
+
+#define boxptr_CodegenCFunctions_fun__294 omc_CodegenCFunctions_fun__294
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_outVarsHoldNoHeapData(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_outVars);
+#define boxptr_CodegenCFunctions_outVarsHoldNoHeapData omc_CodegenCFunctions_outVarsHoldNoHeapData
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_outVarsHoldNoHeapData,2,0) {(void*) boxptr_CodegenCFunctions_outVarsHoldNoHeapData,0}};
+#define boxvar_CodegenCFunctions_outVarsHoldNoHeapData MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_outVarsHoldNoHeapData)
+
+
+#define boxptr_CodegenCFunctions_fun__292 omc_CodegenCFunctions_fun__292
+
+
+#define boxptr_CodegenCFunctions_lm__291 omc_CodegenCFunctions_lm__291
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionBodyRegularFunction(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_boolean _in_a_inFunc, modelica_boolean _in_a_isSimulation);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionBodyRegularFunction(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_metatype _in_a_inFunc, modelica_metatype _in_a_isSimulation);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyRegularFunction,2,0) {(void*) boxptr_CodegenCFunctions_functionBodyRegularFunction,0}};
+#define boxvar_CodegenCFunctions_functionBodyRegularFunction MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyRegularFunction)
+
+
+#define boxptr_CodegenCFunctions_fun__288 omc_CodegenCFunctions_fun__288
+
+
+#define boxptr_CodegenCFunctions_fun__287 omc_CodegenCFunctions_fun__287
+
+
+#define boxptr_CodegenCFunctions_fun__286 omc_CodegenCFunctions_fun__286
+
+
+#define boxptr_CodegenCFunctions_fun__284 omc_CodegenCFunctions_fun__284
+
+
+#define boxptr_CodegenCFunctions_lm__282 omc_CodegenCFunctions_lm__282
+
+
+#define boxptr_CodegenCFunctions_lm__281 omc_CodegenCFunctions_lm__281
+
+
+#define boxptr_CodegenCFunctions_fun__280 omc_CodegenCFunctions_fun__280
+
+
+#define boxptr_CodegenCFunctions_lm__279 omc_CodegenCFunctions_lm__279
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extractParforBodies(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fn, modelica_boolean _a_inFunc);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_extractParforBodies(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fn, modelica_metatype _a_inFunc);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extractParforBodies,2,0) {(void*) boxptr_CodegenCFunctions_extractParforBodies,0}};
+#define boxvar_CodegenCFunctions_extractParforBodies MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extractParforBodies)
+
+
+#define boxptr_CodegenCFunctions_fun__275 omc_CodegenCFunctions_fun__275
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionBodyParModelica(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_boolean _in_a_inFunc);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionBodyParModelica(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_metatype _in_a_inFunc);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyParModelica,2,0) {(void*) boxptr_CodegenCFunctions_functionBodyParModelica,0}};
+#define boxvar_CodegenCFunctions_functionBodyParModelica MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodyParModelica)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionBody(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_boolean _in_a_inFunc, modelica_boolean _in_a_isSimulation);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionBody(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_metatype _in_a_inFunc, modelica_metatype _in_a_isSimulation);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBody,2,0) {(void*) boxptr_CodegenCFunctions_functionBody,0}};
+#define boxvar_CodegenCFunctions_functionBody MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBody)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionBodiesParModelica(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_functions);
+#define boxptr_CodegenCFunctions_functionBodiesParModelica omc_CodegenCFunctions_functionBodiesParModelica
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodiesParModelica,2,0) {(void*) boxptr_CodegenCFunctions_functionBodiesParModelica,0}};
+#define boxvar_CodegenCFunctions_functionBodiesParModelica MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodiesParModelica)
+
+
+#define boxptr_CodegenCFunctions_lm__271 omc_CodegenCFunctions_lm__271
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionBodies(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_functions, modelica_boolean _a_isSimulation);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionBodies(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_functions, modelica_metatype _a_isSimulation);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodies,2,0) {(void*) boxptr_CodegenCFunctions_functionBodies,0}};
+#define boxvar_CodegenCFunctions_functionBodies MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionBodies)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionName(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_boolean _in_a_dotPath);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionName(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_metatype _in_a_dotPath);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionName,2,0) {(void*) boxptr_CodegenCFunctions_functionName,0}};
+#define boxvar_CodegenCFunctions_functionName MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionName)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunDefArgF77(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_extArg);
+#define boxptr_CodegenCFunctions_extFunDefArgF77 omc_CodegenCFunctions_extFunDefArgF77
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunDefArgF77,2,0) {(void*) boxptr_CodegenCFunctions_extFunDefArgF77,0}};
+#define boxvar_CodegenCFunctions_extFunDefArgF77 MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunDefArgF77)
+
+
+#define boxptr_CodegenCFunctions_fun__263 omc_CodegenCFunctions_fun__263
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunDefArg(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_extArg);
+#define boxptr_CodegenCFunctions_extFunDefArg omc_CodegenCFunctions_extFunDefArg
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunDefArg,2,0) {(void*) boxptr_CodegenCFunctions_extFunDefArg,0}};
+#define boxvar_CodegenCFunctions_extFunDefArg MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunDefArg)
+
+
+#define boxptr_CodegenCFunctions_fun__261 omc_CodegenCFunctions_fun__261
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extTypeF77(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_type, modelica_boolean _a_isReference);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_extTypeF77(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_type, modelica_metatype _a_isReference);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extTypeF77,2,0) {(void*) boxptr_CodegenCFunctions_extTypeF77,0}};
+#define boxvar_CodegenCFunctions_extTypeF77 MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extTypeF77)
+
+
+#define boxptr_CodegenCFunctions_fun__257 omc_CodegenCFunctions_fun__257
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extType(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_type, modelica_boolean _a_isInput, modelica_boolean _a_isArray, modelica_boolean _a_returnType);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_extType(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_type, modelica_metatype _a_isInput, modelica_metatype _a_isArray, modelica_metatype _a_returnType);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extType,2,0) {(void*) boxptr_CodegenCFunctions_extType,0}};
+#define boxvar_CodegenCFunctions_extType MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extType)
+
+
+#define boxptr_CodegenCFunctions_fun__252 omc_CodegenCFunctions_fun__252
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extReturnType(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_extArg);
+#define boxptr_CodegenCFunctions_extReturnType omc_CodegenCFunctions_extReturnType
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extReturnType,2,0) {(void*) boxptr_CodegenCFunctions_extReturnType,0}};
+#define boxvar_CodegenCFunctions_extReturnType MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extReturnType)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunDefArgs(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_args, modelica_string _a_language);
+#define boxptr_CodegenCFunctions_extFunDefArgs omc_CodegenCFunctions_extFunDefArgs
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunDefArgs,2,0) {(void*) boxptr_CodegenCFunctions_extFunDefArgs,0}};
+#define boxvar_CodegenCFunctions_extFunDefArgs MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunDefArgs)
+
+
+#define boxptr_CodegenCFunctions_fun__248 omc_CodegenCFunctions_fun__248
+
+
+#define boxptr_CodegenCFunctions_lm__247 omc_CodegenCFunctions_lm__247
+
+
+#define boxptr_CodegenCFunctions_lm__246 omc_CodegenCFunctions_lm__246
+
+
+#define boxptr_CodegenCFunctions_lm__245 omc_CodegenCFunctions_lm__245
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunDefDynamic(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn);
+#define boxptr_CodegenCFunctions_extFunDefDynamic omc_CodegenCFunctions_extFunDefDynamic
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunDefDynamic,2,0) {(void*) boxptr_CodegenCFunctions_extFunDefDynamic,0}};
+#define boxvar_CodegenCFunctions_extFunDefDynamic MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunDefDynamic)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_extFunDef(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn);
+#define boxptr_CodegenCFunctions_extFunDef omc_CodegenCFunctions_extFunDef
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunDef,2,0) {(void*) boxptr_CodegenCFunctions_extFunDef,0}};
+#define boxvar_CodegenCFunctions_extFunDef MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_extFunDef)
+
+
+#define boxptr_CodegenCFunctions_fun__241 omc_CodegenCFunctions_fun__241
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_funArgBoxedDefinition(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var);
+#define boxptr_CodegenCFunctions_funArgBoxedDefinition omc_CodegenCFunctions_funArgBoxedDefinition
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgBoxedDefinition,2,0) {(void*) boxptr_CodegenCFunctions_funArgBoxedDefinition,0}};
+#define boxvar_CodegenCFunctions_funArgBoxedDefinition MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgBoxedDefinition)
+
+
+#define boxptr_CodegenCFunctions_fun__239 omc_CodegenCFunctions_fun__239
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_reconstructKernelArrays(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var, modelica_metatype _a_reconstructedArrs, modelica_metatype *out_out_a_reconstructedArrs);
+#define boxptr_CodegenCFunctions_reconstructKernelArrays omc_CodegenCFunctions_reconstructKernelArrays
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_reconstructKernelArrays,2,0) {(void*) boxptr_CodegenCFunctions_reconstructKernelArrays,0}};
+#define boxvar_CodegenCFunctions_reconstructKernelArrays MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_reconstructKernelArrays)
+
+
+#define boxptr_CodegenCFunctions_fun__237 omc_CodegenCFunctions_fun__237
+
+
+#define boxptr_CodegenCFunctions_fun__236 omc_CodegenCFunctions_fun__236
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_reconstructKernelArraysFromLooptupleVars(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_tupleVar, modelica_metatype _in_a_reconstructedArrs, modelica_metatype *out_out_a_reconstructedArrs);
+#define boxptr_CodegenCFunctions_reconstructKernelArraysFromLooptupleVars omc_CodegenCFunctions_reconstructKernelArraysFromLooptupleVars
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_reconstructKernelArraysFromLooptupleVars,2,0) {(void*) boxptr_CodegenCFunctions_reconstructKernelArraysFromLooptupleVars,0}};
+#define boxvar_CodegenCFunctions_reconstructKernelArraysFromLooptupleVars MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_reconstructKernelArraysFromLooptupleVars)
+
+
+#define boxptr_CodegenCFunctions_fun__234 omc_CodegenCFunctions_fun__234
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_parFunArgDefinitionFromLooptupleVar(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_tupleVar);
+#define boxptr_CodegenCFunctions_parFunArgDefinitionFromLooptupleVar omc_CodegenCFunctions_parFunArgDefinitionFromLooptupleVar
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_parFunArgDefinitionFromLooptupleVar,2,0) {(void*) boxptr_CodegenCFunctions_parFunArgDefinitionFromLooptupleVar,0}};
+#define boxvar_CodegenCFunctions_parFunArgDefinitionFromLooptupleVar MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_parFunArgDefinitionFromLooptupleVar)
+
+
+#define boxptr_CodegenCFunctions_fun__232 omc_CodegenCFunctions_fun__232
+
+
+#define boxptr_CodegenCFunctions_fun__231 omc_CodegenCFunctions_fun__231
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_funArgDefinitionKernelFunctionBody2(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var, modelica_metatype _a_parArgList, modelica_metatype *out_out_a_parArgList);
+#define boxptr_CodegenCFunctions_funArgDefinitionKernelFunctionBody2 omc_CodegenCFunctions_funArgDefinitionKernelFunctionBody2
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgDefinitionKernelFunctionBody2,2,0) {(void*) boxptr_CodegenCFunctions_funArgDefinitionKernelFunctionBody2,0}};
+#define boxvar_CodegenCFunctions_funArgDefinitionKernelFunctionBody2 MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgDefinitionKernelFunctionBody2)
+
+
+#define boxptr_CodegenCFunctions_fun__229 omc_CodegenCFunctions_fun__229
+
+
+#define boxptr_CodegenCFunctions_fun__228 omc_CodegenCFunctions_fun__228
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_funArgDefinitionKernelFunctionBody(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var);
+#define boxptr_CodegenCFunctions_funArgDefinitionKernelFunctionBody omc_CodegenCFunctions_funArgDefinitionKernelFunctionBody
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgDefinitionKernelFunctionBody,2,0) {(void*) boxptr_CodegenCFunctions_funArgDefinitionKernelFunctionBody,0}};
+#define boxvar_CodegenCFunctions_funArgDefinitionKernelFunctionBody MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgDefinitionKernelFunctionBody)
+
+
+#define boxptr_CodegenCFunctions_fun__226 omc_CodegenCFunctions_fun__226
+
+
+#define boxptr_CodegenCFunctions_fun__225 omc_CodegenCFunctions_fun__225
+
+
+#define boxptr_CodegenCFunctions_fun__224 omc_CodegenCFunctions_fun__224
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_tupleOutfunArgDefinitionKernelFunctionInterface(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var);
+#define boxptr_CodegenCFunctions_tupleOutfunArgDefinitionKernelFunctionInterface omc_CodegenCFunctions_tupleOutfunArgDefinitionKernelFunctionInterface
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tupleOutfunArgDefinitionKernelFunctionInterface,2,0) {(void*) boxptr_CodegenCFunctions_tupleOutfunArgDefinitionKernelFunctionInterface,0}};
+#define boxvar_CodegenCFunctions_tupleOutfunArgDefinitionKernelFunctionInterface MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_tupleOutfunArgDefinitionKernelFunctionInterface)
+
+
+#define boxptr_CodegenCFunctions_fun__222 omc_CodegenCFunctions_fun__222
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_funArgDefinitionKernelFunctionInterface(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var);
+#define boxptr_CodegenCFunctions_funArgDefinitionKernelFunctionInterface omc_CodegenCFunctions_funArgDefinitionKernelFunctionInterface
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgDefinitionKernelFunctionInterface,2,0) {(void*) boxptr_CodegenCFunctions_funArgDefinitionKernelFunctionInterface,0}};
+#define boxvar_CodegenCFunctions_funArgDefinitionKernelFunctionInterface MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgDefinitionKernelFunctionInterface)
+
+
+#define boxptr_CodegenCFunctions_fun__220 omc_CodegenCFunctions_fun__220
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_funArgDefinition(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var);
+#define boxptr_CodegenCFunctions_funArgDefinition omc_CodegenCFunctions_funArgDefinition
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgDefinition,2,0) {(void*) boxptr_CodegenCFunctions_funArgDefinition,0}};
+#define boxvar_CodegenCFunctions_funArgDefinition MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgDefinition)
+
+
+#define boxptr_CodegenCFunctions_fun__218 omc_CodegenCFunctions_fun__218
+
+
+#define boxptr_CodegenCFunctions_fun__217 omc_CodegenCFunctions_fun__217
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_funArgName(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var);
+#define boxptr_CodegenCFunctions_funArgName omc_CodegenCFunctions_funArgName
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgName,2,0) {(void*) boxptr_CodegenCFunctions_funArgName,0}};
+#define boxvar_CodegenCFunctions_funArgName MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_funArgName)
+
+
+#define boxptr_CodegenCFunctions_fun__215 omc_CodegenCFunctions_fun__215
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionHeaderKernelFunctionInterfacePrototype(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_fname, modelica_metatype _a_fargs, modelica_metatype _a_outVars);
+#define boxptr_CodegenCFunctions_functionHeaderKernelFunctionInterfacePrototype omc_CodegenCFunctions_functionHeaderKernelFunctionInterfacePrototype
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaderKernelFunctionInterfacePrototype,2,0) {(void*) boxptr_CodegenCFunctions_functionHeaderKernelFunctionInterfacePrototype,0}};
+#define boxvar_CodegenCFunctions_functionHeaderKernelFunctionInterfacePrototype MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaderKernelFunctionInterfacePrototype)
+
+
+#define boxptr_CodegenCFunctions_fun__213 omc_CodegenCFunctions_fun__213
+
+
+#define boxptr_CodegenCFunctions_fun__212 omc_CodegenCFunctions_fun__212
+
+
+#define boxptr_CodegenCFunctions_lm__211 omc_CodegenCFunctions_lm__211
+
+
+#define boxptr_CodegenCFunctions_fun__210 omc_CodegenCFunctions_fun__210
+
+
+#define boxptr_CodegenCFunctions_lm__209 omc_CodegenCFunctions_lm__209
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionHeaderKernelFunctionInterface(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_fname, modelica_metatype _a_fargs, modelica_metatype _a_outVars);
+#define boxptr_CodegenCFunctions_functionHeaderKernelFunctionInterface omc_CodegenCFunctions_functionHeaderKernelFunctionInterface
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaderKernelFunctionInterface,2,0) {(void*) boxptr_CodegenCFunctions_functionHeaderKernelFunctionInterface,0}};
+#define boxvar_CodegenCFunctions_functionHeaderKernelFunctionInterface MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaderKernelFunctionInterface)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionPrototype(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_fname, modelica_metatype _a_fargs, modelica_metatype _a_outVars, modelica_boolean _a_boxed, modelica_metatype _a_visibility, modelica_boolean _a_isSimulation, modelica_boolean _a_isPrototype, modelica_metatype _a_afterBody, modelica_metatype *out_out_a_afterBody);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionPrototype(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fname, modelica_metatype _a_fargs, modelica_metatype _a_outVars, modelica_metatype _a_boxed, modelica_metatype _a_visibility, modelica_metatype _a_isSimulation, modelica_metatype _a_isPrototype, modelica_metatype _a_afterBody, modelica_metatype *out_out_a_afterBody);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionPrototype,2,0) {(void*) boxptr_CodegenCFunctions_functionPrototype,0}};
+#define boxvar_CodegenCFunctions_functionPrototype MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionPrototype)
+
+
+#define boxptr_CodegenCFunctions_lm__191 omc_CodegenCFunctions_lm__191
+
+
+#define boxptr_CodegenCFunctions_lm__190 omc_CodegenCFunctions_lm__190
+
+
+#define boxptr_CodegenCFunctions_fun__188 omc_CodegenCFunctions_fun__188
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionHeaderImpl(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_fname, modelica_metatype _a_fargs, modelica_metatype _a_outVars, modelica_boolean _a_inFunc, modelica_boolean _a_boxed, modelica_metatype _a_visibility, modelica_boolean _a_dynamicLoad, modelica_boolean _a_isSimulation, modelica_metatype _a_staticPrototypes, modelica_metatype *out_out_a_staticPrototypes);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionHeaderImpl(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fname, modelica_metatype _a_fargs, modelica_metatype _a_outVars, modelica_metatype _a_inFunc, modelica_metatype _a_boxed, modelica_metatype _a_visibility, modelica_metatype _a_dynamicLoad, modelica_metatype _a_isSimulation, modelica_metatype _a_staticPrototypes, modelica_metatype *out_out_a_staticPrototypes);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaderImpl,2,0) {(void*) boxptr_CodegenCFunctions_functionHeaderImpl,0}};
+#define boxvar_CodegenCFunctions_functionHeaderImpl MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaderImpl)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionHeaderBoxed(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_fname, modelica_metatype _a_fargs, modelica_metatype _a_outVars, modelica_boolean _a_inFunc, modelica_boolean _a_isBoxed, modelica_metatype _a_visibility, modelica_boolean _a_dynLoad, modelica_boolean _a_isSimulation, modelica_metatype _a_staticPrototypes, modelica_metatype *out_out_a_staticPrototypes);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionHeaderBoxed(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fname, modelica_metatype _a_fargs, modelica_metatype _a_outVars, modelica_metatype _a_inFunc, modelica_metatype _a_isBoxed, modelica_metatype _a_visibility, modelica_metatype _a_dynLoad, modelica_metatype _a_isSimulation, modelica_metatype _a_staticPrototypes, modelica_metatype *out_out_a_staticPrototypes);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaderBoxed,2,0) {(void*) boxptr_CodegenCFunctions_functionHeaderBoxed,0}};
+#define boxvar_CodegenCFunctions_functionHeaderBoxed MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaderBoxed)
+
+
+#define boxptr_CodegenCFunctions_fun__175 omc_CodegenCFunctions_fun__175
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionHeaderNormal(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_fname, modelica_metatype _a_fargs, modelica_metatype _a_outVars, modelica_boolean _a_inFunc, modelica_metatype _a_visibility, modelica_boolean _a_dynLoad, modelica_boolean _a_isSimulation, modelica_metatype _a_staticPrototypes, modelica_metatype *out_out_a_staticPrototypes);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionHeaderNormal(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fname, modelica_metatype _a_fargs, modelica_metatype _a_outVars, modelica_metatype _a_inFunc, modelica_metatype _a_visibility, modelica_metatype _a_dynLoad, modelica_metatype _a_isSimulation, modelica_metatype _a_staticPrototypes, modelica_metatype *out_out_a_staticPrototypes);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaderNormal,2,0) {(void*) boxptr_CodegenCFunctions_functionHeaderNormal,0}};
+#define boxvar_CodegenCFunctions_functionHeaderNormal MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaderNormal)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordDefinitionHeader(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_origName, modelica_string _a_encName, modelica_integer _a_numFields);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_recordDefinitionHeader(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_origName, modelica_metatype _a_encName, modelica_metatype _a_numFields);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDefinitionHeader,2,0) {(void*) boxptr_CodegenCFunctions_recordDefinitionHeader,0}};
+#define boxvar_CodegenCFunctions_recordDefinitionHeader MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDefinitionHeader)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordDefinition(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_origName, modelica_string _a_encName, modelica_string _a_fieldNames, modelica_integer _a_numFields);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_recordDefinition(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_origName, modelica_metatype _a_encName, modelica_metatype _a_fieldNames, modelica_metatype _a_numFields);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDefinition,2,0) {(void*) boxptr_CodegenCFunctions_recordDefinition,0}};
+#define boxvar_CodegenCFunctions_recordDefinition MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDefinition)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_arrayVarAllocInit(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var__cref, modelica_metatype _a_var__type, modelica_metatype _a_var__dims, modelica_metatype _a_value, modelica_boolean _a_bind__outside, modelica_metatype _a_var__kind, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_arrayVarAllocInit(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var__cref, modelica_metatype _a_var__type, modelica_metatype _a_var__dims, modelica_metatype _a_value, modelica_metatype _a_bind__outside, modelica_metatype _a_var__kind, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_arrayVarAllocInit,2,0) {(void*) boxptr_CodegenCFunctions_arrayVarAllocInit,0}};
+#define boxvar_CodegenCFunctions_arrayVarAllocInit MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_arrayVarAllocInit)
+
+
+#define boxptr_CodegenCFunctions_lm__164 omc_CodegenCFunctions_lm__164
+
+
+#define boxptr_CodegenCFunctions_lm__162 omc_CodegenCFunctions_lm__162
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_arrayVarConstLiteralAlias(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var__kind, modelica_metatype _a_value, modelica_boolean _a_bind__outside, modelica_metatype _a_var__name, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_var__name, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_arrayVarConstLiteralAlias(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_var__kind, modelica_metatype _a_value, modelica_metatype _a_bind__outside, modelica_metatype _a_var__name, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_var__name, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_arrayVarConstLiteralAlias,2,0) {(void*) boxptr_CodegenCFunctions_arrayVarConstLiteralAlias,0}};
+#define boxvar_CodegenCFunctions_arrayVarConstLiteralAlias MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_arrayVarConstLiteralAlias)
+
+
+#define boxptr_CodegenCFunctions_fun__157 omc_CodegenCFunctions_fun__157
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordInitOutsideBindings(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_subvar, modelica_integer _in_a_ix, modelica_metatype _in_a_ctor__suffix, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_ctor__suffix, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_recordInitOutsideBindings(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_subvar, modelica_metatype _in_a_ix, modelica_metatype _in_a_ctor__suffix, modelica_metatype _in_a_context, modelica_metatype _in_a_preExp, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_ctor__suffix, modelica_metatype *out_out_a_preExp, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordInitOutsideBindings,2,0) {(void*) boxptr_CodegenCFunctions_recordInitOutsideBindings,0}};
+#define boxvar_CodegenCFunctions_recordInitOutsideBindings MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordInitOutsideBindings)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordVarAllocInit(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_value, modelica_metatype _a_var__cref, modelica_boolean _a_bind__outside, modelica_metatype _a_var__type, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_recordVarAllocInit(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_value, modelica_metatype _a_var__cref, modelica_metatype _a_bind__outside, modelica_metatype _a_var__type, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordVarAllocInit,2,0) {(void*) boxptr_CodegenCFunctions_recordVarAllocInit,0}};
+#define boxvar_CodegenCFunctions_recordVarAllocInit MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordVarAllocInit)
+
+
+#define boxptr_CodegenCFunctions_fun__152 omc_CodegenCFunctions_fun__152
+
+
+#define boxptr_CodegenCFunctions_lm__151 omc_CodegenCFunctions_lm__151
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_simpleVarInit(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ty, modelica_metatype _a_value, modelica_metatype _a_var__cref, modelica_boolean _a_bind__outside, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_simpleVarInit(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_ty, modelica_metatype _a_value, modelica_metatype _a_var__cref, modelica_metatype _a_bind__outside, modelica_metatype _a_context, modelica_metatype _a_varDecls, modelica_metatype _a_varFrees, modelica_metatype _a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_simpleVarInit,2,0) {(void*) boxptr_CodegenCFunctions_simpleVarInit,0}};
+#define boxvar_CodegenCFunctions_simpleVarInit MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_simpleVarInit)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordMemberAllocInit(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var, modelica_metatype _in_a_context, modelica_metatype _in_a_varDecls, modelica_metatype _in_a_varFrees, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varDecls, modelica_metatype *out_out_a_varFrees, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_recordMemberAllocInit omc_CodegenCFunctions_recordMemberAllocInit
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordMemberAllocInit,2,0) {(void*) boxptr_CodegenCFunctions_recordMemberAllocInit,0}};
+#define boxvar_CodegenCFunctions_recordMemberAllocInit MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordMemberAllocInit)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordConstructorDef(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_ctor__name, modelica_string _a_rec__name, modelica_metatype _a_variables);
+#define boxptr_CodegenCFunctions_recordConstructorDef omc_CodegenCFunctions_recordConstructorDef
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordConstructorDef,2,0) {(void*) boxptr_CodegenCFunctions_recordConstructorDef,0}};
+#define boxvar_CodegenCFunctions_recordConstructorDef MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordConstructorDef)
+
+
+#define boxptr_CodegenCFunctions_lm__144 omc_CodegenCFunctions_lm__144
+
+
+#define boxptr_CodegenCFunctions_lm__143 omc_CodegenCFunctions_lm__143
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordMemberCopyToFromExternal(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var, modelica_string _in_a_src__pref, modelica_string _in_a_dst__pref, modelica_boolean _in_a_copy__to, modelica_metatype _in_a_varCopies, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varCopies, modelica_metatype *out_out_a_auxFunction);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_recordMemberCopyToFromExternal(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var, modelica_metatype _in_a_src__pref, modelica_metatype _in_a_dst__pref, modelica_metatype _in_a_copy__to, modelica_metatype _in_a_varCopies, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varCopies, modelica_metatype *out_out_a_auxFunction);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordMemberCopyToFromExternal,2,0) {(void*) boxptr_CodegenCFunctions_recordMemberCopyToFromExternal,0}};
+#define boxvar_CodegenCFunctions_recordMemberCopyToFromExternal MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordMemberCopyToFromExternal)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordMemberCopy(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_var, modelica_string _in_a_src__pref, modelica_string _in_a_dst__pref, modelica_metatype _in_a_varCopies, modelica_metatype _in_a_auxFunction, modelica_metatype *out_out_a_varCopies, modelica_metatype *out_out_a_auxFunction);
+#define boxptr_CodegenCFunctions_recordMemberCopy omc_CodegenCFunctions_recordMemberCopy
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordMemberCopy,2,0) {(void*) boxptr_CodegenCFunctions_recordMemberCopy,0}};
+#define boxvar_CodegenCFunctions_recordMemberCopy MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordMemberCopy)
+
+
+#define boxptr_CodegenCFunctions_fun__136 omc_CodegenCFunctions_fun__136
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordCreateFromVarsDef(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_rec__name, modelica_metatype _a_variables);
+#define boxptr_CodegenCFunctions_recordCreateFromVarsDef omc_CodegenCFunctions_recordCreateFromVarsDef
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordCreateFromVarsDef,2,0) {(void*) boxptr_CodegenCFunctions_recordCreateFromVarsDef,0}};
+#define boxvar_CodegenCFunctions_recordCreateFromVarsDef MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordCreateFromVarsDef)
+
+
+#define boxptr_CodegenCFunctions_lm__134 omc_CodegenCFunctions_lm__134
+
+
+#define boxptr_CodegenCFunctions_lm__132 omc_CodegenCFunctions_lm__132
+
+
+#define boxptr_CodegenCFunctions_lm__131 omc_CodegenCFunctions_lm__131
+
+
+#define boxptr_CodegenCFunctions_fun__130 omc_CodegenCFunctions_fun__130
+
+
+#define boxptr_CodegenCFunctions_fun__129 omc_CodegenCFunctions_fun__129
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordCopyExternalDefs(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_rec__name, modelica_metatype _a_variables);
+#define boxptr_CodegenCFunctions_recordCopyExternalDefs omc_CodegenCFunctions_recordCopyExternalDefs
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordCopyExternalDefs,2,0) {(void*) boxptr_CodegenCFunctions_recordCopyExternalDefs,0}};
+#define boxvar_CodegenCFunctions_recordCopyExternalDefs MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordCopyExternalDefs)
+
+
+#define boxptr_CodegenCFunctions_lm__127 omc_CodegenCFunctions_lm__127
+
+
+#define boxptr_CodegenCFunctions_lm__126 omc_CodegenCFunctions_lm__126
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordDisownDef(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_rec__name, modelica_metatype _a_variables);
+#define boxptr_CodegenCFunctions_recordDisownDef omc_CodegenCFunctions_recordDisownDef
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDisownDef,2,0) {(void*) boxptr_CodegenCFunctions_recordDisownDef,0}};
+#define boxvar_CodegenCFunctions_recordDisownDef MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDisownDef)
+
+
+#define boxptr_CodegenCFunctions_fun__124 omc_CodegenCFunctions_fun__124
+
+
+#define boxptr_CodegenCFunctions_lm__123 omc_CodegenCFunctions_lm__123
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordRetainDef(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_rec__name, modelica_metatype _a_variables);
+#define boxptr_CodegenCFunctions_recordRetainDef omc_CodegenCFunctions_recordRetainDef
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordRetainDef,2,0) {(void*) boxptr_CodegenCFunctions_recordRetainDef,0}};
+#define boxvar_CodegenCFunctions_recordRetainDef MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordRetainDef)
+
+
+#define boxptr_CodegenCFunctions_fun__121 omc_CodegenCFunctions_fun__121
+
+
+#define boxptr_CodegenCFunctions_lm__120 omc_CodegenCFunctions_lm__120
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordReleaseDef(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_rec__name, modelica_metatype _a_variables);
+#define boxptr_CodegenCFunctions_recordReleaseDef omc_CodegenCFunctions_recordReleaseDef
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordReleaseDef,2,0) {(void*) boxptr_CodegenCFunctions_recordReleaseDef,0}};
+#define boxvar_CodegenCFunctions_recordReleaseDef MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordReleaseDef)
+
+
+#define boxptr_CodegenCFunctions_fun__118 omc_CodegenCFunctions_fun__118
+
+
+#define boxptr_CodegenCFunctions_lm__117 omc_CodegenCFunctions_lm__117
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordCopyDef(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_rec__name, modelica_metatype _a_variables);
+#define boxptr_CodegenCFunctions_recordCopyDef omc_CodegenCFunctions_recordCopyDef
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordCopyDef,2,0) {(void*) boxptr_CodegenCFunctions_recordCopyDef,0}};
+#define boxvar_CodegenCFunctions_recordCopyDef MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordCopyDef)
+
+
+#define boxptr_CodegenCFunctions_lm__115 omc_CodegenCFunctions_lm__115
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordDeclarationFullHeader(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_recDecl);
+#define boxptr_CodegenCFunctions_recordDeclarationFullHeader omc_CodegenCFunctions_recordDeclarationFullHeader
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDeclarationFullHeader,2,0) {(void*) boxptr_CodegenCFunctions_recordDeclarationFullHeader,0}};
+#define boxvar_CodegenCFunctions_recordDeclarationFullHeader MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDeclarationFullHeader)
+
+
+#define boxptr_CodegenCFunctions_lm__110 omc_CodegenCFunctions_lm__110
+
+
+#define boxptr_CodegenCFunctions_lm__109 omc_CodegenCFunctions_lm__109
+
+
+#define boxptr_CodegenCFunctions_lm__107 omc_CodegenCFunctions_lm__107
+
+
+#define boxptr_CodegenCFunctions_lm__106 omc_CodegenCFunctions_lm__106
+
+
+#define boxptr_CodegenCFunctions_lm__105 omc_CodegenCFunctions_lm__105
+
+
+#define boxptr_CodegenCFunctions_lm__104 omc_CodegenCFunctions_lm__104
+
+
+#define boxptr_CodegenCFunctions_lm__102 omc_CodegenCFunctions_lm__102
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordDeclarationExtraCtor(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_recDecl);
+#define boxptr_CodegenCFunctions_recordDeclarationExtraCtor omc_CodegenCFunctions_recordDeclarationExtraCtor
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDeclarationExtraCtor,2,0) {(void*) boxptr_CodegenCFunctions_recordDeclarationExtraCtor,0}};
+#define boxvar_CodegenCFunctions_recordDeclarationExtraCtor MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDeclarationExtraCtor)
+
+
+#define boxptr_CodegenCFunctions_lm__99 omc_CodegenCFunctions_lm__99
+
+
+#define boxptr_CodegenCFunctions_lm__97 omc_CodegenCFunctions_lm__97
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordDeclarationHeader(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_recDecl);
+#define boxptr_CodegenCFunctions_recordDeclarationHeader omc_CodegenCFunctions_recordDeclarationHeader
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDeclarationHeader,2,0) {(void*) boxptr_CodegenCFunctions_recordDeclarationHeader,0}};
+#define boxvar_CodegenCFunctions_recordDeclarationHeader MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDeclarationHeader)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_recordDeclaration(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_recDecl);
+#define boxptr_CodegenCFunctions_recordDeclaration omc_CodegenCFunctions_recordDeclaration
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDeclaration,2,0) {(void*) boxptr_CodegenCFunctions_recordDeclaration,0}};
+#define boxvar_CodegenCFunctions_recordDeclaration MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_recordDeclaration)
+
+
+#define boxptr_CodegenCFunctions_lm__93 omc_CodegenCFunctions_lm__93
+
+
+#define boxptr_CodegenCFunctions_lm__91 omc_CodegenCFunctions_lm__91
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionHeaderParallelImpl(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_fname, modelica_metatype _a_fargs, modelica_metatype _a_outVars, modelica_boolean _a_inFunc, modelica_boolean _a_boxed);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionHeaderParallelImpl(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_fname, modelica_metatype _a_fargs, modelica_metatype _a_outVars, modelica_metatype _a_inFunc, modelica_metatype _a_boxed);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaderParallelImpl,2,0) {(void*) boxptr_CodegenCFunctions_functionHeaderParallelImpl,0}};
+#define boxvar_CodegenCFunctions_functionHeaderParallelImpl MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaderParallelImpl)
+
+
+#define boxptr_CodegenCFunctions_fun__89 omc_CodegenCFunctions_fun__89
+
+
+#define boxptr_CodegenCFunctions_fun__88 omc_CodegenCFunctions_fun__88
+
+
+#define boxptr_CodegenCFunctions_lm__87 omc_CodegenCFunctions_lm__87
+
+
+#define boxptr_CodegenCFunctions_lm__86 omc_CodegenCFunctions_lm__86
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_parallelFunctionHeader(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_boolean _in_a_inFunc);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_parallelFunctionHeader(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_metatype _in_a_inFunc);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_parallelFunctionHeader,2,0) {(void*) boxptr_CodegenCFunctions_parallelFunctionHeader,0}};
+#define boxvar_CodegenCFunctions_parallelFunctionHeader MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_parallelFunctionHeader)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionHeader(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_boolean _in_a_inFunc, modelica_boolean _in_a_isSimulation, modelica_metatype _in_a_staticPrototypes, modelica_metatype *out_out_a_staticPrototypes);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionHeader(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fn, modelica_metatype _in_a_inFunc, modelica_metatype _in_a_isSimulation, modelica_metatype _in_a_staticPrototypes, modelica_metatype *out_out_a_staticPrototypes);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeader,2,0) {(void*) boxptr_CodegenCFunctions_functionHeader,0}};
+#define boxvar_CodegenCFunctions_functionHeader MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeader)
+
+
+#define boxptr_CodegenCFunctions_fun__82 omc_CodegenCFunctions_fun__82
+
+
+#define boxptr_CodegenCFunctions_lm__81 omc_CodegenCFunctions_lm__81
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_parallelFunctionHeadersImpl(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_functions);
+#define boxptr_CodegenCFunctions_parallelFunctionHeadersImpl omc_CodegenCFunctions_parallelFunctionHeadersImpl
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_parallelFunctionHeadersImpl,2,0) {(void*) boxptr_CodegenCFunctions_parallelFunctionHeadersImpl,0}};
+#define boxvar_CodegenCFunctions_parallelFunctionHeadersImpl MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_parallelFunctionHeadersImpl)
+
+
+#define boxptr_CodegenCFunctions_lm__78 omc_CodegenCFunctions_lm__78
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionHeadersParModelica(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_filePrefix, modelica_metatype _a_functions);
+#define boxptr_CodegenCFunctions_functionHeadersParModelica omc_CodegenCFunctions_functionHeadersParModelica
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeadersParModelica,2,0) {(void*) boxptr_CodegenCFunctions_functionHeadersParModelica,0}};
+#define boxvar_CodegenCFunctions_functionHeadersParModelica MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeadersParModelica)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionHeaders(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_functions, modelica_boolean _a_isSimulation, modelica_metatype _a_staticPrototypes, modelica_metatype *out_out_a_staticPrototypes);
+DLLModelDirection
+modelica_metatype boxptr_CodegenCFunctions_functionHeaders(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_functions, modelica_metatype _a_isSimulation, modelica_metatype _a_staticPrototypes, modelica_metatype *out_out_a_staticPrototypes);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaders,2,0) {(void*) boxptr_CodegenCFunctions_functionHeaders,0}};
+#define boxvar_CodegenCFunctions_functionHeaders MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionHeaders)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_externalFunctionIncludes(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_includes);
+#define boxptr_CodegenCFunctions_externalFunctionIncludes omc_CodegenCFunctions_externalFunctionIncludes
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_externalFunctionIncludes,2,0) {(void*) boxptr_CodegenCFunctions_externalFunctionIncludes,0}};
+#define boxvar_CodegenCFunctions_externalFunctionIncludes MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_externalFunctionIncludes)
+
+
+#define boxptr_CodegenCFunctions_lm__73 omc_CodegenCFunctions_lm__73
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_commonHeader(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_filePrefix);
+#define boxptr_CodegenCFunctions_commonHeader omc_CodegenCFunctions_commonHeader
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_commonHeader,2,0) {(void*) boxptr_CodegenCFunctions_commonHeader,0}};
+#define boxvar_CodegenCFunctions_commonHeader MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_commonHeader)
+
+
+#define boxptr_CodegenCFunctions_fun__70 omc_CodegenCFunctions_fun__70
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionsMakefile(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_fnCode);
+#define boxptr_CodegenCFunctions_functionsMakefile omc_CodegenCFunctions_functionsMakefile
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionsMakefile,2,0) {(void*) boxptr_CodegenCFunctions_functionsMakefile,0}};
+#define boxvar_CodegenCFunctions_functionsMakefile MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionsMakefile)
+
+
+#define boxptr_CodegenCFunctions_lm__67 omc_CodegenCFunctions_lm__67
+
+
+#define boxptr_CodegenCFunctions_fun__64 omc_CodegenCFunctions_fun__64
+
+
+#define boxptr_CodegenCFunctions_lm__60 omc_CodegenCFunctions_lm__60
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionsHeaderFile(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_filePrefix, modelica_metatype _a_mainFunction, modelica_metatype _a_functions, modelica_metatype _a_extraRecordDecls, modelica_metatype _a_staticPrototypes, modelica_metatype *out_out_a_staticPrototypes);
+#define boxptr_CodegenCFunctions_functionsHeaderFile omc_CodegenCFunctions_functionsHeaderFile
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionsHeaderFile,2,0) {(void*) boxptr_CodegenCFunctions_functionsHeaderFile,0}};
+#define boxvar_CodegenCFunctions_functionsHeaderFile MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionsHeaderFile)
+
+
+#define boxptr_CodegenCFunctions_fun__58 omc_CodegenCFunctions_fun__58
+
+
+#define boxptr_CodegenCFunctions_lm__57 omc_CodegenCFunctions_lm__57
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_functionsFile(threadData_t *threadData, modelica_metatype _txt, modelica_string _a_filePrefix, modelica_metatype _a_mainFunction, modelica_metatype _a_functions, modelica_metatype _a_literals, modelica_metatype _a_staticPrototypes, modelica_metatype *out_out_a_staticPrototypes);
+#define boxptr_CodegenCFunctions_functionsFile omc_CodegenCFunctions_functionsFile
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionsFile,2,0) {(void*) boxptr_CodegenCFunctions_functionsFile,0}};
+#define boxvar_CodegenCFunctions_functionsFile MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_functionsFile)
+
+
+#define boxptr_CodegenCFunctions_fun__55 omc_CodegenCFunctions_fun__55
+
+
+#define boxptr_CodegenCFunctions_fun__54 omc_CodegenCFunctions_fun__54
+
+
+#define boxptr_CodegenCFunctions_lm__52 omc_CodegenCFunctions_lm__52
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_translateFunctionHeaderFiles(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_functionCode);
+#define boxptr_CodegenCFunctions_translateFunctionHeaderFiles omc_CodegenCFunctions_translateFunctionHeaderFiles
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_translateFunctionHeaderFiles,2,0) {(void*) boxptr_CodegenCFunctions_translateFunctionHeaderFiles,0}};
+#define boxvar_CodegenCFunctions_translateFunctionHeaderFiles MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_translateFunctionHeaderFiles)
+
+
+#define boxptr_CodegenCFunctions_fun__50 omc_CodegenCFunctions_fun__50
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_translateFunctions(threadData_t *threadData, modelica_metatype _in_txt, modelica_metatype _in_a_functionCode);
+#define boxptr_CodegenCFunctions_translateFunctions omc_CodegenCFunctions_translateFunctions
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_translateFunctions,2,0) {(void*) boxptr_CodegenCFunctions_translateFunctions,0}};
+#define boxvar_CodegenCFunctions_translateFunctions MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_translateFunctions)
+
+
+#define boxptr_CodegenCFunctions_fun__47 omc_CodegenCFunctions_fun__47
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_mainTop(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_mainBody, modelica_string _a_url, modelica_metatype *out_out_a_mainBody);
+#define boxptr_CodegenCFunctions_mainTop omc_CodegenCFunctions_mainTop
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_mainTop,2,0) {(void*) boxptr_CodegenCFunctions_mainTop,0}};
+#define boxvar_CodegenCFunctions_mainTop MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_mainTop)
+
+
+DLLModelDirection
+modelica_metatype omc_CodegenCFunctions_generateEntryPoint(threadData_t *threadData, modelica_metatype _txt, modelica_metatype _a_entryPoint, modelica_string _a_url);
+#define boxptr_CodegenCFunctions_generateEntryPoint omc_CodegenCFunctions_generateEntryPoint
+static const MMC_DEFSTRUCTLIT(boxvar_lit_CodegenCFunctions_generateEntryPoint,2,0) {(void*) boxptr_CodegenCFunctions_generateEntryPoint,0}};
+#define boxvar_CodegenCFunctions_generateEntryPoint MMC_REFSTRUCTLIT(boxvar_lit_CodegenCFunctions_generateEntryPoint)
+
+#ifdef __cplusplus
+}
+#endif
+#endif

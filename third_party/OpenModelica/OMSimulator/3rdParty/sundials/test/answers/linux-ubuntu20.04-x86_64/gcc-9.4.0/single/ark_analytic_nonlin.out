@@ -1,0 +1,32 @@
+
+Analytical ODE test problem:
+   reltol = 1.0e-06
+   abstol = 1.0e-10
+
+        t           u
+   ---------------------
+    1.000000    0.916291
+    2.000000    1.609438
+    3.000000    2.140066
+    4.000000    2.564949
+    5.000000    2.917771
+    6.000000    3.218876
+    7.000000    3.481241
+    8.000000    3.713572
+    9.000000    3.921974
+   10.000000    4.110874
+   ---------------------
+
+Final Statistics:
+Current time                  = 10.1588
+Steps                         = 47
+Step attempts                 = 47
+Stability limited steps       = 0
+Accuracy limited steps        = 47
+Error test fails              = 0
+NLS step fails                = 0
+Inequality constraint fails   = 0
+Initial step size             = 3.45267e-08
+Last step size                = 0.810828
+Current step size             = 0.880152
+RHS fn evals                  = 189

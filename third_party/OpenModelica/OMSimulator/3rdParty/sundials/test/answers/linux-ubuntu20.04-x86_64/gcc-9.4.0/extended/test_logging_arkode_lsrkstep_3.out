@@ -1,0 +1,22 @@
+Start LSRKStep Logging test
+                         t                         y                     y err
+------------------------------------------------------------------------------
+  0.000000000000000000e+00  0.000000000000000000e+00  0.000000000000000000e+00
+  9.072930259725349935e-13  9.072930259725349935e-13  0.000000000000000000e+00
+  9.073837552751322471e-09  9.073837552751322221e-09  8.077935669463160887e-28
+  1.905324427472583212e-07  1.905324427472560156e-07  2.584939414228211484e-26
+------------------------------------------------------------------------------
+Current time                  = 1.90532442747258321e-07
+Steps                         = 3
+Step attempts                 = 3
+Stability limited steps       = 0
+Accuracy limited steps        = 3
+Error test fails              = 0
+NLS step fails                = 0
+Inequality constraint fails   = 0
+Initial step size             = 9.07293025972534994e-13
+Last step size                = 1.81458605194506999e-07
+Current step size             = 3.62917210389013997e-06
+RHS fn evals                  = 29
+Number of stages used         = 9
+End LSRKStep Logging test

@@ -1,0 +1,13 @@
+/*! \mainpage OMOptim
+
+OMOptim is an optimization software dedicated to optimization.
+
+It is based on OMOptimLib which itself is based on OMOptimBasis.
+
+\image html Images/CodeStructureOMOptim.png "Code architecture" width=10cm
+
+\section Project
+Each user session corresponds to a project (class Project). Only one project is loaded at a time. See \ref pageProject for more information.
+
+
+ **/

@@ -1,0 +1,12 @@
+misc
+ColPack
+*.a
+*.exe
+*.o
+*.so
+.svn/
+/ColPack
+/Makefile
+/build
+lib/
+cmake

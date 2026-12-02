@@ -1,0 +1,6 @@
+#include "EABase.h"
+#include "NSGA2/NSGA2.h"
+#include "SPEA2/SPEA2.h"
+#include "SPEA2Adaptative/SPEA2Adapt.h"
+//#include "PSO/PSO.h"
+#include "SA1/SA1.h"

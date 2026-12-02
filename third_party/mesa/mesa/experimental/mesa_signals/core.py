@@ -1,0 +1,935 @@
+"""Core implementation of Mesa's reactive programming system.
+
+This module provides the foundational classes for Mesa's observable/reactive programming
+functionality:
+
+- BaseObservable: Abstract base class defining the interface for all observables
+- Observable: Main class for creating observable properties that emit change signals
+- computed_property: Decorator for creating properties that automatically update based on dependencies
+- HasEmitters: Mixin class that enables an object to contain and manage observables
+- emit: Decorator for methods that emit signals
+
+The module implements a robust reactive system where changes to observable properties
+automatically trigger updates to dependent computed values and notify subscribed
+observers. This enables building models with complex interdependencies while maintaining
+clean separation of concerns.
+"""
+
+from __future__ import annotations
+
+import functools
+import weakref
+from collections import defaultdict, namedtuple
+from collections.abc import Callable, Generator, Iterable, MutableSequence
+from typing import Any, ClassVar, Literal
+
+from mesa.experimental.mesa_signals.signals_util import (
+    ALL,
+    Message,
+    SignalType,
+    _has_changed,
+    create_weakref,
+)
+
+from .signal_types import ObservableSignals
+
+__all__ = [
+    "BaseObservable",
+    "HasEmitters",
+    "Observable",
+    "computed_property",
+    "emit",
+]
+
+
+ObservableName = str | type(ALL) | Iterable[str]
+SignalSpec = str | SignalType | type(ALL) | Iterable[str | SignalType]
+
+
+_hashable_signal = namedtuple("_HashableSignal", "instance name")
+
+_NO_FALLBACK = object()  # sentinel: no fallback value was given
+
+CURRENT_COMPUTED: ComputedState | None = None  # the current Computed that is evaluating
+PROCESSING_SIGNALS: set[_hashable_signal] = set()
+
+
+class BaseObservable:
+    """Base class for all Observables.
+
+    An Observable is a descriptor declared as a class attribute of a
+    HasEmitters subclass. It stores its value on the instance as ``_<name>``
+    and defines the signal types it can emit (``signal_types``). Subclasses
+    decide when to emit them.
+    """
+
+    signal_types: type[SignalType] = SignalType
+
+    def __init__(self, fallback_value=None):
+        """Initialize a BaseObservable.
+
+        Args:
+            fallback_value: value to use before the attribute has been
+                assigned. What that means is up to the subclass. Observable
+                returns it on read and reports it as ``old`` for the first
+                assignment; ContinuousState uses it as its initial value;
+                ObservableList ignores it, so reading an unassigned
+                ObservableList raises AttributeError.
+        """
+        super().__init__()
+        self.public_name: str
+        self.private_name: str
+        self.fallback_value = fallback_value
+
+    def __get__(self, instance: HasEmitters, owner):  # noqa: D105
+        # Class-level access (e.g. ``MyAgent.value``) returns the descriptor
+        # itself, following the standard descriptor protocol used by ``property``.
+        if instance is None:
+            return self
+
+        value = self._get_value(instance)
+
+        if CURRENT_COMPUTED is not None:
+            if isinstance(value, MutableSequence):
+                # Pass None for mutable sequences to prevent memory leaks and
+                # ensure in-place mutations bypass the `old != new` check.
+                CURRENT_COMPUTED._record_access(instance, self.public_name, None)
+            else:
+                # there is a computed dependent on this Observable, so let's add
+                # this Observable as a parent
+                CURRENT_COMPUTED._record_access(instance, self.public_name, value)
+
+            # fixme, this can be done more cleanly
+            #  problem here is that we cannot use self (i.e., the observable), we need to add the instance as well
+            PROCESSING_SIGNALS.add(_hashable_signal(instance, self.public_name))
+
+        return value
+
+    def _get_value(self, instance: HasEmitters):
+        """Return the stored value; raises AttributeError if never assigned."""
+        return getattr(instance, self.private_name)
+
+    def __set_name__(self, owner: HasEmitters, name: str):  # noqa: D105
+        self.public_name = name
+        self.private_name = f"_{name}"
+
+    def __set__(self, instance: HasEmitters, value):  # noqa: D105
+        raise NotImplementedError(
+            f"{type(self).__name__} must implement __set__ to store values and "
+            "emit its signals"
+        )
+
+    def __str__(self):  # noqa: D105
+        return f"{self.__class__.__name__}: {self.public_name}"
+
+
+class Observable(BaseObservable):
+    """Observable descriptor.
+
+    Assigning a value to an Observable emits ObservableSignals.CHANGED to its
+    subscribers if the new value differs from the current one, compared with
+    ``!=``. Assigning an equal value emits nothing. If the comparison has no
+    single truth value, as for NumPy arrays with more than one element, the
+    assignment is treated as a change.
+
+    Observables signal on assignment only. Changes made in place to a mutable
+    value are not observed: appending to a list, setting an element of a NumPy
+    array, or changing an attribute of an object held in the Observable. To
+    signal such a change, assign a new value. For lists, use ObservableList,
+    which also signals changes made in place.
+
+    Assign an initial value in ``__init__``. Reading an Observable before it
+    has been assigned raises AttributeError, unless it was created with a
+    ``fallback_value``, which is returned instead. The fallback is shared by
+    all instances, so use an immutable value. The value is stored on the
+    instance as ``_<name>``; setting that attribute directly bypasses the
+    signal.
+
+    Subscribers receive a Message whose ``additional_kwargs`` hold the ``old``
+    and ``new`` values. For the first assignment, ``old`` is the
+    ``fallback_value``, or None if there is none. Assigning a value equal to
+    the fallback therefore emits nothing.
+
+    Examples:
+        >>> from mesa.experimental.mesa_signals import (
+        ...     HasEmitters, Observable, ObservableSignals
+        ... )
+        >>> class Wallet(HasEmitters):
+        ...     balance = Observable()
+        ...     def __init__(self):
+        ...         super().__init__()
+        ...         self.balance = 0
+        >>> def report(message):
+        ...     print(message.name, message.additional_kwargs)
+        >>> wallet = Wallet()
+        >>> wallet.observe("balance", ObservableSignals.CHANGED, report)
+        >>> wallet.balance = 5
+        balance {'old': 0, 'new': 5}
+        >>> wallet.balance = 5  # an equal value emits nothing
+
+        With a ``fallback_value``, an unassigned Observable can be read, and
+        the fallback is the ``old`` value of the first assignment:
+
+        >>> class Meter(HasEmitters):
+        ...     reading = Observable(fallback_value=0)
+        >>> meter = Meter()
+        >>> meter.reading
+        0
+        >>> meter.observe("reading", ObservableSignals.CHANGED, report)
+        >>> meter.reading = 3
+        reading {'old': 0, 'new': 3}
+
+    """
+
+    # fixme: when we go to 3.13, we might explore changing this into a property
+    #    instead of descriptor, which is likely to be more performant
+    signal_types = ObservableSignals
+
+    def __init__(self, fallback_value=_NO_FALLBACK):
+        """Initialize an Observable.
+
+        Args:
+            fallback_value: value returned when the Observable is read before
+                it has been assigned, and the old value for the first
+                assignment. It is shared by all instances, so use an immutable
+                value. Without it, reading before assignment raises
+                AttributeError.
+        """
+        super().__init__(fallback_value=fallback_value)
+
+    def _get_value(self, instance: HasEmitters):
+        if self.fallback_value is _NO_FALLBACK:
+            return getattr(instance, self.private_name)
+        return getattr(instance, self.private_name, self.fallback_value)
+
+    def __set__(self, instance: HasEmitters, value):  # noqa D103
+        if (
+            CURRENT_COMPUTED is not None
+            and _hashable_signal(instance, self.public_name) in PROCESSING_SIGNALS
+        ):
+            raise ValueError(
+                f"cyclical dependency detected: Computed({CURRENT_COMPUTED.name}) tries to change "
+                f"{instance.__class__.__name__}.{self.public_name} while also being dependent on it"
+            )
+
+        send_notify = False
+        old_value = None
+        if instance._has_subscribers(self.public_name, ObservableSignals.CHANGED):
+            fallback = (
+                None if self.fallback_value is _NO_FALLBACK else self.fallback_value
+            )
+            old_value = getattr(instance, self.private_name, fallback)
+            if _has_changed(old_value, value):
+                send_notify = True
+        setattr(instance, self.private_name, value)
+
+        if send_notify:
+            instance.notify(
+                self.public_name,
+                ObservableSignals.CHANGED,
+                old=old_value,
+                new=value,
+            )
+            PROCESSING_SIGNALS.clear()  # we have notified our children, so we can clear this out
+
+
+class ComputedState:
+    """Internal class to hold the state of a computed property for a specific instance."""
+
+    __slots__ = [
+        "__weakref__",
+        "dependencies",
+        "func",
+        "is_dirty",
+        "name",
+        "owner",
+        "parents",
+        "value",
+    ]
+
+    def __init__(
+        self,
+        owner: HasEmitters,
+        name: str,
+        func: Callable,
+        dependencies: Iterable[tuple[str, str | SignalType]] | None = None,
+    ):
+        """Initialize a ComputedState.
+
+        Args:
+            owner: the HasEmitters instance on which this state is defined
+            name: the name of the computed property
+            func: the computation function
+            dependencies: optional iterable of explicit dependencies to track
+        """
+        self.owner = owner
+        self.name = name
+        self.func = func
+        self.value = None
+        self.is_dirty = True
+        self.parents: weakref.WeakKeyDictionary[HasEmitters, dict[str, Any]] = (
+            weakref.WeakKeyDictionary()
+        )
+        self.dependencies: list[tuple[str, SignalType]] = []
+
+        if dependencies:
+            for dep_spec in dependencies:
+                if isinstance(dep_spec, tuple) and len(dep_spec) >= 2:
+                    obs_name = dep_spec[0]
+                    signal_types = dep_spec[1:]
+                    for signal_type in signal_types:
+                        owner.observe(obs_name, signal_type, self._set_dirty)
+                        self.dependencies.append((obs_name, signal_type))
+                elif isinstance(dep_spec, tuple) and len(dep_spec) == 1:
+                    obs_name = dep_spec[0]
+                    owner.observe(obs_name, ALL, self._set_dirty)
+                    self.dependencies.append((obs_name, ALL))
+
+    def _set_dirty(self, signal):
+        if not self.is_dirty:
+            self.is_dirty = True
+            self.owner.notify(self.name, ObservableSignals.CHANGED, old=self.value)
+
+    def _record_access(
+        self, parent: HasEmitters, name: str, current_value: Any
+    ) -> None:
+        """Records access to a parent Observable.
+
+        Args:
+            parent: the HasEmitters instance to which the Observable belongs
+            name: the public name of the Observable
+            current_value: the current value of the Observable
+
+        """
+        try:
+            self.parents[parent][name] = current_value
+        except KeyError:
+            self.parents[parent] = {name: current_value}
+
+    def evaluate(self) -> Any:
+        """Recompute the value by calling self.func, tracking dependencies as it runs.
+
+        Any Observable read during the call is recorded as a dependency, and
+        subscriptions are updated so this state is marked dirty again when
+        one of them changes. On success, value is updated and is_dirty is
+        cleared.
+
+        Raises:
+            Exception: Any exception raised by self.func propagates
+                unchanged. parents is restored to its prior state and
+                is_dirty is left set, so the caller may retry later.
+
+        Returns:
+            The newly computed value.
+        """
+        global CURRENT_COMPUTED  # noqa: PLW0603
+
+        old_computed = CURRENT_COMPUTED
+        # Save and reset PROCESSING_SIGNALS so that `self.func` accessing an
+        # Observable that is itself derived from this same ComputedState
+        # (e.g. a rate function reading the ContinuousState it drives) does
+        # not falsely trigger a cyclical-dependency error.
+        old_processing = set(PROCESSING_SIGNALS)
+        PROCESSING_SIGNALS.clear()
+
+        CURRENT_COMPUTED = self
+        old_parents = self.parents
+        self.parents = weakref.WeakKeyDictionary()
+
+        try:
+            self.value = self.func(self.owner)
+        except Exception:
+            self.parents = old_parents
+            raise
+        finally:
+            CURRENT_COMPUTED = old_computed
+            PROCESSING_SIGNALS.update(old_processing)
+
+        # Diffing engine: subscribe/unsubscribe as dependencies come and go.
+        old_deps = {(p, attr) for p, attrs in old_parents.items() for attr in attrs}
+        new_deps = {(p, attr) for p, attrs in self.parents.items() for attr in attrs}
+
+        for p, attr in old_deps - new_deps:
+            p.unobserve(attr, ALL, self._set_dirty)
+        for p, attr in new_deps - old_deps:
+            p.observe(attr, ALL, self._set_dirty)
+
+        self.is_dirty = False
+        return self.value
+
+
+class ComputedProperty(property):
+    """A custom property class to identify computed properties."""
+
+    signal_types = ObservableSignals
+
+
+def computed_property(
+    func: Callable | None = None,
+    *,
+    dependencies: Iterable[tuple[str, str | SignalType]] | None = None,
+) -> property:
+    """Decorator to create a computed property.
+
+    Acts like @property, but the value is cached. The Observables read while
+    computing it become its dependencies. When a dependency signals a change,
+    the cached value is marked stale and ObservableSignals.CHANGED is emitted
+    for the computed property, with only ``old`` in the message: the new value
+    is computed the next time the property is read, not when the dependency
+    changes.
+
+    A computed property must not assign to an Observable it depends on; doing
+    so raises ValueError (cyclical dependency).
+
+    Args:
+        func: The function to be decorated.
+        dependencies: Optional iterable of (observable_name, signal_type) tuples to explicitly track.
+    """
+
+    def decorator(computation_func):
+        key = f"_computed_{computation_func.__name__}"
+
+        @functools.wraps(computation_func)
+        def wrapper(self: HasEmitters):
+            if not hasattr(self, key):
+                state = ComputedState(
+                    self,
+                    computation_func.__name__,
+                    computation_func,
+                    dependencies=dependencies,
+                )
+                setattr(self, key, state)
+            else:
+                state = getattr(self, key)
+
+            if state.is_dirty:
+                changed = False
+
+                # Check if parents actually changed
+                if not state.parents:
+                    changed = True
+                else:
+                    for parent, observations in state.parents.items():
+                        if parent is None:
+                            changed = True
+                            break
+                        for attr, old_val in observations.items():
+                            current_val = getattr(parent, attr)
+                            if _has_changed(old_val, current_val):
+                                changed = True
+                                break
+                        if changed:
+                            break
+
+                if changed:
+                    state.evaluate()
+
+                state.is_dirty = False
+
+            if CURRENT_COMPUTED is not None:
+                CURRENT_COMPUTED._record_access(
+                    self, computation_func.__name__, state.value
+                )
+
+            return state.value
+
+        return ComputedProperty(wrapper)
+
+    if func is None:
+        # Called with arguments: @computed_property(dependencies=...)
+        return decorator
+    else:
+        # Called without arguments: @computed_property
+        return decorator(func)
+
+
+class HasEmitters:
+    """Mixin that lets an object hold Observables and emit signals.
+
+    Declare Observables, ObservableLists and computed properties as class
+    attributes; HasEmitters discovers them when the subclass is created. A
+    subclass's ``__init__`` must call ``super().__init__()``.
+
+    Other code subscribes with ``observe`` (one instance) or ``observe_class``
+    (all instances of the class). Handlers are called with a Message
+    describing the signal.
+
+    Subscriptions hold their handlers by weak reference, so subscribing does
+    not keep a handler alive. A bound method stays subscribed as long as its
+    object exists. A lambda, or a function defined inside another function, is
+    dropped as soon as nothing else refers to it, and is then no longer called.
+    Keep a reference to such a handler, or use a method or a module-level
+    function instead.
+
+    Subscriptions are kept when the object is deep-copied or pickled, as far
+    as their handlers come along. A bound method is re-bound to a copy of its
+    object, so it stays subscribed only if that object is copied along with
+    this one, for example because it is held in one of its attributes;
+    otherwise the copy loses the subscription. A module-level function stays
+    subscribed as the same function; for pickle it must be importable by name.
+
+    Attributes:
+        subscribers: mapping of observables/emitters and signal type to subscribers
+        observables: mapping of observables/emitters to their available signal types
+
+    """
+
+    # we can't use a weakset here because it does not handle bound methods correctly
+    # also, a list is faster for our use case
+    subscribers: dict[
+        tuple[str, SignalType], list[weakref.ref]
+    ]  # (observable_name, signal_type) -> list of weakref subscribers
+    observables: dict[str, type[SignalType] | frozenset[SignalType]]
+
+    _class_subscribers: ClassVar[dict[tuple[str, SignalType], list[weakref.ref]]] = (
+        defaultdict(list)
+    )
+
+    def __init_subclass__(cls, **kwargs):
+        """Initialize a HasEmitters subclass."""
+        super().__init_subclass__(**kwargs)
+        cls.observables = dict(descriptor_generator(cls))
+        cls._class_subscribers = defaultdict(list)
+
+    def __init__(self, *args, **kwargs) -> None:
+        """Initialize a HasEmitters."""
+        super().__init__(*args, **kwargs)
+        self.subscribers = defaultdict(list)
+        self._batch_context = None
+        self._suppress = False
+
+    def __getstate__(self):
+        """Return the state for pickle and deepcopy.
+
+        Subscribers are stored as weak references, which can be neither pickled nor
+        deep-copied. Live subscribers are therefore replaced by strong references to
+        their handlers, and subscribers that have already been collected are dropped.
+        ``__setstate__`` turns the handlers back into weak references.
+
+        Notes:
+            A bound method of an object that is copied along with the emitter is
+            re-bound to the copy. A plain function or closure is not copied by
+            ``deepcopy`` and, for ``pickle``, has to be importable by name, so
+            handlers that must follow a copy should be bound methods.
+        """
+        state = super().__getstate__()
+        # A subclass with __slots__ returns a (dict, slots) tuple. The subscribers
+        # always live in the instance dict, which is copied so that the live object
+        # keeps its weak references.
+        instance_state, slot_state = (
+            state if isinstance(state, tuple) else (state, None)
+        )
+        instance_state = dict(instance_state)
+        instance_state["subscribers"] = {
+            key: [handler for ref in refs if (handler := ref()) is not None]
+            for key, refs in instance_state.get("subscribers", {}).items()
+        }
+        return instance_state if slot_state is None else (instance_state, slot_state)
+
+    def __setstate__(self, state) -> None:
+        """Restore the state and re-create the weak references to the subscribers."""
+        instance_state, slot_state = (
+            state if isinstance(state, tuple) else (state, None)
+        )
+        # The handlers in the state keep the subscribers alive while this runs.
+        instance_state["subscribers"] = defaultdict(
+            list,
+            {
+                key: [create_weakref(handler) for handler in handlers]
+                for key, handlers in instance_state.get("subscribers", {}).items()
+            },
+        )
+        self.__dict__.update(instance_state)
+        for name, value in (slot_state or {}).items():
+            setattr(self, name, value)
+
+    def _has_subscribers(self, name: str, signal_type: str | SignalType) -> bool:
+        """Check if there are any subscribers for a given observable and signal type."""
+        key = (name, signal_type)
+
+        has_instance_subscribers = (
+            key in self.subscribers and len(self.subscribers[key]) > 0
+        )
+        has_class_subscribers = (
+            key in self._class_subscribers and len(self._class_subscribers[key]) > 0
+        )
+
+        return has_instance_subscribers or has_class_subscribers
+
+    def observe(
+        self,
+        observable_name: ObservableName,
+        signal_type: SignalSpec,
+        handler: Callable,
+    ):
+        """Subscribe to the Observable <name> for signal_type.
+
+        The handler is called with a Message for every matching signal. It is
+        held by weak reference, so it must stay alive by other means (see
+        HasEmitters).
+
+        Args:
+            observable_name: name of the Observable to subscribe to, an iterable
+                of names, or ALL for every Observable of this object
+            signal_type: the type of signal to subscribe to (a SignalType member
+                or its string value), an iterable of these, or ALL
+            handler: the callable to call with a Message
+
+        Raises:
+            ValueError: if the Observable <name> is not registered or if the Observable
+            does not emit the given signal_type
+
+        """
+        self._register_observer(self.subscribers, observable_name, signal_type, handler)
+
+    @classmethod
+    def _unregister_observer(
+        cls,
+        subs_dict: dict,
+        observable_name: ObservableName,
+        signal_type: SignalSpec,
+        handler: Callable,
+    ):
+        """Shared logic to validate and unregister an observer from a dictionary."""
+        names = cls._process_name(observable_name)
+        target_signals = cls._process_signal_type(signal_type)
+
+        for name in names:
+            current_signals = (
+                target_signals if target_signals is not None else cls.observables[name]
+            )
+
+            for st in current_signals:
+                key = (name, st)
+                if key in subs_dict:
+                    remaining = []
+                    for ref in subs_dict[key]:
+                        if subscriber := ref():  # noqa: SIM102
+                            if subscriber != handler:
+                                remaining.append(ref)
+
+                    if remaining:
+                        subs_dict[key] = remaining
+                    else:
+                        del subs_dict[key]
+
+    def unobserve(
+        self,
+        observable_name: ObservableName,
+        signal_type: SignalSpec,
+        handler: Callable,
+    ):
+        """Unsubscribe to the Observable <name> for signal_type.
+
+        Args:
+            observable_name: name of the Observable to unsubscribe from
+            signal_type: the type of signal on the Observable to unsubscribe to
+            handler: the handler that is unsubscribing
+
+        """
+        self._unregister_observer(
+            self.subscribers, observable_name, signal_type, handler
+        )
+
+    @classmethod
+    def unobserve_class(
+        cls,
+        observable_name: ObservableName,
+        signal_type: SignalSpec,
+        handler: Callable,
+    ):
+        """Unsubscribe at the class level to the Observable <name> for signal_type.
+
+        Args:
+            observable_name: name of the Observable to unsubscribe from
+            signal_type: the type of signal on the Observable to unsubscribe to
+            handler: the handler that is unsubscribing
+        """
+        cls._unregister_observer(
+            cls._class_subscribers, observable_name, signal_type, handler
+        )
+
+    @classmethod
+    def _clear_all_subscriptions(cls, subs_dict: dict, name: ObservableName):
+        """Shared logic to clear all subscriptions for an observable."""
+        if name is ALL:
+            subs_dict.clear()
+        elif isinstance(name, str):
+            keys_to_remove = [k for k in subs_dict if k[0] == name]
+            for k in keys_to_remove:
+                del subs_dict[k]
+        else:
+            for n in name:
+                keys_to_remove = [k for k in subs_dict if k[0] == n]
+                for k in keys_to_remove:
+                    del subs_dict[k]
+
+    def clear_all_subscriptions(self, name: ObservableName):
+        """Clears all instance-level subscriptions for the observable <name>.
+
+        if name is ALL, all subscriptions are removed
+
+        Args:
+            name: name of the Observable to unsubscribe for all signal types
+
+        """
+        self._clear_all_subscriptions(self.subscribers, name)
+
+    @classmethod
+    def clear_all_class_subscriptions(cls, name: ObservableName):
+        """Clears all class-level subscriptions for the observable <name>.
+
+        if name is ALL, all subscriptions are removed
+
+        Args:
+            name: name of the Observable to unsubscribe for all signal types
+        """
+        cls._clear_all_subscriptions(cls._class_subscribers, name)
+
+    def notify(
+        self,
+        observable: str,
+        signal_type: str | SignalType,
+        **kwargs,
+    ):
+        """Emit a signal.
+
+        Args:
+            observable: the public name of the observable emitting the signal
+            signal_type: the type of signal to emit
+            kwargs: additional keyword arguments to include in the signal
+
+        """
+        if self._suppress:
+            return
+
+        if self._batch_context is not None:
+            signal = Message(
+                name=observable,
+                owner=self,
+                signal_type=signal_type,
+                additional_kwargs=kwargs,
+            )
+            self._batch_context.capture(signal)
+            return
+
+        # because we are using a list of subscribers
+        # we should update this list to subscribers that are still alive
+        if not self._has_subscribers(observable, signal_type):
+            return
+
+        signal = Message(
+            name=observable,
+            owner=self,
+            signal_type=signal_type,
+            additional_kwargs=kwargs,
+        )
+
+        self._mesa_notify(signal)
+
+    def _mesa_notify(self, signal: Message):
+        """Send out the signal.
+
+        Args:
+        signal: the signal
+
+        Notes:
+        signal must contain name and type attributes because this is how observers are stored.
+
+        """
+        # we put this into a helper method, so we can emit signals with other fields
+        # than the default ones in notify.
+        observable = signal.name
+        signal_type = signal.signal_type
+        key = (observable, signal_type)
+
+        for subs_dict in (self.subscribers, self._class_subscribers):
+            observers = subs_dict.get(key, [])
+            if not observers:
+                continue
+
+            active_observers = []
+            for observer in observers:
+                if active_observer := observer():
+                    active_observer(signal)
+                    active_observers.append(observer)
+
+            if active_observers:
+                subs_dict[key] = active_observers
+            else:
+                del subs_dict[key]
+
+    def batch(self):
+        """Return a context manager that batches signals.
+
+        Signals emitted during the batch are buffered and aggregated on exit.
+        Nested batches merge into the outer batch; only the outermost dispatches.
+
+        Note:
+            Computed properties may return stale cached values during the batch.
+            They will be updated when aggregated signals are dispatched on exit.
+
+        """
+        from .batching import _BatchContext  # noqa: PLC0415
+
+        return _BatchContext(self)
+
+    def suppress(self):
+        """Return a context manager that suppresses all signals.
+
+        No signals are emitted, buffered, or dispatched during suppression.
+
+        Note:
+            Computed properties may become permanently stale because their
+            triggering signals are dropped entirely.
+
+        """
+        from .batching import _SuppressContext  # noqa: PLC0415
+
+        return _SuppressContext(self)
+
+    @classmethod
+    def _process_name(cls, name: ObservableName) -> Iterable[str]:
+        """Convert name to an iterable of observable names."""
+        if name is ALL:
+            return cls.observables.keys()
+        elif isinstance(name, str):
+            return [name]
+        else:
+            return name
+
+    @classmethod
+    def _process_signal_type(
+        cls, signal_type: SignalSpec
+    ) -> Iterable[SignalType] | None:
+        """Convert signal_type to an iterable of signal types."""
+        if signal_type is ALL:
+            return None  # None is used to indicate all signal types
+        if isinstance(signal_type, (str, SignalType)):
+            return [signal_type]
+        else:
+            return signal_type
+
+    @classmethod
+    def observe_class(
+        cls,
+        observable_name: ObservableName,
+        signal_type: SignalSpec,
+        handler: Callable,
+    ):
+        """Subscribe at the class level to the Observable <name> for signal_type.
+
+        All instances of this class will trigger the handler when they emit this signal.
+        The handler is held by weak reference, so it must stay alive by other
+        means (see HasEmitters).
+
+        Args:
+            observable_name: name of the Observable to subscribe to, an iterable
+                of names, or ALL for every Observable of this class
+            signal_type: the type of signal to subscribe to (a SignalType member
+                or its string value), an iterable of these, or ALL
+            handler: the callable to call with a Message
+        """
+        cls._register_observer(
+            cls._class_subscribers, observable_name, signal_type, handler
+        )
+
+    @classmethod
+    def _register_observer(
+        cls,
+        subs_dict: dict,
+        observable_name: ObservableName,
+        signal_type: SignalSpec,
+        handler: Callable,
+    ):
+        """Shared logic to validate and register an observer to a dictionary."""
+        names = cls._process_name(observable_name)
+        target_signals = cls._process_signal_type(signal_type)
+
+        for name in names:
+            if name not in cls.observables:
+                raise ValueError(
+                    f"you are trying to subscribe to {name}, but this Observable is not known"
+                )
+
+            current_signals = (
+                target_signals if target_signals is not None else cls.observables[name]
+            )
+
+            for st in current_signals:
+                if st not in cls.observables[name]:
+                    raise ValueError(f"Signal {st} not supported by {name}")
+
+            ref = create_weakref(handler)
+            for st in current_signals:
+                subs_dict[(name, st)].append(ref)
+
+    def peek(self, name: str, default: Any = None) -> Any:
+        """Retrieve an attribute without registering it in the dependency graph."""
+        global CURRENT_COMPUTED  # noqa: PLW0603
+        prev = CURRENT_COMPUTED
+        CURRENT_COMPUTED = None
+
+        try:
+            return getattr(self, name, default)
+        finally:
+            CURRENT_COMPUTED = prev
+
+
+def descriptor_generator(
+    cls,
+) -> Generator[tuple[str, type[SignalType] | frozenset[SignalType]]]:
+    """Yield the name and signal_types for each Observable defined on cls.
+
+    This handles both legacy BaseObservable descriptors and new @computed_properties.
+    """
+    emitters = defaultdict(set)
+    for base in cls.__mro__:
+        base_dict = vars(base)
+
+        for name, entry in base_dict.items():
+            if isinstance(entry, ComputedProperty):
+                yield name, entry.signal_types
+            elif isinstance(entry, BaseObservable):
+                yield entry.public_name, entry.signal_types
+            elif hasattr(entry, "_mesa_signal_emitter"):
+                observable_name, signal = entry._mesa_signal_emitter
+                emitters[observable_name].add(signal)
+
+    for name, signals in emitters.items():
+        yield name, frozenset(signals)
+
+
+def emit(observable_name, signal_to_emit, when: Literal["before", "after"] = "after"):
+    """Decorator to emit a signal before or after the call to method.
+
+    Args:
+        observable_name: the name of the observable that emits the signal
+        signal_to_emit: the signal to emit
+        when: whether to emit the signal before or after the function call.
+
+    This only works on HasEmitters subclasses.
+
+    """
+
+    def inner(method):
+        """Wrap func."""
+        if when == "before":
+
+            @functools.wraps(method)
+            def wrapper(self, *args, **kwargs):
+                self.notify(observable_name, signal_to_emit, args=args, **kwargs)
+                return method(self, *args, **kwargs)
+        else:
+
+            @functools.wraps(method)
+            def wrapper(self, *args, **kwargs):
+                ret = method(self, *args, **kwargs)
+                self.notify(observable_name, signal_to_emit, args=args, **kwargs)
+                return ret
+
+        wrapper._mesa_signal_emitter = observable_name, signal_to_emit
+
+        return wrapper
+
+    return inner

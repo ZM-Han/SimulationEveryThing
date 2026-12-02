@@ -1,0 +1,42 @@
+
+Conserved Exponential Entropy problem:
+   method     = DIRK
+   reltol     = 1.0e-06
+   abstol     = 1.0e-10
+   relaxation = ON
+
+ step   t              u              v              e              delta e
+ -------------------------------------------------------------------------------
+    0   0.000000e+00   1.000000e+00   5.000000e-01   4.367003e+00   0.000000e+00
+   40   6.611901e-02   8.809905e-01   6.697323e-01   4.367003e+00   0.000000e+00
+   80   1.362301e-01   7.323455e-01   8.272628e-01   4.367003e+00   4.768372e-07
+  120   2.054006e-01   5.628654e-01   9.598510e-01   4.367003e+00   4.768372e-07
+  160   2.698534e-01   3.852382e-01   1.063689e+00   4.367004e+00   9.536743e-07
+  200   3.251905e-01   2.185860e-01   1.138695e+00   4.367005e+00   1.907349e-06
+  240   3.665644e-01   8.615051e-02   1.186939e+00   4.367006e+00   3.337860e-06
+  280   3.894306e-01   1.029931e-02   1.210944e+00   4.367004e+00   1.430511e-06
+  320   3.956662e-01  -1.069746e-02   1.217179e+00   4.367004e+00   1.430511e-06
+  360   4.173413e-01  -8.467977e-02   1.237852e+00   4.367005e+00   2.384186e-06
+  400   4.630454e-01  -2.454585e-01   1.276664e+00   4.367006e+00   3.337860e-06
+  440   5.395272e-01  -5.272466e-01   1.328871e+00   4.367007e+00   3.814697e-06
+  480   6.604860e-01  -9.984150e-01   1.385930e+00   4.367006e+00   2.861023e-06
+  520   8.587502e-01  -1.814122e+00   1.436043e+00   4.367009e+00   5.722046e-06
+  560   1.261774e+00  -3.542744e+00   1.467433e+00   4.367018e+00   1.478195e-05
+ -------------------------------------------------------------------------------
+
+Final Solver Statistics:
+   Internal solver steps = 595 (attempted = 607)
+   Total number of error test failures = 7
+   Total RHS evals:  Fe = 0,  Fi = 5754
+   Total number of Newton iterations = 3944
+   Total number of linear solver convergence failures = 288
+   Total linear solver setups = 317
+   Total number of Jacobian evaluations = 295
+   Total RHS evals for setting up the linear system = 0
+   Total Relaxation Fn evals    = 1222
+   Total Relaxation Jac evals   = 1829
+   Total Relaxation fails       = 5
+   Total Relaxation bound fails = 5
+   Total Relaxation NLS fails   = 0
+   Total Relaxation NLS iters   = 8
+

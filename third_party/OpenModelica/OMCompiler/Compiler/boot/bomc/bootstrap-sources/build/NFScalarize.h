@@ -1,0 +1,176 @@
+#ifndef NFScalarize__H
+#define NFScalarize__H
+#include "meta/meta_modelica.h"
+#include "util/modelica.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <errno.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+extern struct record_description NFEquation_IF__desc;
+
+extern struct record_description NFEquation_WHEN__desc;
+
+extern struct record_description NFExpressionIterator_NONE__ITERATOR__desc;
+
+extern struct record_description NFFlatModel_FLAT__MODEL__desc;
+
+extern struct record_description NFScalarize_AttributeIterator_ATTRIBUTE__ITERATOR__desc;
+
+extern struct record_description NFStatement_FOR__desc;
+
+extern struct record_description NFStatement_IF__desc;
+
+extern struct record_description NFStatement_WHEN__desc;
+
+extern struct record_description NFStatement_WHILE__desc;
+
+extern struct record_description NFVariable_VARIABLE__desc;
+
+extern struct record_description SourceInfo_SOURCEINFO__desc;
+
+
+DLLModelDirection
+modelica_boolean omc_NFScalarize_variableHasForcedScalarAttribute(threadData_t *threadData, modelica_metatype _var);
+DLLModelDirection
+modelica_metatype boxptr_NFScalarize_variableHasForcedScalarAttribute(threadData_t *threadData, modelica_metatype _var);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_variableHasForcedScalarAttribute,2,0) {(void*) boxptr_NFScalarize_variableHasForcedScalarAttribute,0}};
+#define boxvar_NFScalarize_variableHasForcedScalarAttribute MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_variableHasForcedScalarAttribute)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeWhenStatement(threadData_t *threadData, modelica_metatype _branches, modelica_metatype _source, modelica_metatype __omcQ_24in_5Fstatements);
+#define boxptr_NFScalarize_scalarizeWhenStatement omc_NFScalarize_scalarizeWhenStatement
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeWhenStatement,2,0) {(void*) boxptr_NFScalarize_scalarizeWhenStatement,0}};
+#define boxvar_NFScalarize_scalarizeWhenStatement MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeWhenStatement)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeIfStatement(threadData_t *threadData, modelica_metatype _branches, modelica_metatype _source, modelica_metatype __omcQ_24in_5Fstatements);
+#define boxptr_NFScalarize_scalarizeIfStatement omc_NFScalarize_scalarizeIfStatement
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeIfStatement,2,0) {(void*) boxptr_NFScalarize_scalarizeIfStatement,0}};
+#define boxvar_NFScalarize_scalarizeIfStatement MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeIfStatement)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeStatement(threadData_t *threadData, modelica_metatype _stmt, modelica_metatype __omcQ_24in_5Fstatements);
+#define boxptr_NFScalarize_scalarizeStatement omc_NFScalarize_scalarizeStatement
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeStatement,2,0) {(void*) boxptr_NFScalarize_scalarizeStatement,0}};
+#define boxvar_NFScalarize_scalarizeStatement MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeStatement)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeStatements(threadData_t *threadData, modelica_metatype _stmts);
+#define boxptr_NFScalarize_scalarizeStatements omc_NFScalarize_scalarizeStatements
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeStatements,2,0) {(void*) boxptr_NFScalarize_scalarizeStatements,0}};
+#define boxvar_NFScalarize_scalarizeStatements MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeStatements)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeAlgorithm(threadData_t *threadData, modelica_metatype __omcQ_24in_5Falg);
+#define boxptr_NFScalarize_scalarizeAlgorithm omc_NFScalarize_scalarizeAlgorithm
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeAlgorithm,2,0) {(void*) boxptr_NFScalarize_scalarizeAlgorithm,0}};
+#define boxvar_NFScalarize_scalarizeAlgorithm MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeAlgorithm)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeWhenEquation(threadData_t *threadData, modelica_metatype _branches, modelica_metatype _scope, modelica_metatype _source, modelica_metatype __omcQ_24in_5Fequations);
+#define boxptr_NFScalarize_scalarizeWhenEquation omc_NFScalarize_scalarizeWhenEquation
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeWhenEquation,2,0) {(void*) boxptr_NFScalarize_scalarizeWhenEquation,0}};
+#define boxvar_NFScalarize_scalarizeWhenEquation MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeWhenEquation)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeIfEquation(threadData_t *threadData, modelica_metatype _branches, modelica_metatype _scope, modelica_metatype _source, modelica_metatype __omcQ_24in_5Fequations);
+#define boxptr_NFScalarize_scalarizeIfEquation omc_NFScalarize_scalarizeIfEquation
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeIfEquation,2,0) {(void*) boxptr_NFScalarize_scalarizeIfEquation,0}};
+#define boxvar_NFScalarize_scalarizeIfEquation MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeIfEquation)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeEquation(threadData_t *threadData, modelica_metatype _eq, modelica_metatype __omcQ_24in_5Fequations, modelica_boolean _forceScalarize);
+DLLModelDirection
+modelica_metatype boxptr_NFScalarize_scalarizeEquation(threadData_t *threadData, modelica_metatype _eq, modelica_metatype __omcQ_24in_5Fequations, modelica_metatype _forceScalarize);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeEquation,2,0) {(void*) boxptr_NFScalarize_scalarizeEquation,0}};
+#define boxvar_NFScalarize_scalarizeEquation MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeEquation)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeEquations(threadData_t *threadData, modelica_metatype _eql, modelica_boolean _forceScalarize);
+DLLModelDirection
+modelica_metatype boxptr_NFScalarize_scalarizeEquations(threadData_t *threadData, modelica_metatype _eql, modelica_metatype _forceScalarize);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeEquations,2,0) {(void*) boxptr_NFScalarize_scalarizeEquations,0}};
+#define boxvar_NFScalarize_scalarizeEquations MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeEquations)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_expandComplexCref__traverser(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp);
+#define boxptr_NFScalarize_expandComplexCref__traverser omc_NFScalarize_expandComplexCref__traverser
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_expandComplexCref__traverser,2,0) {(void*) boxptr_NFScalarize_expandComplexCref__traverser,0}};
+#define boxvar_NFScalarize_expandComplexCref__traverser MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_expandComplexCref__traverser)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_expandComplexCref(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp);
+#define boxptr_NFScalarize_expandComplexCref omc_NFScalarize_expandComplexCref
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_expandComplexCref,2,0) {(void*) boxptr_NFScalarize_expandComplexCref,0}};
+#define boxvar_NFScalarize_expandComplexCref MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_expandComplexCref)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeComplexVariable(threadData_t *threadData, modelica_metatype _var, modelica_metatype __omcQ_24in_5Fvars);
+#define boxptr_NFScalarize_scalarizeComplexVariable omc_NFScalarize_scalarizeComplexVariable
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeComplexVariable,2,0) {(void*) boxptr_NFScalarize_scalarizeComplexVariable,0}};
+#define boxvar_NFScalarize_scalarizeComplexVariable MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeComplexVariable)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeBackendVariable(threadData_t *threadData, modelica_metatype _var, modelica_metatype _indices);
+#define boxptr_NFScalarize_scalarizeBackendVariable omc_NFScalarize_scalarizeBackendVariable
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeBackendVariable,2,0) {(void*) boxptr_NFScalarize_scalarizeBackendVariable,0}};
+#define boxvar_NFScalarize_scalarizeBackendVariable MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeBackendVariable)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeVariable(threadData_t *threadData, modelica_metatype _var, modelica_metatype __omcQ_24in_5Fvars, modelica_boolean _forceScalarize);
+DLLModelDirection
+modelica_metatype boxptr_NFScalarize_scalarizeVariable(threadData_t *threadData, modelica_metatype _var, modelica_metatype __omcQ_24in_5Fvars, modelica_metatype _forceScalarize);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeVariable,2,0) {(void*) boxptr_NFScalarize_scalarizeVariable,0}};
+#define boxvar_NFScalarize_scalarizeVariable MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeVariable)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarizeVariables(threadData_t *threadData, modelica_metatype _vars, modelica_boolean _forceScalarize);
+DLLModelDirection
+modelica_metatype boxptr_NFScalarize_scalarizeVariables(threadData_t *threadData, modelica_metatype _vars, modelica_metatype _forceScalarize);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeVariables,2,0) {(void*) boxptr_NFScalarize_scalarizeVariables,0}};
+#define boxvar_NFScalarize_scalarizeVariables MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarizeVariables)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_scalarize(threadData_t *threadData, modelica_metatype __omcQ_24in_5FflatModel);
+#define boxptr_NFScalarize_scalarize omc_NFScalarize_scalarize
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_scalarize,2,0) {(void*) boxptr_NFScalarize_scalarize,0}};
+#define boxvar_NFScalarize_scalarize MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_scalarize)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_AttributeIterator_nextBinding(threadData_t *threadData, modelica_metatype _iter);
+#define boxptr_NFScalarize_AttributeIterator_nextBinding omc_NFScalarize_AttributeIterator_nextBinding
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_AttributeIterator_nextBinding,2,0) {(void*) boxptr_NFScalarize_AttributeIterator_nextBinding,0}};
+#define boxvar_NFScalarize_AttributeIterator_nextBinding MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_AttributeIterator_nextBinding)
+
+
+DLLModelDirection
+modelica_metatype omc_NFScalarize_AttributeIterator_create(threadData_t *threadData, modelica_metatype _attribute);
+#define boxptr_NFScalarize_AttributeIterator_create omc_NFScalarize_AttributeIterator_create
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFScalarize_AttributeIterator_create,2,0) {(void*) boxptr_NFScalarize_AttributeIterator_create,0}};
+#define boxvar_NFScalarize_AttributeIterator_create MMC_REFSTRUCTLIT(boxvar_lit_NFScalarize_AttributeIterator_create)
+
+#ifdef __cplusplus
+}
+#endif
+#endif

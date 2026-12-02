@@ -1,0 +1,20 @@
+[submodule "libzip"]
+	path = libzip
+	url = https://github.com/nih-at/libzip.git
+	branch = v1.11.4
+	shallow = true
+[submodule "sundials"]
+	path = sundials
+	url = https://github.com/llnl/sundials.git
+	branch = v7.8.0
+	shallow = true
+[submodule "SuiteSparse"]
+	path = SuiteSparse
+	url = https://github.com/DrTimothyAldenDavis/SuiteSparse.git
+	branch = v7.12.2
+	shallow = true
+[submodule "fmi4c"]
+	path = fmi4c
+	url = https://github.com/robbr48/fmi4c.git
+	shallow = true
+	branch = main

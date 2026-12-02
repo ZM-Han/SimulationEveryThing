@@ -1,0 +1,6 @@
+include build/config/msvc_base
+
+# Override
+CONFIG_NAME=msvc_md
+GENERATOR="Visual Studio 17 2022"
+BUILD_WITH_STATIC_RTLIB=0

@@ -1,0 +1,195 @@
+#ifndef NSimJacobian__H
+#define NSimJacobian__H
+#include "meta/meta_modelica.h"
+#include "util/modelica.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <errno.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+extern struct record_description ErrorTypes_Message_MESSAGE__desc;
+
+extern struct record_description ErrorTypes_MessageType_TRANSLATION__desc;
+
+extern struct record_description ErrorTypes_Severity_ERROR__desc;
+
+extern struct record_description Flags_ConfigFlag_CONFIG__FLAG__desc;
+
+extern struct record_description Flags_FlagData_BOOL__FLAG__desc;
+
+extern struct record_description Flags_FlagData_STRING__FLAG__desc;
+
+extern struct record_description Flags_FlagVisibility_EXTERNAL__desc;
+
+extern struct record_description Flags_ValidOptions_STRING__DESC__OPTION__desc;
+
+extern struct record_description NSimJacobian_SimJacobian_SIM__JAC__desc;
+
+extern struct record_description NSimJacobian_Sparsity_EMPTY__desc;
+
+extern struct record_description NSimJacobian_Sparsity_SPARSITY__desc;
+
+extern struct record_description NSimJacobian_SparsityRow_SPARSITY__ROW__desc;
+
+extern struct record_description SimCode_JacobianColumn_JAC__COLUMN__desc;
+
+extern struct record_description SimCode_JacobianMatrix_JAC__MATRIX__desc;
+
+extern struct record_description SimCode_Sparsity_EMPTY__desc;
+
+extern struct record_description SimCode_Sparsity_SPARSITY__desc;
+
+extern struct record_description SimCode_SparsityRow_SPARSITY__ROW__desc;
+
+extern struct record_description SourceInfo_SOURCEINFO__desc;
+
+
+#define boxptr_NSimJacobian_crefSubDimPairsLeafToRoot omc_NSimJacobian_crefSubDimPairsLeafToRoot
+
+
+#define boxptr_NSimJacobian_collectNodeSubDimPairsOuterFirst omc_NSimJacobian_collectNodeSubDimPairsOuterFirst
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_SimJacobian_convert(threadData_t *threadData, modelica_metatype _simJac);
+#define boxptr_NSimJacobian_SimJacobian_convert omc_NSimJacobian_SimJacobian_convert
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_convert,2,0) {(void*) boxptr_NSimJacobian_SimJacobian_convert,0}};
+#define boxvar_NSimJacobian_SimJacobian_convert MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_convert)
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_SimJacobian_getJacobianHT(threadData_t *threadData, modelica_metatype _jacobian);
+#define boxptr_NSimJacobian_SimJacobian_getJacobianHT omc_NSimJacobian_SimJacobian_getJacobianHT
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_getJacobianHT,2,0) {(void*) boxptr_NSimJacobian_SimJacobian_getJacobianHT,0}};
+#define boxvar_NSimJacobian_SimJacobian_getJacobianHT MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_getJacobianHT)
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_SimJacobian_getJacobiansBlocks(threadData_t *threadData, modelica_metatype _jacobians);
+#define boxptr_NSimJacobian_SimJacobian_getJacobiansBlocks omc_NSimJacobian_SimJacobian_getJacobiansBlocks
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_getJacobiansBlocks,2,0) {(void*) boxptr_NSimJacobian_SimJacobian_getJacobiansBlocks,0}};
+#define boxvar_NSimJacobian_SimJacobian_getJacobiansBlocks MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_getJacobiansBlocks)
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_SimJacobian_getJacobianBlocks(threadData_t *threadData, modelica_metatype _jacobian);
+#define boxptr_NSimJacobian_SimJacobian_getJacobianBlocks omc_NSimJacobian_SimJacobian_getJacobianBlocks
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_getJacobianBlocks,2,0) {(void*) boxptr_NSimJacobian_SimJacobian_getJacobianBlocks,0}};
+#define boxvar_NSimJacobian_SimJacobian_getJacobianBlocks MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_getJacobianBlocks)
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_SimJacobian_empty(threadData_t *threadData, modelica_string _name, modelica_metatype __omcQ_24in_5Findices, modelica_metatype *out_indices);
+#define boxptr_NSimJacobian_SimJacobian_empty omc_NSimJacobian_SimJacobian_empty
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_empty,2,0) {(void*) boxptr_NSimJacobian_SimJacobian_empty,0}};
+#define boxvar_NSimJacobian_SimJacobian_empty MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_empty)
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_SimJacobian_createOptimizationJacobian(threadData_t *threadData, modelica_metatype _partitions, modelica_metatype __omcQ_24in_5FsimCodeIndices, modelica_metatype _simcode_map, modelica_metatype *out_simJacMrf, modelica_metatype *out_simJacR0, modelica_metatype *out_simCodeIndices);
+#define boxptr_NSimJacobian_SimJacobian_createOptimizationJacobian omc_NSimJacobian_SimJacobian_createOptimizationJacobian
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_createOptimizationJacobian,2,0) {(void*) boxptr_NSimJacobian_SimJacobian_createOptimizationJacobian,0}};
+#define boxvar_NSimJacobian_SimJacobian_createOptimizationJacobian MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_createOptimizationJacobian)
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_SimJacobian_createSimulationJacobian(threadData_t *threadData, modelica_metatype _partitions, modelica_metatype __omcQ_24in_5FsimCodeIndices, modelica_metatype _simcode_map, modelica_metatype *out_simJacAdjoint, modelica_metatype *out_simCodeIndices);
+#define boxptr_NSimJacobian_SimJacobian_createSimulationJacobian omc_NSimJacobian_SimJacobian_createSimulationJacobian
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_createSimulationJacobian,2,0) {(void*) boxptr_NSimJacobian_SimJacobian_createSimulationJacobian,0}};
+#define boxvar_NSimJacobian_SimJacobian_createSimulationJacobian MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_createSimulationJacobian)
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_SimJacobian_create(threadData_t *threadData, modelica_metatype _jacobian, modelica_metatype __omcQ_24in_5Findices, modelica_metatype _simcode_map, modelica_metatype *out_indices);
+#define boxptr_NSimJacobian_SimJacobian_create omc_NSimJacobian_SimJacobian_create
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_create,2,0) {(void*) boxptr_NSimJacobian_SimJacobian_create,0}};
+#define boxvar_NSimJacobian_SimJacobian_create MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_create)
+
+
+DLLModelDirection
+modelica_boolean omc_NSimJacobian_SimJacobian_isEmpty(threadData_t *threadData, modelica_metatype _simJac);
+DLLModelDirection
+modelica_metatype boxptr_NSimJacobian_SimJacobian_isEmpty(threadData_t *threadData, modelica_metatype _simJac);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_isEmpty,2,0) {(void*) boxptr_NSimJacobian_SimJacobian_isEmpty,0}};
+#define boxvar_NSimJacobian_SimJacobian_isEmpty MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_isEmpty)
+
+
+DLLModelDirection
+modelica_string omc_NSimJacobian_SimJacobian_toString(threadData_t *threadData, modelica_metatype _simJac);
+#define boxptr_NSimJacobian_SimJacobian_toString omc_NSimJacobian_SimJacobian_toString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_toString,2,0) {(void*) boxptr_NSimJacobian_SimJacobian_toString,0}};
+#define boxvar_NSimJacobian_SimJacobian_toString MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SimJacobian_toString)
+
+
+DLLModelDirection
+modelica_string omc_NSimJacobian_Sparsity_toString(threadData_t *threadData, modelica_metatype _sparsity);
+#define boxptr_NSimJacobian_Sparsity_toString omc_NSimJacobian_Sparsity_toString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_Sparsity_toString,2,0) {(void*) boxptr_NSimJacobian_Sparsity_toString,0}};
+#define boxvar_NSimJacobian_Sparsity_toString MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_Sparsity_toString)
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_Sparsity_convert(threadData_t *threadData, modelica_metatype _sparsity);
+#define boxptr_NSimJacobian_Sparsity_convert omc_NSimJacobian_Sparsity_convert
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_Sparsity_convert,2,0) {(void*) boxptr_NSimJacobian_Sparsity_convert,0}};
+#define boxvar_NSimJacobian_Sparsity_convert MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_Sparsity_convert)
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_Sparsity_create(threadData_t *threadData, modelica_metatype _mat, modelica_integer _numberOfResultVars);
+DLLModelDirection
+modelica_metatype boxptr_NSimJacobian_Sparsity_create(threadData_t *threadData, modelica_metatype _mat, modelica_metatype _numberOfResultVars);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_Sparsity_create,2,0) {(void*) boxptr_NSimJacobian_Sparsity_create,0}};
+#define boxvar_NSimJacobian_Sparsity_create MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_Sparsity_create)
+
+
+DLLModelDirection
+modelica_boolean omc_NSimJacobian_SparsityRow_dependencyCrefEqual(threadData_t *threadData, modelica_metatype _dep1, modelica_metatype _dep2);
+DLLModelDirection
+modelica_metatype boxptr_NSimJacobian_SparsityRow_dependencyCrefEqual(threadData_t *threadData, modelica_metatype _dep1, modelica_metatype _dep2);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SparsityRow_dependencyCrefEqual,2,0) {(void*) boxptr_NSimJacobian_SparsityRow_dependencyCrefEqual,0}};
+#define boxvar_NSimJacobian_SparsityRow_dependencyCrefEqual MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SparsityRow_dependencyCrefEqual)
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_SparsityRow_mergeDuplicateRows(threadData_t *threadData, modelica_metatype _rows_in, modelica_integer _numberOfResultVars);
+DLLModelDirection
+modelica_metatype boxptr_NSimJacobian_SparsityRow_mergeDuplicateRows(threadData_t *threadData, modelica_metatype _rows_in, modelica_metatype _numberOfResultVars);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SparsityRow_mergeDuplicateRows,2,0) {(void*) boxptr_NSimJacobian_SparsityRow_mergeDuplicateRows,0}};
+#define boxvar_NSimJacobian_SparsityRow_mergeDuplicateRows MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SparsityRow_mergeDuplicateRows)
+
+
+DLLModelDirection
+modelica_string omc_NSimJacobian_SparsityRow_toString_dependencyString(threadData_t *threadData, modelica_metatype _tpl);
+#define boxptr_NSimJacobian_SparsityRow_toString_dependencyString omc_NSimJacobian_SparsityRow_toString_dependencyString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SparsityRow_toString_dependencyString,2,0) {(void*) boxptr_NSimJacobian_SparsityRow_toString_dependencyString,0}};
+#define boxvar_NSimJacobian_SparsityRow_toString_dependencyString MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SparsityRow_toString_dependencyString)
+
+
+DLLModelDirection
+modelica_string omc_NSimJacobian_SparsityRow_toString(threadData_t *threadData, modelica_metatype _row);
+#define boxptr_NSimJacobian_SparsityRow_toString omc_NSimJacobian_SparsityRow_toString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SparsityRow_toString,2,0) {(void*) boxptr_NSimJacobian_SparsityRow_toString,0}};
+#define boxvar_NSimJacobian_SparsityRow_toString MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SparsityRow_toString)
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_SparsityRow_convert(threadData_t *threadData, modelica_metatype _row);
+#define boxptr_NSimJacobian_SparsityRow_convert omc_NSimJacobian_SparsityRow_convert
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SparsityRow_convert,2,0) {(void*) boxptr_NSimJacobian_SparsityRow_convert,0}};
+#define boxvar_NSimJacobian_SparsityRow_convert MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SparsityRow_convert)
+
+
+DLLModelDirection
+modelica_metatype omc_NSimJacobian_SparsityRow_create(threadData_t *threadData, modelica_metatype _equation_name, modelica_metatype _equation_iterator, modelica_metatype _dependencies, modelica_metatype _repetitions, modelica_metatype _solved_crefs);
+#define boxptr_NSimJacobian_SparsityRow_create omc_NSimJacobian_SparsityRow_create
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NSimJacobian_SparsityRow_create,2,0) {(void*) boxptr_NSimJacobian_SparsityRow_create,0}};
+#define boxvar_NSimJacobian_SparsityRow_create MMC_REFSTRUCTLIT(boxvar_lit_NSimJacobian_SparsityRow_create)
+
+#ifdef __cplusplus
+}
+#endif
+#endif

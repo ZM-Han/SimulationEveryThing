@@ -1,0 +1,134 @@
+#ifndef NBFunctionAlias__H
+#define NBFunctionAlias__H
+#include "meta/meta_modelica.h"
+#include "util/modelica.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <errno.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+extern struct record_description ErrorTypes_Message_MESSAGE__desc;
+
+extern struct record_description ErrorTypes_MessageType_TRANSLATION__desc;
+
+extern struct record_description ErrorTypes_Severity_ERROR__desc;
+
+extern struct record_description Flags_DebugFlag_DEBUG__FLAG__desc;
+
+extern struct record_description NBEquation_Iterator_EMPTY__desc;
+
+extern struct record_description NBFunctionAlias_Call__Aux_CALL__AUX__desc;
+
+extern struct record_description NBFunctionAlias_Call__Id_CALL__ID__desc;
+
+extern struct record_description NFComponentRef_WILD__desc;
+
+extern struct record_description NFExpression_TUPLE__desc;
+
+extern struct record_description SourceInfo_SOURCEINFO__desc;
+
+
+#define boxptr_NBFunctionAlias_introduceSlicedStateAliasExp omc_NBFunctionAlias_introduceSlicedStateAliasExp
+
+
+#define boxptr_NBFunctionAlias_introduceSlicedStateAliasEquation omc_NBFunctionAlias_introduceSlicedStateAliasEquation
+
+
+#define boxptr_NBFunctionAlias_getSlicedStatesSet omc_NBFunctionAlias_getSlicedStatesSet
+
+
+#define boxptr_NBFunctionAlias_collectSlicedStatesAlias omc_NBFunctionAlias_collectSlicedStatesAlias
+
+
+#define boxptr_NBFunctionAlias_collectSlicedStatesAliasEquation omc_NBFunctionAlias_collectSlicedStatesAliasEquation
+
+
+#define boxptr_NBFunctionAlias_addClockedAlias omc_NBFunctionAlias_addClockedAlias
+
+
+#define boxptr_NBFunctionAlias_filterFrames_collectFrames omc_NBFunctionAlias_filterFrames_collectFrames
+
+
+#define boxptr_NBFunctionAlias_filterFrames omc_NBFunctionAlias_filterFrames
+
+
+#define boxptr_NBFunctionAlias_aliasListToString omc_NBFunctionAlias_aliasListToString
+
+
+DLLModelDirection
+modelica_metatype omc_NBFunctionAlias_Call__Aux_createName(threadData_t *threadData, modelica_metatype _ty, modelica_metatype _iter, modelica_metatype _aux_index, modelica_string _aux_name, modelica_boolean _init);
+DLLModelDirection
+modelica_metatype boxptr_NBFunctionAlias_Call__Aux_createName(threadData_t *threadData, modelica_metatype _ty, modelica_metatype _iter, modelica_metatype _aux_index, modelica_metatype _aux_name, modelica_metatype _init);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBFunctionAlias_Call__Aux_createName,2,0) {(void*) boxptr_NBFunctionAlias_Call__Aux_createName,0}};
+#define boxvar_NBFunctionAlias_Call__Aux_createName MMC_REFSTRUCTLIT(boxvar_lit_NBFunctionAlias_Call__Aux_createName)
+
+
+#define boxptr_NBFunctionAlias_Call__Aux_getVars_getVarsExp omc_NBFunctionAlias_Call__Aux_getVars_getVarsExp
+
+
+DLLModelDirection
+modelica_metatype omc_NBFunctionAlias_Call__Aux_getVars(threadData_t *threadData, modelica_metatype _aux);
+#define boxptr_NBFunctionAlias_Call__Aux_getVars omc_NBFunctionAlias_Call__Aux_getVars
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBFunctionAlias_Call__Aux_getVars,2,0) {(void*) boxptr_NBFunctionAlias_Call__Aux_getVars,0}};
+#define boxvar_NBFunctionAlias_Call__Aux_getVars MMC_REFSTRUCTLIT(boxvar_lit_NBFunctionAlias_Call__Aux_getVars)
+
+
+DLLModelDirection
+modelica_string omc_NBFunctionAlias_Call__Aux_toString(threadData_t *threadData, modelica_metatype _aux);
+#define boxptr_NBFunctionAlias_Call__Aux_toString omc_NBFunctionAlias_Call__Aux_toString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBFunctionAlias_Call__Aux_toString,2,0) {(void*) boxptr_NBFunctionAlias_Call__Aux_toString,0}};
+#define boxvar_NBFunctionAlias_Call__Aux_toString MMC_REFSTRUCTLIT(boxvar_lit_NBFunctionAlias_Call__Aux_toString)
+
+
+DLLModelDirection
+modelica_boolean omc_NBFunctionAlias_Call__Id_isEqual(threadData_t *threadData, modelica_metatype _id1, modelica_metatype _id2);
+DLLModelDirection
+modelica_metatype boxptr_NBFunctionAlias_Call__Id_isEqual(threadData_t *threadData, modelica_metatype _id1, modelica_metatype _id2);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBFunctionAlias_Call__Id_isEqual,2,0) {(void*) boxptr_NBFunctionAlias_Call__Id_isEqual,0}};
+#define boxvar_NBFunctionAlias_Call__Id_isEqual MMC_REFSTRUCTLIT(boxvar_lit_NBFunctionAlias_Call__Id_isEqual)
+
+
+DLLModelDirection
+modelica_integer omc_NBFunctionAlias_Call__Id_hash(threadData_t *threadData, modelica_metatype _id);
+DLLModelDirection
+modelica_metatype boxptr_NBFunctionAlias_Call__Id_hash(threadData_t *threadData, modelica_metatype _id);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBFunctionAlias_Call__Id_hash,2,0) {(void*) boxptr_NBFunctionAlias_Call__Id_hash,0}};
+#define boxvar_NBFunctionAlias_Call__Id_hash MMC_REFSTRUCTLIT(boxvar_lit_NBFunctionAlias_Call__Id_hash)
+
+
+DLLModelDirection
+modelica_string omc_NBFunctionAlias_Call__Id_toString(threadData_t *threadData, modelica_metatype _id);
+#define boxptr_NBFunctionAlias_Call__Id_toString omc_NBFunctionAlias_Call__Id_toString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBFunctionAlias_Call__Id_toString,2,0) {(void*) boxptr_NBFunctionAlias_Call__Id_toString,0}};
+#define boxvar_NBFunctionAlias_Call__Id_toString MMC_REFSTRUCTLIT(boxvar_lit_NBFunctionAlias_Call__Id_toString)
+
+
+DLLModelDirection
+modelica_metatype omc_NBFunctionAlias_introduceSlicedStateAlias(threadData_t *threadData, modelica_metatype __omcQ_24in_5FvarData, modelica_metatype __omcQ_24in_5FeqData, modelica_integer _kind, modelica_metatype *out_eqData);
+DLLModelDirection
+modelica_metatype boxptr_NBFunctionAlias_introduceSlicedStateAlias(threadData_t *threadData, modelica_metatype __omcQ_24in_5FvarData, modelica_metatype __omcQ_24in_5FeqData, modelica_metatype _kind, modelica_metatype *out_eqData);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBFunctionAlias_introduceSlicedStateAlias,2,0) {(void*) boxptr_NBFunctionAlias_introduceSlicedStateAlias,0}};
+#define boxvar_NBFunctionAlias_introduceSlicedStateAlias MMC_REFSTRUCTLIT(boxvar_lit_NBFunctionAlias_introduceSlicedStateAlias)
+
+
+DLLModelDirection
+modelica_fnptr omc_NBFunctionAlias_getModule(threadData_t *threadData);
+#define boxptr_NBFunctionAlias_getModule omc_NBFunctionAlias_getModule
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBFunctionAlias_getModule,2,0) {(void*) boxptr_NBFunctionAlias_getModule,0}};
+#define boxvar_NBFunctionAlias_getModule MMC_REFSTRUCTLIT(boxvar_lit_NBFunctionAlias_getModule)
+
+
+DLLModelDirection
+modelica_metatype omc_NBFunctionAlias_main(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fbdae, modelica_integer _kind);
+DLLModelDirection
+modelica_metatype boxptr_NBFunctionAlias_main(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fbdae, modelica_metatype _kind);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBFunctionAlias_main,2,0) {(void*) boxptr_NBFunctionAlias_main,0}};
+#define boxvar_NBFunctionAlias_main MMC_REFSTRUCTLIT(boxvar_lit_NBFunctionAlias_main)
+
+#ifdef __cplusplus
+}
+#endif
+#endif

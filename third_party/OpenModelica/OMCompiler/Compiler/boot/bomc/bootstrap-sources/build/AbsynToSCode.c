@@ -1,0 +1,6681 @@
+#include "omc_simulation_settings.h"
+#include "AbsynToSCode.h"
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT0,1,5) {&ErrorTypes_MessageType_TRANSLATION__desc,}};
+#define _OMC_LIT0 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT0)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT1,1,6) {&ErrorTypes_Severity_NOTIFICATION__desc,}};
+#define _OMC_LIT1 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT1)
+#define _OMC_LIT2_data "Tuple complex type specifiers need to have more than one type name: %s."
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT2,71,_OMC_LIT2_data);
+#define _OMC_LIT2 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT2)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT3,5,3) {&ErrorTypes_Message_MESSAGE__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(276)),_OMC_LIT0,_OMC_LIT1,_OMC_LIT2}};
+#define _OMC_LIT3 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT3)
+#define _OMC_LIT4_data "Non-tuple complex type specifiers need to have exactly one type name: %s."
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT4,73,_OMC_LIT4_data);
+#define _OMC_LIT4 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT4)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT5,5,3) {&ErrorTypes_Message_MESSAGE__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(275)),_OMC_LIT0,_OMC_LIT1,_OMC_LIT4}};
+#define _OMC_LIT5 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT5)
+#define _OMC_LIT6_data "list"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT6,4,_OMC_LIT6_data);
+#define _OMC_LIT6 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT6)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT7,2,4) {&Absyn_Path_IDENT__desc,_OMC_LIT6}};
+#define _OMC_LIT7 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT7)
+#define _OMC_LIT8_data "List"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT8,4,_OMC_LIT8_data);
+#define _OMC_LIT8 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT8)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT9,2,4) {&Absyn_Path_IDENT__desc,_OMC_LIT8}};
+#define _OMC_LIT9 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT9)
+#define _OMC_LIT10_data "array"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT10,5,_OMC_LIT10_data);
+#define _OMC_LIT10 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT10)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT11,2,4) {&Absyn_Path_IDENT__desc,_OMC_LIT10}};
+#define _OMC_LIT11 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT11)
+#define _OMC_LIT12_data "Array"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT12,5,_OMC_LIT12_data);
+#define _OMC_LIT12 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT12)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT13,2,4) {&Absyn_Path_IDENT__desc,_OMC_LIT12}};
+#define _OMC_LIT13 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT13)
+#define _OMC_LIT14_data "polymorphic"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT14,11,_OMC_LIT14_data);
+#define _OMC_LIT14 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT14)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT15,2,4) {&Absyn_Path_IDENT__desc,_OMC_LIT14}};
+#define _OMC_LIT15 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT15)
+#define _OMC_LIT16_data "Option"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT16,6,_OMC_LIT16_data);
+#define _OMC_LIT16 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT16)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT17,2,4) {&Absyn_Path_IDENT__desc,_OMC_LIT16}};
+#define _OMC_LIT17 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT17)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT18,2,1) {_OMC_LIT17,MMC_REFSTRUCTLIT(mmc_nil)}};
+#define _OMC_LIT18 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT18)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT19,2,1) {_OMC_LIT15,_OMC_LIT18}};
+#define _OMC_LIT19 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT19)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT20,2,1) {_OMC_LIT13,_OMC_LIT19}};
+#define _OMC_LIT20 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT20)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT21,2,1) {_OMC_LIT11,_OMC_LIT20}};
+#define _OMC_LIT21 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT21)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT22,2,1) {_OMC_LIT9,_OMC_LIT21}};
+#define _OMC_LIT22 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT22)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT23,2,1) {_OMC_LIT7,_OMC_LIT22}};
+#define _OMC_LIT23 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT23)
+#define _OMC_LIT24_data "tuple"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT24,5,_OMC_LIT24_data);
+#define _OMC_LIT24 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT24)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT25,1,3) {&SCode_Each_EACH__desc,}};
+#define _OMC_LIT25 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT25)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT26,1,4) {&SCode_Each_NOT__EACH__desc,}};
+#define _OMC_LIT26 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT26)
+#define _OMC_LIT27_data "Any"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT27,3,_OMC_LIT27_data);
+#define _OMC_LIT27 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT27)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT28,2,4) {&Absyn_Path_IDENT__desc,_OMC_LIT27}};
+#define _OMC_LIT28 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT28)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT29,3,3) {&Absyn_TypeSpec_TPATH__desc,_OMC_LIT28,MMC_REFSTRUCTLIT(mmc_none)}};
+#define _OMC_LIT29 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT29)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT30,2,1) {_OMC_LIT29,MMC_REFSTRUCTLIT(mmc_nil)}};
+#define _OMC_LIT30 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT30)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT31,4,4) {&Absyn_TypeSpec_TCOMPLEX__desc,_OMC_LIT15,_OMC_LIT30,MMC_REFSTRUCTLIT(mmc_none)}};
+#define _OMC_LIT31 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT31)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT32,1,7) {&SCode_Mod_NOMOD__desc,}};
+#define _OMC_LIT32 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT32)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT33,1,3) {&SCode_ConnectorType_POTENTIAL__desc,}};
+#define _OMC_LIT33 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT33)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT34,1,5) {&SCode_Parallelism_NON__PARALLEL__desc,}};
+#define _OMC_LIT34 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT34)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT35,1,3) {&SCode_Variability_VAR__desc,}};
+#define _OMC_LIT35 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT35)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT36,1,5) {&Absyn_Direction_BIDIR__desc,}};
+#define _OMC_LIT36 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT36)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT37,1,3) {&Absyn_IsField_NONFIELD__desc,}};
+#define _OMC_LIT37 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT37)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT38,7,3) {&SCode_Attributes_ATTR__desc,MMC_REFSTRUCTLIT(mmc_nil),_OMC_LIT33,_OMC_LIT34,_OMC_LIT35,_OMC_LIT36,_OMC_LIT37}};
+#define _OMC_LIT38 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT38)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT39,1,3) {&SCode_Visibility_PUBLIC__desc,}};
+#define _OMC_LIT39 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT39)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT40,1,4) {&SCode_Redeclare_NOT__REDECLARE__desc,}};
+#define _OMC_LIT40 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT40)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT41,1,3) {&SCode_Final_FINAL__desc,}};
+#define _OMC_LIT41 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT41)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT42,1,6) {&Absyn_InnerOuter_NOT__INNER__OUTER__desc,}};
+#define _OMC_LIT42 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT42)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT43,1,4) {&SCode_Replaceable_NOT__REPLACEABLE__desc,}};
+#define _OMC_LIT43 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT43)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT44,6,3) {&SCode_Prefixes_PREFIXES__desc,_OMC_LIT39,_OMC_LIT40,_OMC_LIT41,_OMC_LIT42,_OMC_LIT43}};
+#define _OMC_LIT44 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT44)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT45,1,4) {&SCode_Encapsulated_NOT__ENCAPSULATED__desc,}};
+#define _OMC_LIT45 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT45)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT46,1,4) {&SCode_Partial_NOT__PARTIAL__desc,}};
+#define _OMC_LIT46 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT46)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT47,1,10) {&SCode_Restriction_R__TYPE__desc,}};
+#define _OMC_LIT47 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT47)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT48,3,3) {&SCode_Comment_COMMENT__desc,MMC_REFSTRUCTLIT(mmc_none),MMC_REFSTRUCTLIT(mmc_none)}};
+#define _OMC_LIT48 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT48)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT49,1,4) {&SCode_Final_NOT__FINAL__desc,}};
+#define _OMC_LIT49 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT49)
+#define _OMC_LIT50_data ""
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT50,0,_OMC_LIT50_data);
+#define _OMC_LIT50 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT50)
+#define _OMC_LIT51_data "break"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT51,5,_OMC_LIT51_data);
+#define _OMC_LIT51 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT51)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT52,1,3) {&Absyn_EqMod_NOMOD__desc,}};
+#define _OMC_LIT52 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT52)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT53,1,4) {&ErrorTypes_Severity_ERROR__desc,}};
+#define _OMC_LIT53 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT53)
+#define _OMC_LIT54_data "Internal error %s"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT54,17,_OMC_LIT54_data);
+#define _OMC_LIT54 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT54)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT55,5,3) {&ErrorTypes_Message_MESSAGE__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(63)),_OMC_LIT0,_OMC_LIT53,_OMC_LIT54}};
+#define _OMC_LIT55 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT55)
+#define _OMC_LIT56_data "For loops with guards not yet implemented"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT56,41,_OMC_LIT56_data);
+#define _OMC_LIT56 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT56)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT57,2,1) {_OMC_LIT56,MMC_REFSTRUCTLIT(mmc_nil)}};
+#define _OMC_LIT57 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT57)
+#define _OMC_LIT58_data "AssertionLevel"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT58,14,_OMC_LIT58_data);
+#define _OMC_LIT58 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT58)
+#define _OMC_LIT59_data "error"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT59,5,_OMC_LIT59_data);
+#define _OMC_LIT59 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT59)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT60,3,5) {&Absyn_ComponentRef_CREF__IDENT__desc,_OMC_LIT59,MMC_REFSTRUCTLIT(mmc_nil)}};
+#define _OMC_LIT60 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT60)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT61,4,4) {&Absyn_ComponentRef_CREF__QUAL__desc,_OMC_LIT58,MMC_REFSTRUCTLIT(mmc_nil),_OMC_LIT60}};
+#define _OMC_LIT61 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT61)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT62,2,3) {&Absyn_ComponentRef_CREF__FULLYQUALIFIED__desc,_OMC_LIT61}};
+#define _OMC_LIT62 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT62)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT63,2,5) {&Absyn_Exp_CREF__desc,_OMC_LIT62}};
+#define _OMC_LIT63 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT63)
+#define _OMC_LIT64_data "assert"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT64,6,_OMC_LIT64_data);
+#define _OMC_LIT64 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT64)
+#define _OMC_LIT65_data "level"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT65,5,_OMC_LIT65_data);
+#define _OMC_LIT65 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT65)
+#define _OMC_LIT66_data "terminate"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT66,9,_OMC_LIT66_data);
+#define _OMC_LIT66 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT66)
+#define _OMC_LIT67_data "reinit"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT67,6,_OMC_LIT67_data);
+#define _OMC_LIT67 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT67)
+static const MMC_DEFREALLIT(_OMC_LIT_STRUCT68,0.0);
+#define _OMC_LIT68 MMC_REFREALLIT(_OMC_LIT_STRUCT68)
+#define _OMC_LIT69_data "__OpenModelica_FileInfo"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT69,23,_OMC_LIT69_data);
+#define _OMC_LIT69 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT69)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT70,1,4) {&SCode_Variability_DISCRETE__desc,}};
+#define _OMC_LIT70 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT70)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT71,1,5) {&SCode_Variability_PARAM__desc,}};
+#define _OMC_LIT71 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT71)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT72,1,6) {&SCode_Variability_CONST__desc,}};
+#define _OMC_LIT72 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT72)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT73,1,3) {&SCode_Parallelism_PARGLOBAL__desc,}};
+#define _OMC_LIT73 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT73)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT74,1,4) {&SCode_Parallelism_PARLOCAL__desc,}};
+#define _OMC_LIT74 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT74)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT75,8,3) {&SourceInfo_SOURCEINFO__desc,_OMC_LIT50,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */)),MMC_IMMEDIATE(MMC_TAGFIXNUM(0)),MMC_IMMEDIATE(MMC_TAGFIXNUM(0)),MMC_IMMEDIATE(MMC_TAGFIXNUM(0)),MMC_IMMEDIATE(MMC_TAGFIXNUM(0)),_OMC_LIT68}};
+#define _OMC_LIT75 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT75)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT76,1,9) {&SCode_Restriction_R__OPERATOR__desc,}};
+#define _OMC_LIT76 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT76)
+#define _OMC_LIT77_data "$in_"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT77,4,_OMC_LIT77_data);
+#define _OMC_LIT77 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT77)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT78,1,3) {&Absyn_Direction_INPUT__desc,}};
+#define _OMC_LIT78 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT78)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT79,1,4) {&Absyn_Direction_OUTPUT__desc,}};
+#define _OMC_LIT79 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT79)
+#define _OMC_LIT80_data "skipInputOutputSyntacticSugar"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT80,29,_OMC_LIT80_data);
+#define _OMC_LIT80 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT80)
+#define _OMC_LIT81_data "Used when bootstrapping to preserve the input output parsing of the code output by the list command."
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT81,100,_OMC_LIT81_data);
+#define _OMC_LIT81 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT81)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT82,5,3) {&Flags_DebugFlag_DEBUG__FLAG__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(143)),_OMC_LIT80,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */)),_OMC_LIT81}};
+#define _OMC_LIT82 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT82)
+#define _OMC_LIT83_data "AbsynToSCode.translateElementspec failed"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT83,40,_OMC_LIT83_data);
+#define _OMC_LIT83 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT83)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT84,2,1) {_OMC_LIT83,MMC_REFSTRUCTLIT(mmc_nil)}};
+#define _OMC_LIT84 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT84)
+#define _OMC_LIT85_data "exp"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT85,3,_OMC_LIT85_data);
+#define _OMC_LIT85 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT85)
+#define _OMC_LIT86_data "weight"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT86,6,_OMC_LIT86_data);
+#define _OMC_LIT86 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT86)
+#define _OMC_LIT87_data "failtrace"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT87,9,_OMC_LIT87_data);
+#define _OMC_LIT87 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT87)
+#define _OMC_LIT88_data "Sets whether to print a failtrace or not."
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT88,41,_OMC_LIT88_data);
+#define _OMC_LIT88 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT88)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT89,5,3) {&Flags_DebugFlag_DEBUG__FLAG__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(1)),_OMC_LIT87,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */)),_OMC_LIT88}};
+#define _OMC_LIT89 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT89)
+#define _OMC_LIT90_data "- AbsynToSCode.translateClassdefConstraints failed\n"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT90,51,_OMC_LIT90_data);
+#define _OMC_LIT90 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT90)
+#define _OMC_LIT91_data "- AbsynToSCode.translateClassdefAlgorithms failed\n"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT91,50,_OMC_LIT91_data);
+#define _OMC_LIT91 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT91)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT92,1,4) {&SCode_Visibility_PROTECTED__desc,}};
+#define _OMC_LIT92 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT92)
+#define _OMC_LIT93_data "Library"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT93,7,_OMC_LIT93_data);
+#define _OMC_LIT93 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT93)
+#define _OMC_LIT94_data "Include"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT94,7,_OMC_LIT94_data);
+#define _OMC_LIT94 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT94)
+#define _OMC_LIT95_data "LibraryDirectory"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT95,16,_OMC_LIT95_data);
+#define _OMC_LIT95 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT95)
+#define _OMC_LIT96_data "SourceDirectory"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT96,15,_OMC_LIT96_data);
+#define _OMC_LIT96 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT96)
+#define _OMC_LIT97_data "License"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT97,7,_OMC_LIT97_data);
+#define _OMC_LIT97 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT97)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT98,1,5) {&ErrorTypes_Severity_WARNING__desc,}};
+#define _OMC_LIT98 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT98)
+#define _OMC_LIT99_data "External function annotation should occur on the external-clause, not on the function."
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT99,86,_OMC_LIT99_data);
+#define _OMC_LIT99 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT99)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT100,5,3) {&ErrorTypes_Message_MESSAGE__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(620)),_OMC_LIT0,_OMC_LIT98,_OMC_LIT99}};
+#define _OMC_LIT100 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT100)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT101,2,6) {&SCode_ClassDef_ENUMERATION__desc,MMC_REFSTRUCTLIT(mmc_nil)}};
+#define _OMC_LIT101 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT101)
+#define _OMC_LIT102_data "AbsynToSCode.translateClassdef failed"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT102,37,_OMC_LIT102_data);
+#define _OMC_LIT102 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT102)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT103,2,1) {_OMC_LIT102,MMC_REFSTRUCTLIT(mmc_nil)}};
+#define _OMC_LIT103 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT103)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT104,1,4) {&SCode_ConnectorType_FLOW__desc,}};
+#define _OMC_LIT104 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT104)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT105,1,5) {&SCode_ConnectorType_STREAM__desc,}};
+#define _OMC_LIT105 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT105)
+#define _OMC_LIT106_data "AbsynToSCode.translateConnectorType got both flow and stream prefix."
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT106,68,_OMC_LIT106_data);
+#define _OMC_LIT106 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT106)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT107,2,1) {_OMC_LIT106,MMC_REFSTRUCTLIT(mmc_nil)}};
+#define _OMC_LIT107 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT107)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT108,1,5) {&SCode_FunctionRestriction_FR__OPERATOR__FUNCTION__desc,}};
+#define _OMC_LIT108 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT108)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT109,2,12) {&SCode_Restriction_R__FUNCTION__desc,_OMC_LIT108}};
+#define _OMC_LIT109 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT109)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT110,1,7) {&SCode_FunctionRestriction_FR__PARALLEL__FUNCTION__desc,}};
+#define _OMC_LIT110 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT110)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT111,2,12) {&SCode_Restriction_R__FUNCTION__desc,_OMC_LIT110}};
+#define _OMC_LIT111 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT111)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT112,1,8) {&SCode_FunctionRestriction_FR__KERNEL__FUNCTION__desc,}};
+#define _OMC_LIT112 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT112)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT113,2,12) {&SCode_Restriction_R__FUNCTION__desc,_OMC_LIT112}};
+#define _OMC_LIT113 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT113)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT114,1,3) {&SCode_Restriction_R__CLASS__desc,}};
+#define _OMC_LIT114 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT114)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT115,1,4) {&SCode_Restriction_R__OPTIMIZATION__desc,}};
+#define _OMC_LIT115 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT115)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT116,1,5) {&SCode_Restriction_R__MODEL__desc,}};
+#define _OMC_LIT116 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT116)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT117,2,6) {&SCode_Restriction_R__RECORD__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */))}};
+#define _OMC_LIT117 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT117)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT118,2,6) {&SCode_Restriction_R__RECORD__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(1 /* true */))}};
+#define _OMC_LIT118 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT118)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT119,1,7) {&SCode_Restriction_R__BLOCK__desc,}};
+#define _OMC_LIT119 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT119)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT120,2,8) {&SCode_Restriction_R__CONNECTOR__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */))}};
+#define _OMC_LIT120 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT120)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT121,2,8) {&SCode_Restriction_R__CONNECTOR__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(1 /* true */))}};
+#define _OMC_LIT121 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT121)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT122,1,11) {&SCode_Restriction_R__PACKAGE__desc,}};
+#define _OMC_LIT122 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT122)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT123,1,13) {&SCode_Restriction_R__ENUMERATION__desc,}};
+#define _OMC_LIT123 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT123)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT124,1,14) {&SCode_Restriction_R__PREDEFINED__INTEGER__desc,}};
+#define _OMC_LIT124 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT124)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT125,1,15) {&SCode_Restriction_R__PREDEFINED__REAL__desc,}};
+#define _OMC_LIT125 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT125)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT126,1,16) {&SCode_Restriction_R__PREDEFINED__STRING__desc,}};
+#define _OMC_LIT126 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT126)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT127,1,17) {&SCode_Restriction_R__PREDEFINED__BOOLEAN__desc,}};
+#define _OMC_LIT127 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT127)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT128,1,19) {&SCode_Restriction_R__PREDEFINED__CLOCK__desc,}};
+#define _OMC_LIT128 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT128)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT129,1,18) {&SCode_Restriction_R__PREDEFINED__ENUMERATION__desc,}};
+#define _OMC_LIT129 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT129)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT130,2,21) {&SCode_Restriction_R__UNIONTYPE__desc,MMC_REFSTRUCTLIT(mmc_nil)}};
+#define _OMC_LIT130 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT130)
+#define _OMC_LIT131_data "Could not translate operator to SCode because it is not using class parts."
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT131,74,_OMC_LIT131_data);
+#define _OMC_LIT131 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT131)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT132,2,1) {_OMC_LIT131,MMC_REFSTRUCTLIT(mmc_nil)}};
+#define _OMC_LIT132 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT132)
+#define _OMC_LIT133_data "AbsynToSCode.translateClass2 failed: "
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT133,37,_OMC_LIT133_data);
+#define _OMC_LIT133 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT133)
+#include "util/modelica.h"
+
+#include "AbsynToSCode_includes.h"
+
+
+/* default, do not make protected functions static */
+#if !defined(PROTECTED_FUNCTION_STATIC)
+#define PROTECTED_FUNCTION_STATIC
+#endif
+PROTECTED_FUNCTION_STATIC void omc_AbsynToSCode_checkTypeSpec(threadData_t *threadData, modelica_metatype _ts, modelica_metatype _info);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_checkTypeSpec,2,0) {(void*) boxptr_AbsynToSCode_checkTypeSpec,0}};
+#define boxvar_AbsynToSCode_checkTypeSpec MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_checkTypeSpec)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateEach(threadData_t *threadData, modelica_metatype _inAEach);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateEach,2,0) {(void*) boxptr_AbsynToSCode_translateEach,0}};
+#define boxvar_AbsynToSCode_translateEach MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateEach)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_makeTypeVarElement(threadData_t *threadData, modelica_string _str, modelica_metatype _info);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_makeTypeVarElement,2,0) {(void*) boxptr_AbsynToSCode_makeTypeVarElement,0}};
+#define boxvar_AbsynToSCode_makeTypeVarElement MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_makeTypeVarElement)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateSub(threadData_t *threadData, modelica_metatype _inPath, modelica_metatype _inMod, modelica_metatype _info);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateSub,2,0) {(void*) boxptr_AbsynToSCode_translateSub,0}};
+#define boxvar_AbsynToSCode_translateSub MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateSub)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateArgs(threadData_t *threadData, modelica_metatype _args, modelica_boolean _keepEmpty);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateArgs(threadData_t *threadData, modelica_metatype _args, modelica_metatype _keepEmpty);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateArgs,2,0) {(void*) boxptr_AbsynToSCode_translateArgs,0}};
+#define boxvar_AbsynToSCode_translateArgs MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateArgs)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateElementAddinfo(threadData_t *threadData, modelica_metatype _elem, modelica_metatype _nfo);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateElementAddinfo,2,0) {(void*) boxptr_AbsynToSCode_translateElementAddinfo,0}};
+#define boxvar_AbsynToSCode_translateElementAddinfo MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateElementAddinfo)
+PROTECTED_FUNCTION_STATIC modelica_string omc_AbsynToSCode_translateIterator(threadData_t *threadData, modelica_metatype _inIterator, modelica_metatype _inInfo, modelica_metatype *out_outRange);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateIterator,2,0) {(void*) boxptr_AbsynToSCode_translateIterator,0}};
+#define boxvar_AbsynToSCode_translateIterator MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateIterator)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateEqBranch(threadData_t *threadData, modelica_metatype _inBranch, modelica_boolean _inIsInitial, modelica_metatype *out_outBody);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateEqBranch(threadData_t *threadData, modelica_metatype _inBranch, modelica_metatype _inIsInitial, modelica_metatype *out_outBody);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateEqBranch,2,0) {(void*) boxptr_AbsynToSCode_translateEqBranch,0}};
+#define boxvar_AbsynToSCode_translateEqBranch MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateEqBranch)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateEquation(threadData_t *threadData, modelica_metatype _inEquation, modelica_metatype _inComment, modelica_metatype _inInfo, modelica_boolean _inIsInitial);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateEquation(threadData_t *threadData, modelica_metatype _inEquation, modelica_metatype _inComment, modelica_metatype _inInfo, modelica_metatype _inIsInitial);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateEquation,2,0) {(void*) boxptr_AbsynToSCode_translateEquation,0}};
+#define boxvar_AbsynToSCode_translateEquation MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateEquation)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateCommentSeparate(threadData_t *threadData, modelica_metatype _inComment, modelica_metatype *out_outStr);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateCommentSeparate,2,0) {(void*) boxptr_AbsynToSCode_translateCommentSeparate,0}};
+#define boxvar_AbsynToSCode_translateCommentSeparate MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateCommentSeparate)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateCommentList(threadData_t *threadData, modelica_metatype _inAnns, modelica_metatype _inString);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateCommentList,2,0) {(void*) boxptr_AbsynToSCode_translateCommentList,0}};
+#define boxvar_AbsynToSCode_translateCommentList MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateCommentList)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateComment(threadData_t *threadData, modelica_metatype _inComment);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateComment,2,0) {(void*) boxptr_AbsynToSCode_translateComment,0}};
+#define boxvar_AbsynToSCode_translateComment MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateComment)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_getInfoAnnotationOrDefault2(threadData_t *threadData, modelica_metatype _lst, modelica_metatype _default);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_getInfoAnnotationOrDefault2,2,0) {(void*) boxptr_AbsynToSCode_getInfoAnnotationOrDefault2,0}};
+#define boxvar_AbsynToSCode_getInfoAnnotationOrDefault2 MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_getInfoAnnotationOrDefault2)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_getInfoAnnotationOrDefault(threadData_t *threadData, modelica_metatype _comment, modelica_metatype _default);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_getInfoAnnotationOrDefault,2,0) {(void*) boxptr_AbsynToSCode_getInfoAnnotationOrDefault,0}};
+#define boxvar_AbsynToSCode_getInfoAnnotationOrDefault MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_getInfoAnnotationOrDefault)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateCommentWithLineInfoChanges(threadData_t *threadData, modelica_metatype _inComment, modelica_metatype _inInfo, modelica_metatype *out_outInfo);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateCommentWithLineInfoChanges,2,0) {(void*) boxptr_AbsynToSCode_translateCommentWithLineInfoChanges,0}};
+#define boxvar_AbsynToSCode_translateCommentWithLineInfoChanges MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateCommentWithLineInfoChanges)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateEquations(threadData_t *threadData, modelica_metatype _inAbsynEquationItemLst, modelica_boolean _inIsInitial);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateEquations(threadData_t *threadData, modelica_metatype _inAbsynEquationItemLst, modelica_metatype _inIsInitial);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateEquations,2,0) {(void*) boxptr_AbsynToSCode_translateEquations,0}};
+#define boxvar_AbsynToSCode_translateEquations MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateEquations)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateVariability(threadData_t *threadData, modelica_metatype _inVariability);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateVariability,2,0) {(void*) boxptr_AbsynToSCode_translateVariability,0}};
+#define boxvar_AbsynToSCode_translateVariability MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateVariability)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateParallelism(threadData_t *threadData, modelica_metatype _inParallelism);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateParallelism,2,0) {(void*) boxptr_AbsynToSCode_translateParallelism,0}};
+#define boxvar_AbsynToSCode_translateParallelism MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateParallelism)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateConstrainClass(threadData_t *threadData, modelica_metatype _inConstrainClass);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateConstrainClass,2,0) {(void*) boxptr_AbsynToSCode_translateConstrainClass,0}};
+#define boxvar_AbsynToSCode_translateConstrainClass MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateConstrainClass)
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_AbsynToSCode_translateRedeclarekeywords(threadData_t *threadData, modelica_metatype _inRedeclKeywords, modelica_boolean *out_outIsRedeclared);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateRedeclarekeywords(threadData_t *threadData, modelica_metatype _inRedeclKeywords, modelica_metatype *out_outIsRedeclared);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateRedeclarekeywords,2,0) {(void*) boxptr_AbsynToSCode_translateRedeclarekeywords,0}};
+#define boxvar_AbsynToSCode_translateRedeclarekeywords MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateRedeclarekeywords)
+PROTECTED_FUNCTION_STATIC void omc_AbsynToSCode_setHasStreamConnectorsHandler(threadData_t *threadData, modelica_boolean _streamPrefix);
+PROTECTED_FUNCTION_STATIC void boxptr_AbsynToSCode_setHasStreamConnectorsHandler(threadData_t *threadData, modelica_metatype _streamPrefix);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_setHasStreamConnectorsHandler,2,0) {(void*) boxptr_AbsynToSCode_setHasStreamConnectorsHandler,0}};
+#define boxvar_AbsynToSCode_setHasStreamConnectorsHandler MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_setHasStreamConnectorsHandler)
+PROTECTED_FUNCTION_STATIC void omc_AbsynToSCode_setHasInnerOuterDefinitionsHandler(threadData_t *threadData, modelica_metatype _io);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_setHasInnerOuterDefinitionsHandler,2,0) {(void*) boxptr_AbsynToSCode_setHasInnerOuterDefinitionsHandler,0}};
+#define boxvar_AbsynToSCode_setHasInnerOuterDefinitionsHandler MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_setHasInnerOuterDefinitionsHandler)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateGroupImport(threadData_t *threadData, modelica_metatype _gimp, modelica_metatype _prefix, modelica_metatype _visibility, modelica_metatype _info);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateGroupImport,2,0) {(void*) boxptr_AbsynToSCode_translateGroupImport,0}};
+#define boxvar_AbsynToSCode_translateGroupImport MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateGroupImport)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateImports(threadData_t *threadData, modelica_metatype _imp, modelica_metatype _visibility, modelica_metatype _info);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateImports,2,0) {(void*) boxptr_AbsynToSCode_translateImports,0}};
+#define boxvar_AbsynToSCode_translateImports MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateImports)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateElementspec(threadData_t *threadData, modelica_metatype _cc, modelica_boolean _finalPrefix, modelica_metatype _io, modelica_metatype _inRedeclareKeywords, modelica_metatype _inVisibility, modelica_metatype _inElementSpec4, modelica_metatype _inInfo);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateElementspec(threadData_t *threadData, modelica_metatype _cc, modelica_metatype _finalPrefix, modelica_metatype _io, modelica_metatype _inRedeclareKeywords, modelica_metatype _inVisibility, modelica_metatype _inElementSpec4, modelica_metatype _inInfo);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateElementspec,2,0) {(void*) boxptr_AbsynToSCode_translateElementspec,0}};
+#define boxvar_AbsynToSCode_translateElementspec MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateElementspec)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateDefineunitParam2(threadData_t *threadData, modelica_metatype _inArgs, modelica_string _inArg);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateDefineunitParam2,2,0) {(void*) boxptr_AbsynToSCode_translateDefineunitParam2,0}};
+#define boxvar_AbsynToSCode_translateDefineunitParam2 MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateDefineunitParam2)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateDefineunitParam(threadData_t *threadData, modelica_metatype _inArgs, modelica_string _inArg);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateDefineunitParam,2,0) {(void*) boxptr_AbsynToSCode_translateDefineunitParam,0}};
+#define boxvar_AbsynToSCode_translateDefineunitParam MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateDefineunitParam)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefExternaldecls(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefExternaldecls,2,0) {(void*) boxptr_AbsynToSCode_translateClassdefExternaldecls,0}};
+#define boxvar_AbsynToSCode_translateClassdefExternaldecls MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefExternaldecls)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateAlgBranches(threadData_t *threadData, modelica_metatype _inBranches);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateAlgBranches,2,0) {(void*) boxptr_AbsynToSCode_translateAlgBranches,0}};
+#define boxvar_AbsynToSCode_translateAlgBranches MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateAlgBranches)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefAlgorithmItem(threadData_t *threadData, modelica_metatype _inAlgorithm);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefAlgorithmItem,2,0) {(void*) boxptr_AbsynToSCode_translateClassdefAlgorithmItem,0}};
+#define boxvar_AbsynToSCode_translateClassdefAlgorithmItem MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefAlgorithmItem)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefInitialalgorithms(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefInitialalgorithms,2,0) {(void*) boxptr_AbsynToSCode_translateClassdefInitialalgorithms,0}};
+#define boxvar_AbsynToSCode_translateClassdefInitialalgorithms MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefInitialalgorithms)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefConstraints(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefConstraints,2,0) {(void*) boxptr_AbsynToSCode_translateClassdefConstraints,0}};
+#define boxvar_AbsynToSCode_translateClassdefConstraints MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefConstraints)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefAlgorithms(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefAlgorithms,2,0) {(void*) boxptr_AbsynToSCode_translateClassdefAlgorithms,0}};
+#define boxvar_AbsynToSCode_translateClassdefAlgorithms MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefAlgorithms)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefInitialequations(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefInitialequations,2,0) {(void*) boxptr_AbsynToSCode_translateClassdefInitialequations,0}};
+#define boxvar_AbsynToSCode_translateClassdefInitialequations MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefInitialequations)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefEquations(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefEquations,2,0) {(void*) boxptr_AbsynToSCode_translateClassdefEquations,0}};
+#define boxvar_AbsynToSCode_translateClassdefEquations MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdefEquations)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateEnumlist(threadData_t *threadData, modelica_metatype _inAbsynEnumLiteralLst);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateEnumlist,2,0) {(void*) boxptr_AbsynToSCode_translateEnumlist,0}};
+#define boxvar_AbsynToSCode_translateEnumlist MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateEnumlist)
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_AbsynToSCode_translateAlternativeExternalAnnotation_whitelist__mod(threadData_t *threadData, modelica_metatype _submod);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateAlternativeExternalAnnotation_whitelist__mod(threadData_t *threadData, modelica_metatype _submod);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateAlternativeExternalAnnotation_whitelist__mod,2,0) {(void*) boxptr_AbsynToSCode_translateAlternativeExternalAnnotation_whitelist__mod,0}};
+#define boxvar_AbsynToSCode_translateAlternativeExternalAnnotation_whitelist__mod MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateAlternativeExternalAnnotation_whitelist__mod)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateAlternativeExternalAnnotation(threadData_t *threadData, modelica_metatype _decl, modelica_metatype _comment, modelica_metatype _info);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateAlternativeExternalAnnotation,2,0) {(void*) boxptr_AbsynToSCode_translateAlternativeExternalAnnotation,0}};
+#define boxvar_AbsynToSCode_translateAlternativeExternalAnnotation MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateAlternativeExternalAnnotation)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdef(threadData_t *threadData, modelica_metatype _inClassDef, modelica_metatype _info, modelica_metatype _re, modelica_metatype *out_outComment);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdef,2,0) {(void*) boxptr_AbsynToSCode_translateClassdef,0}};
+#define boxvar_AbsynToSCode_translateClassdef MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClassdef)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateConnectorType(threadData_t *threadData, modelica_boolean _inFlow, modelica_boolean _inStream);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateConnectorType(threadData_t *threadData, modelica_metatype _inFlow, modelica_metatype _inStream);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateConnectorType,2,0) {(void*) boxptr_AbsynToSCode_translateConnectorType,0}};
+#define boxvar_AbsynToSCode_translateConnectorType MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateConnectorType)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateAttributes(threadData_t *threadData, modelica_metatype _inEA, modelica_metatype _extraArrayDim);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateAttributes,2,0) {(void*) boxptr_AbsynToSCode_translateAttributes,0}};
+#define boxvar_AbsynToSCode_translateAttributes MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateAttributes)
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_AbsynToSCode_containsExternalFuncDecl(threadData_t *threadData, modelica_metatype _inClass);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_containsExternalFuncDecl(threadData_t *threadData, modelica_metatype _inClass);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_containsExternalFuncDecl,2,0) {(void*) boxptr_AbsynToSCode_containsExternalFuncDecl,0}};
+#define boxvar_AbsynToSCode_containsExternalFuncDecl MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_containsExternalFuncDecl)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClass2(threadData_t *threadData, modelica_metatype _inClass, modelica_integer _inNumMessages);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateClass2(threadData_t *threadData, modelica_metatype _inClass, modelica_metatype _inNumMessages);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClass2,2,0) {(void*) boxptr_AbsynToSCode_translateClass2,0}};
+#define boxvar_AbsynToSCode_translateClass2 MMC_REFSTRUCTLIT(boxvar_lit_AbsynToSCode_translateClass2)
+
+PROTECTED_FUNCTION_STATIC void omc_AbsynToSCode_checkTypeSpec(threadData_t *threadData, modelica_metatype _ts, modelica_metatype _info)
+{
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  { /* match expression */
+    modelica_metatype tmp3_1;
+    tmp3_1 = _ts;
+    {
+      modelica_metatype _tss = NULL;
+      modelica_metatype _ts2 = NULL;
+      modelica_string _str = NULL;
+      volatile mmc_switch_type tmp3;
+      int tmp4;
+      // _tss has no default value.
+      // _ts2 has no default value.
+      // _str has no default value.
+      tmp3 = 0;
+      for (; tmp3 < 5; tmp3++) {
+        switch (MMC_SWITCH_CAST(tmp3)) {
+        case 0: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp3_1,0,2) == 0) goto tmp2_end;
+          
+          /* Pattern matching succeeded */
+          goto tmp2_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta5;
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp3_1,1,3) == 0) goto tmp2_end;
+          tmpMeta5 = OMC_BOX_FIELD(tmp3_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta5,1,1) == 0) goto tmp2_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmpMeta5, 2);
+          if (5 != omc_string_len(tmpMeta6) || strcmp(omc_string_data(_OMC_LIT24), omc_string_data(tmpMeta6)) != 0) goto tmp2_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp3_1, 3);
+          if (listEmpty(tmpMeta7)) goto tmp2_end;
+          tmpMeta8 = MMC_CAR(tmpMeta7);
+          tmpMeta9 = MMC_CDR(tmpMeta7);
+          if (!listEmpty(tmpMeta9)) goto tmp2_end;
+          
+          _ts2 = tmpMeta8;
+          /* Pattern matching succeeded */
+          omc_string_store(&(_str), omc_AbsynUtil_typeSpecString(threadData, _ts));
+
+          tmpMeta10 = mmc_mk_cons(_str, MMC_REFSTRUCTLIT(mmc_nil));
+          omc_Error_addSourceMessage(threadData, _OMC_LIT3, tmpMeta10, _info);
+
+          /* Tail recursive call */
+          _ts = _ts2;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          ;
+          goto tmp2_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp3_1,1,3) == 0) goto tmp2_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmp3_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta11,1,1) == 0) goto tmp2_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmpMeta11, 2);
+          if (5 != omc_string_len(tmpMeta12) || strcmp(omc_string_data(_OMC_LIT24), omc_string_data(tmpMeta12)) != 0) goto tmp2_end;
+          tmpMeta13 = OMC_BOX_FIELD(tmp3_1, 3);
+          if (listEmpty(tmpMeta13)) goto tmp2_end;
+          tmpMeta14 = MMC_CAR(tmpMeta13);
+          tmpMeta15 = MMC_CDR(tmpMeta13);
+          if (listEmpty(tmpMeta15)) goto tmp2_end;
+          tmpMeta16 = MMC_CAR(tmpMeta15);
+          tmpMeta17 = MMC_CDR(tmpMeta15);
+          
+          _tss = tmpMeta13;
+          /* Pattern matching succeeded */
+          omc_List_map1__0(threadData, _tss, boxvar_AbsynToSCode_checkTypeSpec, _info);
+          goto tmp2_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          modelica_metatype tmpMeta20;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp3_1,1,3) == 0) goto tmp2_end;
+          tmpMeta18 = OMC_BOX_FIELD(tmp3_1, 3);
+          if (listEmpty(tmpMeta18)) goto tmp2_end;
+          tmpMeta19 = MMC_CAR(tmpMeta18);
+          tmpMeta20 = MMC_CDR(tmpMeta18);
+          if (!listEmpty(tmpMeta20)) goto tmp2_end;
+          
+          _ts2 = tmpMeta19;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _ts = _ts2;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          ;
+          goto tmp2_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta21;
+          modelica_metatype tmpMeta22;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp3_1,1,3) == 0) goto tmp2_end;
+          tmpMeta21 = OMC_BOX_FIELD(tmp3_1, 3);
+          
+          _tss = tmpMeta21;
+          /* Pattern matching succeeded */
+          if(listMember((OMC_BOX_FIELD(_ts, 2)), _OMC_LIT23))
+          {
+            omc_string_store(&(_str), omc_AbsynUtil_typeSpecString(threadData, _ts));
+
+            tmpMeta22 = mmc_mk_cons(_str, MMC_REFSTRUCTLIT(mmc_nil));
+            omc_Error_addSourceMessage(threadData, _OMC_LIT5, tmpMeta22, _info);
+
+            omc_List_map1__0(threadData, _tss, boxvar_AbsynToSCode_checkTypeSpec, _info);
+          }
+          goto tmp2_done;
+        }
+        }
+        goto tmp2_end;
+        tmp2_end: ;
+      }
+      goto goto_1;
+      goto_1:;
+      OMC_THROW_INTERNAL();
+      goto tmp2_done;
+      tmp2_done:;
+    }
+  }
+  ;
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateEach(threadData_t *threadData, modelica_metatype _inAEach)
+{
+  modelica_metatype _outSEach = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outSEach has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inAEach;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,0) == 0) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT25;
+          goto tmp3_done;
+        }
+        case 1: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,0) == 0) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT26;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outSEach = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outSEach;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_makeTypeVarElement(threadData_t *threadData, modelica_string _str, modelica_metatype _info)
+{
+  modelica_metatype _elt = NULL;
+  modelica_metatype _cd = NULL;
+  modelica_metatype _ts = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _elt has no default value.
+  // _cd has no default value.
+  // _ts has no default value.
+  _ts = _OMC_LIT31;
+
+  tmpMeta1 = omc_mk_box4(5, &SCode_ClassDef_DERIVED__desc, _ts, _OMC_LIT32, _OMC_LIT38);
+  _cd = tmpMeta1;
+
+  tmpMeta2 = omc_mk_box9(5, &SCode_Element_CLASS__desc, _str, _OMC_LIT44, _OMC_LIT45, _OMC_LIT46, _OMC_LIT47, _cd, _OMC_LIT48, _info);
+  _elt = tmpMeta2;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _elt;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateSub(threadData_t *threadData, modelica_metatype _inPath, modelica_metatype _inMod, modelica_metatype _info)
+{
+  modelica_metatype _outSubMod = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outSubMod has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inPath;
+    {
+      modelica_string _i = NULL;
+      modelica_metatype _path = NULL;
+      modelica_metatype _mod = NULL;
+      modelica_metatype _sub = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _i has no default value.
+      // _path has no default value.
+      // _mod has no default value.
+      // _sub has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,1) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          _i = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta7 = omc_mk_box3(3, &SCode_SubMod_NAMEMOD__desc, _i, _inMod);
+          tmpMeta1 = tmpMeta7;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,2) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 3);
+          _i = tmpMeta8;
+          _path = tmpMeta9;
+          /* Pattern matching succeeded */
+          _sub = omc_AbsynToSCode_translateSub(threadData, _path, _inMod, _info);
+
+          tmpMeta10 = mmc_mk_cons(_sub, MMC_REFSTRUCTLIT(mmc_nil));
+          tmpMeta11 = omc_mk_box7(3, &SCode_Mod_MOD__desc, _OMC_LIT49, _OMC_LIT26, tmpMeta10, mmc_mk_none(), mmc_mk_none(), _info);
+          _mod = tmpMeta11;
+          tmpMeta12 = omc_mk_box3(3, &SCode_SubMod_NAMEMOD__desc, _i, _mod);
+          tmpMeta1 = tmpMeta12;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outSubMod = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outSubMod;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateArgs(threadData_t *threadData, modelica_metatype _args, modelica_boolean _keepEmpty)
+{
+  modelica_metatype _subMods = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype _smod = NULL;
+  modelica_metatype _elem = NULL;
+  modelica_metatype _sub = NULL;
+  modelica_metatype _cr1 = NULL;
+  modelica_metatype _cr2 = NULL;
+  modelica_string _name = NULL;
+  modelica_metatype tmpMeta2;
+  modelica_metatype tmpMeta3;
+  modelica_metatype tmpMeta29;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _subMods = tmpMeta1;
+  // _smod has no default value.
+  // _elem has no default value.
+  // _sub has no default value.
+  // _cr1 has no default value.
+  // _cr2 has no default value.
+  // _name has no default value.
+  {
+    modelica_metatype _arg;
+    for (tmpMeta2 = _args; !listEmpty(tmpMeta2); tmpMeta2=MMC_CDR(tmpMeta2))
+    {
+      _arg = MMC_CAR(tmpMeta2);
+      { /* match expression */
+        modelica_metatype tmp6_1;
+        tmp6_1 = _arg;
+        {
+          volatile mmc_switch_type tmp6;
+          int tmp7;
+          tmp6 = 0;
+          for (; tmp6 < 5; tmp6++) {
+            switch (MMC_SWITCH_CAST(tmp6)) {
+            case 0: {
+              modelica_metatype tmpMeta8;
+              if (mmc__uniontype__metarecord__typedef__equal(tmp6_1,0,6) == 0) goto tmp5_end;
+              
+              /* Pattern matching succeeded */
+              _smod = omc_AbsynToSCode_translateMod(threadData, (OMC_BOX_FIELD(_arg, 5)), omc_SCodeUtil_boolFinal(threadData, omc_unbox_boolean((OMC_BOX_FIELD(_arg, 2)))), omc_AbsynToSCode_translateEach(threadData, (OMC_BOX_FIELD(_arg, 3))), (OMC_BOX_FIELD(_arg, 6)), (OMC_BOX_FIELD(_arg, 7)), 0 /* false */);
+
+              if(((!omc_SCodeUtil_isEmptyMod(threadData, _smod)) || _keepEmpty))
+              {
+                _sub = omc_AbsynToSCode_translateSub(threadData, (OMC_BOX_FIELD(_arg, 4)), _smod, (OMC_BOX_FIELD(_arg, 7)));
+
+                tmpMeta8 = mmc_mk_cons(_sub, _subMods);
+                _subMods = tmpMeta8;
+              }
+              tmpMeta3 = _subMods;
+              goto tmp5_done;
+            }
+            case 1: {
+              modelica_metatype tmpMeta9;
+              modelica_metatype tmpMeta10;
+              modelica_metatype tmpMeta11;
+              modelica_metatype tmpMeta12;
+              modelica_metatype tmpMeta13;
+              modelica_metatype tmpMeta14;
+              if (mmc__uniontype__metarecord__typedef__equal(tmp6_1,1,6) == 0) goto tmp5_end;
+              
+              /* Pattern matching succeeded */
+              /* Pattern-matching assignment */
+              tmpMeta9 = omc_AbsynToSCode_translateElementspec(threadData, (OMC_BOX_FIELD(_arg, 6)), omc_unbox_boolean((OMC_BOX_FIELD(_arg, 2))), _OMC_LIT42, mmc_mk_some((OMC_BOX_FIELD(_arg, 3))), _OMC_LIT39, (OMC_BOX_FIELD(_arg, 5)), (OMC_BOX_FIELD(_arg, 7)));
+              if (listEmpty(tmpMeta9)) goto goto_4;
+              tmpMeta10 = MMC_CAR(tmpMeta9);
+              tmpMeta11 = MMC_CDR(tmpMeta9);
+              if (!listEmpty(tmpMeta11)) goto goto_4;
+              _elem = tmpMeta10;
+
+              tmpMeta12 = omc_mk_box4(4, &SCode_Mod_REDECL__desc, omc_SCodeUtil_boolFinal(threadData, omc_unbox_boolean((OMC_BOX_FIELD(_arg, 2)))), omc_AbsynToSCode_translateEach(threadData, (OMC_BOX_FIELD(_arg, 4))), _elem);
+              tmpMeta13 = omc_mk_box3(3, &SCode_SubMod_NAMEMOD__desc, omc_AbsynUtil_elementSpecName(threadData, (OMC_BOX_FIELD(_arg, 5))), tmpMeta12);
+              _sub = tmpMeta13;
+              tmpMeta14 = mmc_mk_cons(_sub, _subMods);
+              tmpMeta3 = tmpMeta14;
+              goto tmp5_done;
+            }
+            case 2: {
+              if (mmc__uniontype__metarecord__typedef__equal(tmp6_1,2,1) == 0) goto tmp5_end;
+              
+              /* Pattern matching succeeded */
+              tmpMeta3 = _subMods;
+              goto tmp5_done;
+            }
+            case 3: {
+              modelica_metatype tmpMeta15;
+              modelica_metatype tmpMeta16;
+              modelica_metatype tmpMeta17;
+              modelica_metatype tmpMeta18;
+              modelica_metatype tmpMeta19;
+              modelica_metatype tmpMeta20;
+              modelica_metatype tmpMeta21;
+              modelica_metatype tmpMeta22;
+              if (mmc__uniontype__metarecord__typedef__equal(tmp6_1,3,2) == 0) goto tmp5_end;
+              tmpMeta15 = OMC_BOX_FIELD(tmp6_1, 2);
+              if (mmc__uniontype__metarecord__typedef__equal(tmpMeta15,3,2) == 0) goto tmp5_end;
+              tmpMeta16 = OMC_BOX_FIELD(tmpMeta15, 2);
+              if (mmc__uniontype__metarecord__typedef__equal(tmpMeta16,2,2) == 0) goto tmp5_end;
+              tmpMeta17 = OMC_BOX_FIELD(tmpMeta16, 2);
+              if (5 != omc_string_len(tmpMeta17) || strcmp(omc_string_data(_OMC_LIT51), omc_string_data(tmpMeta17)) != 0) goto tmp5_end;
+              tmpMeta18 = OMC_BOX_FIELD(tmpMeta15, 3);
+              if (mmc__uniontype__metarecord__typedef__equal(tmpMeta18,2,2) == 0) goto tmp5_end;
+              tmpMeta19 = OMC_BOX_FIELD(tmpMeta18, 2);
+              
+              _name = tmpMeta19;
+              /* Pattern matching succeeded */
+              tmpMeta21 = omc_mk_box2(5, &SCode_Mod_BREAK__COMPONENT__desc, (OMC_BOX_FIELD(_arg, 3)));
+              tmpMeta22 = omc_mk_box3(3, &SCode_SubMod_NAMEMOD__desc, _name, tmpMeta21);
+              tmpMeta20 = mmc_mk_cons(tmpMeta22, _subMods);
+              tmpMeta3 = tmpMeta20;
+              goto tmp5_done;
+            }
+            case 4: {
+              modelica_metatype tmpMeta23;
+              modelica_metatype tmpMeta24;
+              modelica_metatype tmpMeta25;
+              modelica_metatype tmpMeta26;
+              modelica_metatype tmpMeta27;
+              modelica_metatype tmpMeta28;
+              if (mmc__uniontype__metarecord__typedef__equal(tmp6_1,3,2) == 0) goto tmp5_end;
+              tmpMeta23 = OMC_BOX_FIELD(tmp6_1, 2);
+              if (mmc__uniontype__metarecord__typedef__equal(tmpMeta23,3,2) == 0) goto tmp5_end;
+              tmpMeta24 = OMC_BOX_FIELD(tmpMeta23, 2);
+              tmpMeta25 = OMC_BOX_FIELD(tmpMeta23, 3);
+              
+              _cr1 = tmpMeta24;
+              _cr2 = tmpMeta25;
+              /* Pattern matching succeeded */
+              tmpMeta27 = omc_mk_box4(6, &SCode_Mod_BREAK__CONNECT__desc, _cr1, _cr2, (OMC_BOX_FIELD(_arg, 3)));
+              tmpMeta28 = omc_mk_box3(3, &SCode_SubMod_NAMEMOD__desc, _OMC_LIT50, tmpMeta27);
+              tmpMeta26 = mmc_mk_cons(tmpMeta28, _subMods);
+              tmpMeta3 = tmpMeta26;
+              goto tmp5_done;
+            }
+            }
+            goto tmp5_end;
+            tmp5_end: ;
+          }
+          goto goto_4;
+          goto_4:;
+          OMC_THROW_INTERNAL();
+          goto tmp5_done;
+          tmp5_done:;
+        }
+      }
+      _subMods = tmpMeta3;
+    }
+  }
+
+  _subMods = listReverse(_subMods);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _subMods;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateArgs(threadData_t *threadData, modelica_metatype _args, modelica_metatype _keepEmpty)
+{
+  modelica_integer tmp1;
+  modelica_metatype _subMods = NULL;
+  modelica_metatype tmpMeta2;
+  tmp1 = omc_unbox_integer(_keepEmpty);
+  _subMods = omc_AbsynToSCode_translateArgs(threadData, _args, tmp1);
+  /* skip box _subMods; list<SCode.SubMod> */
+  return _subMods;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_translateMod(threadData_t *threadData, modelica_metatype _inMod, modelica_metatype _finalPrefix, modelica_metatype _eachPrefix, modelica_metatype _comment, modelica_metatype _info, modelica_boolean _keepEmpty)
+{
+  modelica_metatype _outMod = NULL;
+  modelica_metatype _args = NULL;
+  modelica_metatype _eqmod = NULL;
+  modelica_metatype _subs = NULL;
+  modelica_metatype _binding = NULL;
+  modelica_metatype tmpMeta10;
+  modelica_boolean tmp11;
+  modelica_metatype tmpMeta12;
+  modelica_metatype tmpMeta13;
+  modelica_metatype tmpMeta18;
+  modelica_metatype omc_ret_;
+  modelica_metatype tmpMeta[2] __attribute__((unused)) = {0};
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outMod has no default value.
+  // _args has no default value.
+  // _eqmod has no default value.
+  // _subs has no default value.
+  // _binding has no default value.
+  
+  
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inMod;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 1);
+          tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 2);
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta6, 3);
+          _args = tmpMeta7;
+          _eqmod = tmpMeta8;
+          /* Pattern matching succeeded */
+          tmpMeta[0+0] = _args;
+          tmpMeta[0+1] = _eqmod;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          
+          /* Pattern matching succeeded */
+          tmpMeta9 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta[0+0] = tmpMeta9;
+          tmpMeta[0+1] = _OMC_LIT52;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _args = tmpMeta[0+0];
+  _eqmod = tmpMeta[0+1];
+
+  tmp11 = (modelica_boolean)listEmpty(_args);
+  if(tmp11)
+  {
+    tmpMeta10 = MMC_REFSTRUCTLIT(mmc_nil);
+    tmpMeta12 = tmpMeta10;
+  }
+  else
+  {
+    tmpMeta12 = omc_AbsynToSCode_translateArgs(threadData, _args, _keepEmpty);
+  }
+  _subs = tmpMeta12;
+
+  { /* match expression */
+    modelica_metatype tmp16_1;
+    tmp16_1 = _eqmod;
+    {
+      volatile mmc_switch_type tmp16;
+      int tmp17;
+      tmp16 = 0;
+      for (; tmp16 < 2; tmp16++) {
+        switch (MMC_SWITCH_CAST(tmp16)) {
+        case 0: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp16_1,1,2) == 0) goto tmp15_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta13 = mmc_mk_some((OMC_BOX_FIELD(_eqmod, 2)));
+          goto tmp15_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta13 = mmc_mk_none();
+          goto tmp15_done;
+        }
+        }
+        goto tmp15_end;
+        tmp15_end: ;
+      }
+      goto goto_14;
+      goto_14:;
+      OMC_THROW_INTERNAL();
+      goto tmp15_done;
+      tmp15_done:;
+    }
+  }
+  _binding = tmpMeta13;
+
+  { /* match expression */
+    modelica_metatype tmp21_1;modelica_metatype tmp21_2;modelica_metatype tmp21_3;modelica_metatype tmp21_4;
+    tmp21_1 = _subs;
+    tmp21_2 = _binding;
+    tmp21_3 = _finalPrefix;
+    tmp21_4 = _eachPrefix;
+    {
+      volatile mmc_switch_type tmp21;
+      int tmp22;
+      tmp21 = 0;
+      for (; tmp21 < 2; tmp21++) {
+        switch (MMC_SWITCH_CAST(tmp21)) {
+        case 0: {
+          if (!listEmpty(tmp21_1)) goto tmp20_end;
+          if (!optionNone(tmp21_2)) goto tmp20_end;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp21_3,1,0) == 0) goto tmp20_end;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp21_4,1,0) == 0) goto tmp20_end;
+          /* Pattern matching succeeded */
+          tmpMeta18 = _OMC_LIT32;
+          goto tmp20_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta23;
+          
+          /* Pattern matching succeeded */
+          tmpMeta23 = omc_mk_box7(3, &SCode_Mod_MOD__desc, _finalPrefix, _eachPrefix, _subs, _binding, _comment, _info);
+          tmpMeta18 = tmpMeta23;
+          goto tmp20_done;
+        }
+        }
+        goto tmp20_end;
+        tmp20_end: ;
+      }
+      goto goto_19;
+      goto_19:;
+      OMC_THROW_INTERNAL();
+      goto tmp20_done;
+      tmp20_done:;
+    }
+  }
+  _outMod = tmpMeta18;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outMod;
+  return omc_ret_;
+}
+modelica_metatype boxptr_AbsynToSCode_translateMod(threadData_t *threadData, modelica_metatype _inMod, modelica_metatype _finalPrefix, modelica_metatype _eachPrefix, modelica_metatype _comment, modelica_metatype _info, modelica_metatype _keepEmpty)
+{
+  modelica_integer tmp1;
+  modelica_metatype _outMod = NULL;
+  tmp1 = omc_unbox_integer(_keepEmpty);
+  _outMod = omc_AbsynToSCode_translateMod(threadData, _inMod, _finalPrefix, _eachPrefix, _comment, _info, tmp1);
+  /* skip box _outMod; SCode.Mod */
+  return _outMod;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateElementAddinfo(threadData_t *threadData, modelica_metatype _elem, modelica_metatype _nfo)
+{
+  modelica_metatype _oelem = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _oelem has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _elem;
+    {
+      modelica_string _a1 = NULL;
+      modelica_metatype _a6 = NULL;
+      modelica_metatype _a7 = NULL;
+      modelica_metatype _a8 = NULL;
+      modelica_metatype _a10 = NULL;
+      modelica_metatype _a11 = NULL;
+      modelica_metatype _p = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _a1 has no default value.
+      // _a6 has no default value.
+      // _a7 has no default value.
+      // _a8 has no default value.
+      // _a10 has no default value.
+      // _a11 has no default value.
+      // _p has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,3,8) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 5);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 6);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 7);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 8);
+          
+          _a1 = tmpMeta6;
+          _p = tmpMeta7;
+          _a6 = tmpMeta8;
+          _a7 = tmpMeta9;
+          _a8 = tmpMeta10;
+          _a10 = tmpMeta11;
+          _a11 = tmpMeta12;
+          /* Pattern matching succeeded */
+          tmpMeta13 = omc_mk_box9(6, &SCode_Element_COMPONENT__desc, _a1, _p, _a6, _a7, _a8, _a10, _a11, _nfo);
+          tmpMeta1 = tmpMeta13;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _elem;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _oelem = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _oelem;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_string omc_AbsynToSCode_translateIterator(threadData_t *threadData, modelica_metatype _inIterator, modelica_metatype _inInfo, modelica_metatype *out_outRange)
+{
+  modelica_string _outName = NULL;
+  modelica_metatype _outRange = NULL;
+  modelica_metatype _guard_exp = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype tmpMeta3;
+  modelica_metatype tmpMeta4;
+  modelica_string omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outName has no default value.
+  // _outRange has no default value.
+  // _guard_exp has no default value.
+  /* Pattern-matching assignment */
+  tmpMeta1 = _inIterator;
+  tmpMeta2 = OMC_BOX_FIELD(tmpMeta1, 2);
+  tmpMeta3 = OMC_BOX_FIELD(tmpMeta1, 3);
+  tmpMeta4 = OMC_BOX_FIELD(tmpMeta1, 4);
+  _outName = tmpMeta2;
+  _guard_exp = tmpMeta3;
+  _outRange = tmpMeta4;
+
+  if(isSome(_guard_exp))
+  {
+    omc_Error_addSourceMessageAndFail(threadData, _OMC_LIT55, _OMC_LIT57, _inInfo);
+  }
+  _return: OMC_LABEL_UNUSED
+  if (out_outRange) { *out_outRange = _outRange; }
+  omc_ret_ = _outName;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateEqBranch(threadData_t *threadData, modelica_metatype _inBranch, modelica_boolean _inIsInitial, modelica_metatype *out_outBody)
+{
+  modelica_metatype _outCondition = NULL;
+  modelica_metatype _outBody = NULL;
+  modelica_metatype _body = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype tmpMeta3;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCondition has no default value.
+  // _outBody has no default value.
+  // _body has no default value.
+  /* Pattern-matching assignment */
+  tmpMeta1 = _inBranch;
+  tmpMeta2 = OMC_BOX_FIELD(tmpMeta1, 1);
+  tmpMeta3 = OMC_BOX_FIELD(tmpMeta1, 2);
+  _outCondition = tmpMeta2;
+  _body = tmpMeta3;
+
+  _outBody = omc_AbsynToSCode_translateEquations(threadData, _body, _inIsInitial);
+  _return: OMC_LABEL_UNUSED
+  if (out_outBody) { *out_outBody = _outBody; }
+  omc_ret_ = _outCondition;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateEqBranch(threadData_t *threadData, modelica_metatype _inBranch, modelica_metatype _inIsInitial, modelica_metatype *out_outBody)
+{
+  modelica_integer tmp1;
+  modelica_metatype _outCondition = NULL;
+  tmp1 = omc_unbox_integer(_inIsInitial);
+  _outCondition = omc_AbsynToSCode_translateEqBranch(threadData, _inBranch, tmp1, out_outBody);
+  /* skip box _outCondition; Absyn.Exp */
+  /* skip box _outBody; list<SCode.Equation> */
+  return _outCondition;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateEquation(threadData_t *threadData, modelica_metatype _inEquation, modelica_metatype _inComment, modelica_metatype _inInfo, modelica_boolean _inIsInitial)
+{
+  modelica_metatype _outEquation = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outEquation has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inEquation;
+    {
+      modelica_metatype _e1 = NULL;
+      modelica_metatype _e2 = NULL;
+      modelica_metatype _e3 = NULL;
+      modelica_metatype _else_branch = NULL;
+      modelica_metatype _body = NULL;
+      modelica_metatype _branches = NULL;
+      modelica_string _iter_name = NULL;
+      modelica_metatype _iter_range = NULL;
+      modelica_metatype _conditions = NULL;
+      modelica_metatype _bodies = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _e1 has no default value.
+      // _e2 has no default value.
+      // _e3 has no default value.
+      // _else_branch has no default value.
+      // _body has no default value.
+      // _branches has no default value.
+      // _iter_name has no default value.
+      // _iter_range has no default value.
+      // _conditions has no default value.
+      // _bodies has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 12; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          _body = omc_AbsynToSCode_translateEquations(threadData, (OMC_BOX_FIELD(_inEquation, 3)), _inIsInitial);
+
+          _conditions = omc_List_map1__2(threadData, (OMC_BOX_FIELD(_inEquation, 4)), boxvar_AbsynToSCode_translateEqBranch, omc_mk_boolean(_inIsInitial) ,&_bodies);
+
+          tmpMeta6 = mmc_mk_cons((OMC_BOX_FIELD(_inEquation, 2)), _conditions);
+          _conditions = tmpMeta6;
+
+          _else_branch = omc_AbsynToSCode_translateEquations(threadData, (OMC_BOX_FIELD(_inEquation, 5)), _inIsInitial);
+          tmpMeta7 = mmc_mk_cons(_body, _bodies);
+          tmpMeta8 = omc_mk_box6(3, &SCode_Equation_EQ__IF__desc, _conditions, tmpMeta7, _else_branch, _inComment, _inInfo);
+          tmpMeta1 = tmpMeta8;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta14;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,5,3) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          _body = omc_AbsynToSCode_translateEquations(threadData, (OMC_BOX_FIELD(_inEquation, 3)), _inIsInitial);
+
+          _conditions = omc_List_map1__2(threadData, (OMC_BOX_FIELD(_inEquation, 4)), boxvar_AbsynToSCode_translateEqBranch, omc_mk_boolean(_inIsInitial) ,&_bodies);
+
+          {
+            modelica_metatype __omcQ_24tmpVar3;
+            modelica_metatype* tmp10;
+            modelica_metatype tmpMeta11;
+            modelica_metatype tmpMeta12;
+            modelica_metatype __omcQ_24tmpVar2;
+            modelica_integer tmp13;
+            modelica_metatype _c_loopVar = 0;
+            modelica_metatype _c;
+            modelica_metatype _b_loopVar = 0;
+            modelica_metatype _b;
+            _c_loopVar = _conditions;
+            _b_loopVar = _bodies;
+            tmpMeta11 = MMC_REFSTRUCTLIT(mmc_nil);
+            __omcQ_24tmpVar3 = tmpMeta11; /* defaultValue */
+            tmp10 = &__omcQ_24tmpVar3;
+            while(1) {
+              tmp13 = 2;
+              if (!listEmpty(_c_loopVar)) {
+                _c = MMC_CAR(_c_loopVar);
+                _c_loopVar = MMC_CDR(_c_loopVar);
+                tmp13--;
+              }if (!listEmpty(_b_loopVar)) {
+                _b = MMC_CAR(_b_loopVar);
+                _b_loopVar = MMC_CDR(_b_loopVar);
+                tmp13--;
+              }
+              if (tmp13 == 0) {
+                tmpMeta12 = omc_mk_box2(0, _c, _b);
+                __omcQ_24tmpVar2 = tmpMeta12;
+                *tmp10 = mmc_mk_cons(__omcQ_24tmpVar2,0);
+                tmp10 = &MMC_CDR(*tmp10);
+              } else if (tmp13 == 2) {
+                break;
+              } else {
+                goto goto_2;
+              }
+            }
+            *tmp10 = mmc_mk_nil();
+            tmpMeta9 = __omcQ_24tmpVar3;
+          }
+          _branches = tmpMeta9;
+          tmpMeta14 = omc_mk_box6(8, &SCode_Equation_EQ__WHEN__desc, (OMC_BOX_FIELD(_inEquation, 2)), _body, _branches, _inComment, _inInfo);
+          tmpMeta1 = tmpMeta14;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta15;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,2) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta15 = omc_mk_box5(4, &SCode_Equation_EQ__EQUALS__desc, (OMC_BOX_FIELD(_inEquation, 2)), (OMC_BOX_FIELD(_inEquation, 3)), _inComment, _inInfo);
+          tmpMeta1 = tmpMeta15;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta16;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,3) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta16 = omc_mk_box6(5, &SCode_Equation_EQ__PDE__desc, (OMC_BOX_FIELD(_inEquation, 2)), (OMC_BOX_FIELD(_inEquation, 3)), (OMC_BOX_FIELD(_inEquation, 4)), _inComment, _inInfo);
+          tmpMeta1 = tmpMeta16;
+          goto tmp3_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta17;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,3,2) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta17 = omc_mk_box5(6, &SCode_Equation_EQ__CONNECT__desc, (OMC_BOX_FIELD(_inEquation, 2)), (OMC_BOX_FIELD(_inEquation, 3)), _inComment, _inInfo);
+          tmpMeta1 = tmpMeta17;
+          goto tmp3_done;
+        }
+        case 5: {
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          modelica_metatype tmpMeta20;
+          modelica_metatype tmpMeta21;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,4,2) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          _body = omc_AbsynToSCode_translateEquations(threadData, (OMC_BOX_FIELD(_inEquation, 3)), _inIsInitial);
+
+          {
+            modelica_metatype _i;
+            for (tmpMeta18 = listReverse((OMC_BOX_FIELD(_inEquation, 2))); !listEmpty(tmpMeta18); tmpMeta18=MMC_CDR(tmpMeta18))
+            {
+              _i = MMC_CAR(tmpMeta18);
+              _iter_name = omc_AbsynToSCode_translateIterator(threadData, _i, _inInfo ,&_iter_range);
+
+              tmpMeta20 = omc_mk_box6(7, &SCode_Equation_EQ__FOR__desc, _iter_name, _iter_range, _body, _inComment, _inInfo);
+              tmpMeta19 = mmc_mk_cons(tmpMeta20, MMC_REFSTRUCTLIT(mmc_nil));
+              _body = tmpMeta19;
+            }
+          }
+          tmpMeta1 = listHead(_body);
+          goto tmp3_done;
+        }
+        case 6: {
+          modelica_metatype tmpMeta22;
+          modelica_metatype tmpMeta23;
+          modelica_metatype tmpMeta24;
+          modelica_metatype tmpMeta25;
+          modelica_metatype tmpMeta26;
+          modelica_metatype tmpMeta27;
+          modelica_metatype tmpMeta28;
+          modelica_metatype tmpMeta29;
+          modelica_metatype tmpMeta30;
+          modelica_metatype tmpMeta31;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,6,2) == 0) goto tmp3_end;
+          tmpMeta22 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta22,2,2) == 0) goto tmp3_end;
+          tmpMeta23 = OMC_BOX_FIELD(tmpMeta22, 2);
+          if (6 != omc_string_len(tmpMeta23) || strcmp(omc_string_data(_OMC_LIT64), omc_string_data(tmpMeta23)) != 0) goto tmp3_end;
+          tmpMeta24 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta24,0,2) == 0) goto tmp3_end;
+          tmpMeta25 = OMC_BOX_FIELD(tmpMeta24, 2);
+          if (listEmpty(tmpMeta25)) goto tmp3_end;
+          tmpMeta26 = MMC_CAR(tmpMeta25);
+          tmpMeta27 = MMC_CDR(tmpMeta25);
+          if (listEmpty(tmpMeta27)) goto tmp3_end;
+          tmpMeta28 = MMC_CAR(tmpMeta27);
+          tmpMeta29 = MMC_CDR(tmpMeta27);
+          if (!listEmpty(tmpMeta29)) goto tmp3_end;
+          tmpMeta30 = OMC_BOX_FIELD(tmpMeta24, 3);
+          if (!listEmpty(tmpMeta30)) goto tmp3_end;
+          _e1 = tmpMeta26;
+          _e2 = tmpMeta28;
+          /* Pattern matching succeeded */
+          tmpMeta31 = omc_mk_box6(9, &SCode_Equation_EQ__ASSERT__desc, _e1, _e2, _OMC_LIT63, _inComment, _inInfo);
+          tmpMeta1 = tmpMeta31;
+          goto tmp3_done;
+        }
+        case 7: {
+          modelica_metatype tmpMeta32;
+          modelica_metatype tmpMeta33;
+          modelica_metatype tmpMeta34;
+          modelica_metatype tmpMeta35;
+          modelica_metatype tmpMeta36;
+          modelica_metatype tmpMeta37;
+          modelica_metatype tmpMeta38;
+          modelica_metatype tmpMeta39;
+          modelica_metatype tmpMeta40;
+          modelica_metatype tmpMeta41;
+          modelica_metatype tmpMeta42;
+          modelica_metatype tmpMeta43;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,6,2) == 0) goto tmp3_end;
+          tmpMeta32 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta32,2,2) == 0) goto tmp3_end;
+          tmpMeta33 = OMC_BOX_FIELD(tmpMeta32, 2);
+          if (6 != omc_string_len(tmpMeta33) || strcmp(omc_string_data(_OMC_LIT64), omc_string_data(tmpMeta33)) != 0) goto tmp3_end;
+          tmpMeta34 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta34,0,2) == 0) goto tmp3_end;
+          tmpMeta35 = OMC_BOX_FIELD(tmpMeta34, 2);
+          if (listEmpty(tmpMeta35)) goto tmp3_end;
+          tmpMeta36 = MMC_CAR(tmpMeta35);
+          tmpMeta37 = MMC_CDR(tmpMeta35);
+          if (listEmpty(tmpMeta37)) goto tmp3_end;
+          tmpMeta38 = MMC_CAR(tmpMeta37);
+          tmpMeta39 = MMC_CDR(tmpMeta37);
+          if (listEmpty(tmpMeta39)) goto tmp3_end;
+          tmpMeta40 = MMC_CAR(tmpMeta39);
+          tmpMeta41 = MMC_CDR(tmpMeta39);
+          if (!listEmpty(tmpMeta41)) goto tmp3_end;
+          tmpMeta42 = OMC_BOX_FIELD(tmpMeta34, 3);
+          if (!listEmpty(tmpMeta42)) goto tmp3_end;
+          _e1 = tmpMeta36;
+          _e2 = tmpMeta38;
+          _e3 = tmpMeta40;
+          /* Pattern matching succeeded */
+          tmpMeta43 = omc_mk_box6(9, &SCode_Equation_EQ__ASSERT__desc, _e1, _e2, _e3, _inComment, _inInfo);
+          tmpMeta1 = tmpMeta43;
+          goto tmp3_done;
+        }
+        case 8: {
+          modelica_metatype tmpMeta44;
+          modelica_metatype tmpMeta45;
+          modelica_metatype tmpMeta46;
+          modelica_metatype tmpMeta47;
+          modelica_metatype tmpMeta48;
+          modelica_metatype tmpMeta49;
+          modelica_metatype tmpMeta50;
+          modelica_metatype tmpMeta51;
+          modelica_metatype tmpMeta52;
+          modelica_metatype tmpMeta53;
+          modelica_metatype tmpMeta54;
+          modelica_metatype tmpMeta55;
+          modelica_metatype tmpMeta56;
+          modelica_metatype tmpMeta57;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,6,2) == 0) goto tmp3_end;
+          tmpMeta44 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta44,2,2) == 0) goto tmp3_end;
+          tmpMeta45 = OMC_BOX_FIELD(tmpMeta44, 2);
+          if (6 != omc_string_len(tmpMeta45) || strcmp(omc_string_data(_OMC_LIT64), omc_string_data(tmpMeta45)) != 0) goto tmp3_end;
+          tmpMeta46 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta46,0,2) == 0) goto tmp3_end;
+          tmpMeta47 = OMC_BOX_FIELD(tmpMeta46, 2);
+          if (listEmpty(tmpMeta47)) goto tmp3_end;
+          tmpMeta48 = MMC_CAR(tmpMeta47);
+          tmpMeta49 = MMC_CDR(tmpMeta47);
+          if (listEmpty(tmpMeta49)) goto tmp3_end;
+          tmpMeta50 = MMC_CAR(tmpMeta49);
+          tmpMeta51 = MMC_CDR(tmpMeta49);
+          if (!listEmpty(tmpMeta51)) goto tmp3_end;
+          tmpMeta52 = OMC_BOX_FIELD(tmpMeta46, 3);
+          if (listEmpty(tmpMeta52)) goto tmp3_end;
+          tmpMeta53 = MMC_CAR(tmpMeta52);
+          tmpMeta54 = MMC_CDR(tmpMeta52);
+          tmpMeta55 = OMC_BOX_FIELD(tmpMeta53, 2);
+          if (5 != omc_string_len(tmpMeta55) || strcmp(omc_string_data(_OMC_LIT65), omc_string_data(tmpMeta55)) != 0) goto tmp3_end;
+          tmpMeta56 = OMC_BOX_FIELD(tmpMeta53, 3);
+          if (!listEmpty(tmpMeta54)) goto tmp3_end;
+          _e1 = tmpMeta48;
+          _e2 = tmpMeta50;
+          _e3 = tmpMeta56;
+          /* Pattern matching succeeded */
+          tmpMeta57 = omc_mk_box6(9, &SCode_Equation_EQ__ASSERT__desc, _e1, _e2, _e3, _inComment, _inInfo);
+          tmpMeta1 = tmpMeta57;
+          goto tmp3_done;
+        }
+        case 9: {
+          modelica_metatype tmpMeta58;
+          modelica_metatype tmpMeta59;
+          modelica_metatype tmpMeta60;
+          modelica_metatype tmpMeta61;
+          modelica_metatype tmpMeta62;
+          modelica_metatype tmpMeta63;
+          modelica_metatype tmpMeta64;
+          modelica_metatype tmpMeta65;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,6,2) == 0) goto tmp3_end;
+          tmpMeta58 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta58,2,2) == 0) goto tmp3_end;
+          tmpMeta59 = OMC_BOX_FIELD(tmpMeta58, 2);
+          if (9 != omc_string_len(tmpMeta59) || strcmp(omc_string_data(_OMC_LIT66), omc_string_data(tmpMeta59)) != 0) goto tmp3_end;
+          tmpMeta60 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta60,0,2) == 0) goto tmp3_end;
+          tmpMeta61 = OMC_BOX_FIELD(tmpMeta60, 2);
+          if (listEmpty(tmpMeta61)) goto tmp3_end;
+          tmpMeta62 = MMC_CAR(tmpMeta61);
+          tmpMeta63 = MMC_CDR(tmpMeta61);
+          if (!listEmpty(tmpMeta63)) goto tmp3_end;
+          tmpMeta64 = OMC_BOX_FIELD(tmpMeta60, 3);
+          if (!listEmpty(tmpMeta64)) goto tmp3_end;
+          _e1 = tmpMeta62;
+          /* Pattern matching succeeded */
+          tmpMeta65 = omc_mk_box4(10, &SCode_Equation_EQ__TERMINATE__desc, _e1, _inComment, _inInfo);
+          tmpMeta1 = tmpMeta65;
+          goto tmp3_done;
+        }
+        case 10: {
+          modelica_metatype tmpMeta66;
+          modelica_metatype tmpMeta67;
+          modelica_metatype tmpMeta68;
+          modelica_metatype tmpMeta69;
+          modelica_metatype tmpMeta70;
+          modelica_metatype tmpMeta71;
+          modelica_metatype tmpMeta72;
+          modelica_metatype tmpMeta73;
+          modelica_metatype tmpMeta74;
+          modelica_metatype tmpMeta75;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,6,2) == 0) goto tmp3_end;
+          tmpMeta66 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta66,2,2) == 0) goto tmp3_end;
+          tmpMeta67 = OMC_BOX_FIELD(tmpMeta66, 2);
+          if (6 != omc_string_len(tmpMeta67) || strcmp(omc_string_data(_OMC_LIT67), omc_string_data(tmpMeta67)) != 0) goto tmp3_end;
+          tmpMeta68 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta68,0,2) == 0) goto tmp3_end;
+          tmpMeta69 = OMC_BOX_FIELD(tmpMeta68, 2);
+          if (listEmpty(tmpMeta69)) goto tmp3_end;
+          tmpMeta70 = MMC_CAR(tmpMeta69);
+          tmpMeta71 = MMC_CDR(tmpMeta69);
+          if (listEmpty(tmpMeta71)) goto tmp3_end;
+          tmpMeta72 = MMC_CAR(tmpMeta71);
+          tmpMeta73 = MMC_CDR(tmpMeta71);
+          if (!listEmpty(tmpMeta73)) goto tmp3_end;
+          tmpMeta74 = OMC_BOX_FIELD(tmpMeta68, 3);
+          if (!listEmpty(tmpMeta74)) goto tmp3_end;
+          _e1 = tmpMeta70;
+          _e2 = tmpMeta72;
+          /* Pattern matching succeeded */
+          tmpMeta75 = omc_mk_box5(11, &SCode_Equation_EQ__REINIT__desc, _e1, _e2, _inComment, _inInfo);
+          tmpMeta1 = tmpMeta75;
+          goto tmp3_done;
+        }
+        case 11: {
+          modelica_metatype tmpMeta76;
+          modelica_metatype tmpMeta77;
+          modelica_metatype tmpMeta78;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,6,2) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta76 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta77 = omc_mk_box4(14, &Absyn_Exp_CALL__desc, (OMC_BOX_FIELD(_inEquation, 2)), (OMC_BOX_FIELD(_inEquation, 3)), tmpMeta76);
+          tmpMeta78 = omc_mk_box4(12, &SCode_Equation_EQ__NORETCALL__desc, tmpMeta77, _inComment, _inInfo);
+          tmpMeta1 = tmpMeta78;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outEquation = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outEquation;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateEquation(threadData_t *threadData, modelica_metatype _inEquation, modelica_metatype _inComment, modelica_metatype _inInfo, modelica_metatype _inIsInitial)
+{
+  modelica_integer tmp1;
+  modelica_metatype _outEquation = NULL;
+  tmp1 = omc_unbox_integer(_inIsInitial);
+  _outEquation = omc_AbsynToSCode_translateEquation(threadData, _inEquation, _inComment, _inInfo, tmp1);
+  /* skip box _outEquation; SCode.Equation */
+  return _outEquation;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateCommentSeparate(threadData_t *threadData, modelica_metatype _inComment, modelica_metatype *out_outStr)
+{
+  modelica_metatype _outAnn = NULL;
+  modelica_metatype _outStr = NULL;
+  modelica_metatype omc_ret_;
+  modelica_metatype tmpMeta[2] __attribute__((unused)) = {0};
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outAnn has no default value.
+  // _outStr has no default value.
+  
+  
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComment;
+    {
+      modelica_metatype _absann = NULL;
+      modelica_metatype _ann = NULL;
+      modelica_string _str = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _absann has no default value.
+      // _ann has no default value.
+      // _str has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 5; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (!optionNone(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta[0+0] = mmc_mk_none();
+          tmpMeta[0+1] = mmc_mk_none();
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 1);
+          tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 2);
+          if (!optionNone(tmpMeta7)) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta6, 3);
+          if (!optionNone(tmpMeta8)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta[0+0] = mmc_mk_none();
+          tmpMeta[0+1] = mmc_mk_none();
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 1);
+          tmpMeta10 = OMC_BOX_FIELD(tmpMeta9, 2);
+          if (!optionNone(tmpMeta10)) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmpMeta9, 3);
+          if (optionNone(tmpMeta11)) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmpMeta11, 1);
+          _str = tmpMeta12;
+          /* Pattern matching succeeded */
+          tmpMeta[0+0] = mmc_mk_none();
+          tmpMeta[0+1] = mmc_mk_some(_str);
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 1);
+          tmpMeta14 = OMC_BOX_FIELD(tmpMeta13, 2);
+          if (optionNone(tmpMeta14)) goto tmp3_end;
+          tmpMeta15 = OMC_BOX_FIELD(tmpMeta14, 1);
+          tmpMeta16 = OMC_BOX_FIELD(tmpMeta13, 3);
+          if (!optionNone(tmpMeta16)) goto tmp3_end;
+          _absann = tmpMeta15;
+          /* Pattern matching succeeded */
+          _ann = omc_AbsynToSCode_translateAnnotation(threadData, _absann);
+          tmpMeta[0+0] = _ann;
+          tmpMeta[0+1] = mmc_mk_none();
+          goto tmp3_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          modelica_metatype tmpMeta20;
+          modelica_metatype tmpMeta21;
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta17 = OMC_BOX_FIELD(tmp4_1, 1);
+          tmpMeta18 = OMC_BOX_FIELD(tmpMeta17, 2);
+          if (optionNone(tmpMeta18)) goto tmp3_end;
+          tmpMeta19 = OMC_BOX_FIELD(tmpMeta18, 1);
+          tmpMeta20 = OMC_BOX_FIELD(tmpMeta17, 3);
+          if (optionNone(tmpMeta20)) goto tmp3_end;
+          tmpMeta21 = OMC_BOX_FIELD(tmpMeta20, 1);
+          _absann = tmpMeta19;
+          _str = tmpMeta21;
+          /* Pattern matching succeeded */
+          _ann = omc_AbsynToSCode_translateAnnotation(threadData, _absann);
+          tmpMeta[0+0] = _ann;
+          tmpMeta[0+1] = mmc_mk_some(_str);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outAnn = tmpMeta[0+0];
+  _outStr = tmpMeta[0+1];
+  _return: OMC_LABEL_UNUSED
+  if (out_outStr) { *out_outStr = _outStr; }
+  omc_ret_ = _outAnn;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateCommentList(threadData_t *threadData, modelica_metatype _inAnns, modelica_metatype _inString)
+{
+  modelica_metatype _outComment = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComment has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inAnns;
+    {
+      modelica_metatype _absann = NULL;
+      modelica_metatype _anns = NULL;
+      modelica_metatype _ann = NULL;
+      modelica_metatype _ostr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _absann has no default value.
+      // _anns has no default value.
+      // _ann has no default value.
+      // _ostr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta6 = omc_mk_box3(3, &SCode_Comment_COMMENT__desc, mmc_mk_none(), _inString);
+          tmpMeta1 = tmpMeta6;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta7 = MMC_CAR(tmp4_1);
+          tmpMeta8 = MMC_CDR(tmp4_1);
+          if (!listEmpty(tmpMeta8)) goto tmp3_end;
+          _absann = tmpMeta7;
+          /* Pattern matching succeeded */
+          _ann = omc_AbsynToSCode_translateAnnotation(threadData, _absann);
+
+          _ostr = omc_Util_applyOption(threadData, _inString, boxvar_System_unescapedString);
+          tmpMeta9 = omc_mk_box3(3, &SCode_Comment_COMMENT__desc, _ann, _ostr);
+          tmpMeta1 = tmpMeta9;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta10 = MMC_CAR(tmp4_1);
+          tmpMeta11 = MMC_CDR(tmp4_1);
+          _absann = tmpMeta10;
+          _anns = tmpMeta11;
+          /* Pattern matching succeeded */
+          _absann = omc_AbsynUtil_mergeAnnotationsList(threadData, _absann, _anns);
+
+          _ann = omc_AbsynToSCode_translateAnnotation(threadData, _absann);
+
+          _ostr = omc_Util_applyOption(threadData, _inString, boxvar_System_unescapedString);
+          tmpMeta12 = omc_mk_box3(3, &SCode_Comment_COMMENT__desc, _ann, _ostr);
+          tmpMeta1 = tmpMeta12;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComment = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComment;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateComment(threadData_t *threadData, modelica_metatype _inComment)
+{
+  modelica_metatype _outComment = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComment has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComment;
+    {
+      modelica_metatype _absann = NULL;
+      modelica_metatype _ann = NULL;
+      modelica_metatype _ostr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _absann has no default value.
+      // _ann has no default value.
+      // _ostr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (!optionNone(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT48;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 1);
+          tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 2);
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta6, 3);
+          _absann = tmpMeta7;
+          _ostr = tmpMeta8;
+          /* Pattern matching succeeded */
+          _ann = omc_AbsynToSCode_translateAnnotationOpt(threadData, _absann);
+
+          _ostr = omc_Util_applyOption(threadData, _ostr, boxvar_System_unescapedString);
+          tmpMeta9 = omc_mk_box3(3, &SCode_Comment_COMMENT__desc, _ann, _ostr);
+          tmpMeta1 = tmpMeta9;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComment = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComment;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_getInfoAnnotationOrDefault2(threadData_t *threadData, modelica_metatype _lst, modelica_metatype _default)
+{
+  modelica_metatype _info = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _info has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _lst;
+    {
+      modelica_metatype _rest = NULL;
+      modelica_string _fileName = NULL;
+      modelica_integer _line;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _rest has no default value.
+      // _fileName has no default value.
+      // _line has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _default;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_integer tmp19;
+          modelica_metatype tmpMeta20;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = MMC_CAR(tmp4_1);
+          tmpMeta7 = MMC_CDR(tmp4_1);
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta6, 2);
+          if (23 != omc_string_len(tmpMeta8) || strcmp(omc_string_data(_OMC_LIT69), omc_string_data(tmpMeta8)) != 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta6, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta9,0,6) == 0) goto tmp3_end;
+          tmpMeta10 = OMC_BOX_FIELD(tmpMeta9, 5);
+          if (optionNone(tmpMeta10)) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmpMeta10, 1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta11,16,1) == 0) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmpMeta11, 2);
+          if (listEmpty(tmpMeta12)) goto tmp3_end;
+          tmpMeta13 = MMC_CAR(tmpMeta12);
+          tmpMeta14 = MMC_CDR(tmpMeta12);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta13,3,1) == 0) goto tmp3_end;
+          tmpMeta15 = OMC_BOX_FIELD(tmpMeta13, 2);
+          if (listEmpty(tmpMeta14)) goto tmp3_end;
+          tmpMeta16 = MMC_CAR(tmpMeta14);
+          tmpMeta17 = MMC_CDR(tmpMeta14);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta16,0,1) == 0) goto tmp3_end;
+          tmpMeta18 = OMC_BOX_FIELD(tmpMeta16, 2);
+          tmp19 = omc_unbox_integer(tmpMeta18);
+          if (!listEmpty(tmpMeta17)) goto tmp3_end;
+          
+          _fileName = tmpMeta15;
+          _line = tmp19  /* pattern as ty=Integer */;
+          /* Pattern matching succeeded */
+          tmpMeta20 = omc_mk_box8(3, &SourceInfo_SOURCEINFO__desc, _fileName, omc_mk_boolean(0 /* false */), omc_mk_integer(_line), omc_mk_integer(((modelica_integer) 0)), omc_mk_integer(_line), omc_mk_integer(((modelica_integer) 0)), _OMC_LIT68);
+          tmpMeta1 = tmpMeta20;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta21;
+          modelica_metatype tmpMeta22;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta21 = MMC_CAR(tmp4_1);
+          tmpMeta22 = MMC_CDR(tmp4_1);
+          _rest = tmpMeta22;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _lst = _rest;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _info = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _info;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_getInfoAnnotationOrDefault(threadData_t *threadData, modelica_metatype _comment, modelica_metatype _default)
+{
+  modelica_metatype _info = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _info has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _comment;
+    {
+      modelica_metatype _lst = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _lst has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (optionNone(tmpMeta6)) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 1);
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta7, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta8,0,6) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta8, 4);
+          
+          _lst = tmpMeta9;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_AbsynToSCode_getInfoAnnotationOrDefault2(threadData, _lst, _default);
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _default;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _info = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _info;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateCommentWithLineInfoChanges(threadData_t *threadData, modelica_metatype _inComment, modelica_metatype _inInfo, modelica_metatype *out_outInfo)
+{
+  modelica_metatype _outComment = NULL;
+  modelica_metatype _outInfo = NULL;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComment has no default value.
+  // _outInfo has no default value.
+  _outComment = omc_AbsynToSCode_translateComment(threadData, _inComment);
+
+  _outInfo = omc_AbsynToSCode_getInfoAnnotationOrDefault(threadData, _outComment, _inInfo);
+  _return: OMC_LABEL_UNUSED
+  if (out_outInfo) { *out_outInfo = _outInfo; }
+  omc_ret_ = _outComment;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateEquations(threadData_t *threadData, modelica_metatype _inAbsynEquationItemLst, modelica_boolean _inIsInitial)
+{
+  modelica_metatype _outEquationLst = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outEquationLst has no default value.
+  {
+    modelica_metatype __omcQ_24tmpVar5;
+    modelica_metatype* tmp2;
+    modelica_metatype tmpMeta3;
+    modelica_metatype tmpMeta4;
+    modelica_metatype __omcQ_24tmpVar4;
+    modelica_integer tmp9;
+    modelica_metatype _eq_loopVar = 0;
+    modelica_boolean tmp10 = 0;
+    modelica_metatype _eq;
+    _eq_loopVar = _inAbsynEquationItemLst;
+    tmpMeta3 = MMC_REFSTRUCTLIT(mmc_nil);
+    __omcQ_24tmpVar5 = tmpMeta3; /* defaultValue */
+    tmp2 = &__omcQ_24tmpVar5;
+    while(1) {
+      tmp9 = 1;
+      while (!listEmpty(_eq_loopVar)) {
+        _eq = MMC_CAR(_eq_loopVar);
+        _eq_loopVar = MMC_CDR(_eq_loopVar);
+        { /* match expression */
+          modelica_metatype tmp13_1;
+          tmp13_1 = _eq;
+          {
+            volatile mmc_switch_type tmp13;
+            int tmp14;
+            tmp13 = 0;
+            for (; tmp13 < 2; tmp13++) {
+              switch (MMC_SWITCH_CAST(tmp13)) {
+              case 0: {
+                if (mmc__uniontype__metarecord__typedef__equal(tmp13_1,0,3) == 0) goto tmp12_end;
+                
+                /* Pattern matching succeeded */
+                tmp10 = 1 /* true */;
+                goto tmp12_done;
+              }
+              case 1: {
+                
+                /* Pattern matching succeeded */
+                tmp10 = 0 /* false */;
+                goto tmp12_done;
+              }
+              }
+              goto tmp12_end;
+              tmp12_end: ;
+            }
+            goto goto_11;
+            goto_11:;
+            OMC_THROW_INTERNAL();
+            goto tmp12_done;
+            tmp12_done:;
+          }
+        }
+        if (tmp10) {
+          tmp9--;
+          break;
+        }
+      }
+      if (tmp9 == 0) {
+        { /* match expression */
+          modelica_metatype tmp7_1;
+          tmp7_1 = _eq;
+          {
+            modelica_metatype _com = NULL;
+            modelica_metatype _info = NULL;
+            volatile mmc_switch_type tmp7;
+            int tmp8;
+            // _com has no default value.
+            // _info has no default value.
+            tmp7 = 0;
+            for (; tmp7 < 1; tmp7++) {
+              switch (MMC_SWITCH_CAST(tmp7)) {
+              case 0: {
+                if (mmc__uniontype__metarecord__typedef__equal(tmp7_1,0,3) == 0) goto tmp6_end;
+                
+                /* Pattern matching succeeded */
+                _com = omc_AbsynToSCode_translateCommentWithLineInfoChanges(threadData, (OMC_BOX_FIELD(_eq, 3)), (OMC_BOX_FIELD(_eq, 4)) ,&_info);
+                tmpMeta4 = omc_AbsynToSCode_translateEquation(threadData, (OMC_BOX_FIELD(_eq, 2)), _com, _info, _inIsInitial);
+                goto tmp6_done;
+              }
+              }
+              goto tmp6_end;
+              tmp6_end: ;
+            }
+            goto goto_5;
+            goto_5:;
+            OMC_THROW_INTERNAL();
+            goto tmp6_done;
+            tmp6_done:;
+          }
+        }__omcQ_24tmpVar4 = tmpMeta4;
+        *tmp2 = mmc_mk_cons(__omcQ_24tmpVar4,0);
+        tmp2 = &MMC_CDR(*tmp2);
+      } else if (tmp9 == 1) {
+        break;
+      } else {
+        OMC_THROW_INTERNAL();
+      }
+    }
+    *tmp2 = mmc_mk_nil();
+    tmpMeta1 = __omcQ_24tmpVar5;
+  }
+  _outEquationLst = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outEquationLst;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateEquations(threadData_t *threadData, modelica_metatype _inAbsynEquationItemLst, modelica_metatype _inIsInitial)
+{
+  modelica_integer tmp1;
+  modelica_metatype _outEquationLst = NULL;
+  tmp1 = omc_unbox_integer(_inIsInitial);
+  _outEquationLst = omc_AbsynToSCode_translateEquations(threadData, _inAbsynEquationItemLst, tmp1);
+  /* skip box _outEquationLst; list<SCode.Equation> */
+  return _outEquationLst;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateVariability(threadData_t *threadData, modelica_metatype _inVariability)
+{
+  modelica_metatype _outVariability = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outVariability has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inVariability;
+    {
+      int tmp4;
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 3: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT35;
+          goto tmp3_done;
+        }
+        case 4: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT70;
+          goto tmp3_done;
+        }
+        case 5: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT71;
+          goto tmp3_done;
+        }
+        case 6: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT72;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outVariability = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outVariability;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateParallelism(threadData_t *threadData, modelica_metatype _inParallelism)
+{
+  modelica_metatype _outParallelism = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outParallelism has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inParallelism;
+    {
+      int tmp4;
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 3: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT73;
+          goto tmp3_done;
+        }
+        case 4: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT74;
+          goto tmp3_done;
+        }
+        case 5: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT34;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outParallelism = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outParallelism;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateConstrainClass(threadData_t *threadData, modelica_metatype _inConstrainClass)
+{
+  modelica_metatype _outConstrainClass = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outConstrainClass has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inConstrainClass;
+    {
+      modelica_metatype _cc_path = NULL;
+      modelica_metatype _eltargs = NULL;
+      modelica_metatype _cmt = NULL;
+      modelica_metatype _cc_cmt = NULL;
+      modelica_metatype _mod = NULL;
+      modelica_metatype _cc_mod = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cc_path has no default value.
+      // _eltargs has no default value.
+      // _cmt has no default value.
+      // _cc_cmt has no default value.
+      // _mod has no default value.
+      // _cc_mod has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 1);
+          tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,1,3) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta7, 2);
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta7, 3);
+          tmpMeta10 = OMC_BOX_FIELD(tmpMeta6, 3);
+          _cc_path = tmpMeta8;
+          _eltargs = tmpMeta9;
+          _cmt = tmpMeta10;
+          /* Pattern matching succeeded */
+          tmpMeta11 = omc_mk_box3(3, &Absyn_Modification_CLASSMOD__desc, _eltargs, _OMC_LIT52);
+          _mod = tmpMeta11;
+
+          _cc_mod = omc_AbsynToSCode_translateMod(threadData, mmc_mk_some(_mod), _OMC_LIT49, _OMC_LIT26, mmc_mk_none(), _OMC_LIT75, 0 /* false */);
+
+          _cc_cmt = omc_AbsynToSCode_translateComment(threadData, _cmt);
+          tmpMeta12 = omc_mk_box4(3, &SCode_ConstrainClass_CONSTRAINCLASS__desc, _cc_path, _cc_mod, _cc_cmt);
+          tmpMeta1 = mmc_mk_some(tmpMeta12);
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = mmc_mk_none();
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outConstrainClass = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outConstrainClass;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_AbsynToSCode_translateRedeclarekeywords(threadData_t *threadData, modelica_metatype _inRedeclKeywords, modelica_boolean *out_outIsRedeclared)
+{
+  modelica_boolean _outIsReplaceable;
+  modelica_boolean _outIsRedeclared;
+  modelica_boolean tmp1_c0 __attribute__((unused)) = 0;
+  modelica_boolean tmp1_c1 __attribute__((unused)) = 0;
+  modelica_boolean omc_ret_;
+  modelica_metatype tmpMeta[2] __attribute__((unused)) = {0};
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outIsReplaceable has no default value.
+  // _outIsRedeclared has no default value.
+  
+  
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inRedeclKeywords;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 4; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,0,0) == 0) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmp1_c0 = 0 /* false */;
+          tmp1_c1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,1,0) == 0) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmp1_c0 = 1 /* true */;
+          tmp1_c1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta8;
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta8,2,0) == 0) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmp1_c0 = 1 /* true */;
+          tmp1_c1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 3: {
+          
+          /* Pattern matching succeeded */
+          tmp1_c0 = 0 /* false */;
+          tmp1_c1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outIsReplaceable = tmp1_c0;
+  _outIsRedeclared = tmp1_c1;
+  _return: OMC_LABEL_UNUSED
+  if (out_outIsRedeclared) { *out_outIsRedeclared = _outIsRedeclared; }
+  omc_ret_ = _outIsReplaceable;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateRedeclarekeywords(threadData_t *threadData, modelica_metatype _inRedeclKeywords, modelica_metatype *out_outIsRedeclared)
+{
+  modelica_boolean _outIsRedeclared;
+  modelica_boolean _outIsReplaceable;
+  modelica_metatype out_outIsReplaceable;
+  _outIsReplaceable = omc_AbsynToSCode_translateRedeclarekeywords(threadData, _inRedeclKeywords, &_outIsRedeclared);
+  out_outIsReplaceable = omc_mk_icon(_outIsReplaceable);
+  if (out_outIsRedeclared) { *out_outIsRedeclared = omc_mk_icon(_outIsRedeclared); }
+  return out_outIsReplaceable;
+}
+
+PROTECTED_FUNCTION_STATIC void omc_AbsynToSCode_setHasStreamConnectorsHandler(threadData_t *threadData, modelica_boolean _streamPrefix)
+{
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  { /* match expression */
+    modelica_boolean tmp3_1;
+    tmp3_1 = _streamPrefix;
+    {
+      volatile mmc_switch_type tmp3;
+      int tmp4;
+      tmp3 = 0;
+      for (; tmp3 < 2; tmp3++) {
+        switch (MMC_SWITCH_CAST(tmp3)) {
+        case 0: {
+          if (0 /* false */ != tmp3_1) goto tmp2_end;
+          /* Pattern matching succeeded */
+          goto tmp2_done;
+        }
+        case 1: {
+          if (1 /* true */ != tmp3_1) goto tmp2_end;
+          /* Pattern matching succeeded */
+          omc_System_setHasStreamConnectors(threadData, 1 /* true */);
+          goto tmp2_done;
+        }
+        }
+        goto tmp2_end;
+        tmp2_end: ;
+      }
+      goto goto_1;
+      goto_1:;
+      OMC_THROW_INTERNAL();
+      goto tmp2_done;
+      tmp2_done:;
+    }
+  }
+  ;
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+PROTECTED_FUNCTION_STATIC void boxptr_AbsynToSCode_setHasStreamConnectorsHandler(threadData_t *threadData, modelica_metatype _streamPrefix)
+{
+  modelica_integer tmp1;
+  tmp1 = omc_unbox_integer(_streamPrefix);
+  omc_AbsynToSCode_setHasStreamConnectorsHandler(threadData, tmp1);
+  return;
+}
+
+PROTECTED_FUNCTION_STATIC void omc_AbsynToSCode_setHasInnerOuterDefinitionsHandler(threadData_t *threadData, modelica_metatype _io)
+{
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  { /* match expression */
+    modelica_metatype tmp3_1;
+    tmp3_1 = _io;
+    {
+      volatile mmc_switch_type tmp3;
+      int tmp4;
+      tmp3 = 0;
+      for (; tmp3 < 2; tmp3++) {
+        switch (MMC_SWITCH_CAST(tmp3)) {
+        case 0: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp3_1,3,0) == 0) goto tmp2_end;
+          /* Pattern matching succeeded */
+          goto tmp2_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          omc_System_setHasInnerOuterDefinitions(threadData, 1 /* true */);
+          goto tmp2_done;
+        }
+        }
+        goto tmp2_end;
+        tmp2_end: ;
+      }
+      goto goto_1;
+      goto_1:;
+      OMC_THROW_INTERNAL();
+      goto tmp2_done;
+      tmp2_done:;
+    }
+  }
+  ;
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateGroupImport(threadData_t *threadData, modelica_metatype _gimp, modelica_metatype _prefix, modelica_metatype _visibility, modelica_metatype _info)
+{
+  modelica_metatype _elt = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _elt has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_metatype tmp4_2;
+    tmp4_1 = _gimp;
+    tmp4_2 = _visibility;
+    {
+      modelica_string _name = NULL;
+      modelica_string _rename = NULL;
+      modelica_metatype _path = NULL;
+      modelica_metatype _vis = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _name has no default value.
+      // _rename has no default value.
+      // _path has no default value.
+      // _vis has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,1) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          
+          _name = tmpMeta6;
+          _vis = tmp4_2;
+          /* Pattern matching succeeded */
+          tmpMeta7 = omc_mk_box2(4, &Absyn_Path_IDENT__desc, _name);
+          _path = omc_AbsynUtil_joinPaths(threadData, _prefix, tmpMeta7);
+          tmpMeta8 = omc_mk_box2(4, &Absyn_Import_QUAL__IMPORT__desc, _path);
+          tmpMeta9 = omc_mk_box4(3, &SCode_Element_IMPORT__desc, tmpMeta8, _vis, _info);
+          tmpMeta1 = tmpMeta9;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,2) == 0) goto tmp3_end;
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 3);
+          
+          _rename = tmpMeta10;
+          _name = tmpMeta11;
+          _vis = tmp4_2;
+          /* Pattern matching succeeded */
+          tmpMeta12 = omc_mk_box2(4, &Absyn_Path_IDENT__desc, _name);
+          _path = omc_AbsynUtil_joinPaths(threadData, _prefix, tmpMeta12);
+          tmpMeta13 = omc_mk_box3(3, &Absyn_Import_NAMED__IMPORT__desc, _rename, _path);
+          tmpMeta14 = omc_mk_box4(3, &SCode_Element_IMPORT__desc, tmpMeta13, _vis, _info);
+          tmpMeta1 = tmpMeta14;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _elt = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _elt;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateImports(threadData_t *threadData, modelica_metatype _imp, modelica_metatype _visibility, modelica_metatype _info)
+{
+  modelica_metatype _elts = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _elts has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _imp;
+    {
+      modelica_string _name = NULL;
+      modelica_metatype _p = NULL;
+      modelica_metatype _groups = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _name has no default value.
+      // _p has no default value.
+      // _groups has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 5; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,2) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,2,1) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta7, 2);
+          _name = tmpMeta6;
+          _p = tmpMeta8;
+          /* Pattern matching succeeded */
+          tmpMeta9 = omc_mk_box3(3, &Absyn_Import_NAMED__IMPORT__desc, _name, _p);
+          /* Tail recursive call */
+          _imp = tmpMeta9;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,1) == 0) goto tmp3_end;
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta10,2,1) == 0) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmpMeta10, 2);
+          _p = tmpMeta11;
+          /* Pattern matching succeeded */
+          tmpMeta12 = omc_mk_box2(4, &Absyn_Import_QUAL__IMPORT__desc, _p);
+          /* Tail recursive call */
+          _imp = tmpMeta12;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,1) == 0) goto tmp3_end;
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta13,2,1) == 0) goto tmp3_end;
+          tmpMeta14 = OMC_BOX_FIELD(tmpMeta13, 2);
+          _p = tmpMeta14;
+          /* Pattern matching succeeded */
+          tmpMeta15 = omc_mk_box2(5, &Absyn_Import_UNQUAL__IMPORT__desc, _p);
+          /* Tail recursive call */
+          _imp = tmpMeta15;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,3,2) == 0) goto tmp3_end;
+          tmpMeta16 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta17 = OMC_BOX_FIELD(tmp4_1, 3);
+          _p = tmpMeta16;
+          _groups = tmpMeta17;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_List_map3(threadData, _groups, boxvar_AbsynToSCode_translateGroupImport, _p, _visibility, _info);
+          goto tmp3_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          
+          /* Pattern matching succeeded */
+          tmpMeta19 = omc_mk_box4(3, &SCode_Element_IMPORT__desc, _imp, _visibility, _info);
+          tmpMeta18 = mmc_mk_cons(tmpMeta19, MMC_REFSTRUCTLIT(mmc_nil));
+          tmpMeta1 = tmpMeta18;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _elts = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _elts;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateElementspec(threadData_t *threadData, modelica_metatype _cc, modelica_boolean _finalPrefix, modelica_metatype _io, modelica_metatype _inRedeclareKeywords, modelica_metatype _inVisibility, modelica_metatype _inElementSpec4, modelica_metatype _inInfo)
+{
+  modelica_metatype _outElementLst = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outElementLst has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_metatype tmp4_2;modelica_metatype tmp4_3;modelica_metatype tmp4_4;
+    tmp4_1 = _inRedeclareKeywords;
+    tmp4_2 = _inVisibility;
+    tmp4_3 = _inElementSpec4;
+    tmp4_4 = _inInfo;
+    {
+      modelica_metatype _de_1 = NULL;
+      modelica_metatype _re_1 = NULL;
+      modelica_boolean _rp;
+      modelica_boolean _pa;
+      modelica_boolean _e;
+      modelica_boolean _repl_1;
+      modelica_boolean _fl;
+      modelica_boolean _st;
+      modelica_boolean _redecl;
+      modelica_metatype _repl = NULL;
+      modelica_metatype _cl = NULL;
+      modelica_string _n = NULL;
+      modelica_metatype _re = NULL;
+      modelica_metatype _de = NULL;
+      modelica_metatype _mod = NULL;
+      modelica_metatype _args = NULL;
+      modelica_metatype _xs_1 = NULL;
+      modelica_metatype _prl1 = NULL;
+      modelica_metatype _var1 = NULL;
+      modelica_metatype _tot_dim = NULL;
+      modelica_metatype _ad = NULL;
+      modelica_metatype _d = NULL;
+      modelica_metatype _di = NULL;
+      modelica_metatype _isf = NULL;
+      modelica_metatype _t = NULL;
+      modelica_metatype _m = NULL;
+      modelica_metatype _comment = NULL;
+      modelica_metatype _cmt = NULL;
+      modelica_metatype _imp = NULL;
+      modelica_metatype _cond = NULL;
+      modelica_metatype _path = NULL;
+      modelica_metatype _absann = NULL;
+      modelica_metatype _ann = NULL;
+      modelica_metatype _variability = NULL;
+      modelica_metatype _parallelism = NULL;
+      modelica_metatype _i = NULL;
+      modelica_metatype _info = NULL;
+      modelica_metatype _cls = NULL;
+      modelica_metatype _sRed = NULL;
+      modelica_metatype _sFin = NULL;
+      modelica_metatype _sRep = NULL;
+      modelica_metatype _sEnc = NULL;
+      modelica_metatype _sPar = NULL;
+      modelica_metatype _vis = NULL;
+      modelica_metatype _ct = NULL;
+      modelica_metatype _prefixes = NULL;
+      modelica_metatype _scc = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _de_1 has no default value.
+      // _re_1 has no default value.
+      // _rp has no default value.
+      // _pa has no default value.
+      // _e has no default value.
+      // _repl_1 has no default value.
+      // _fl has no default value.
+      // _st has no default value.
+      // _redecl has no default value.
+      // _repl has no default value.
+      // _cl has no default value.
+      // _n has no default value.
+      // _re has no default value.
+      // _de has no default value.
+      // _mod has no default value.
+      // _args has no default value.
+      // _xs_1 has no default value.
+      // _prl1 has no default value.
+      // _var1 has no default value.
+      // _tot_dim has no default value.
+      // _ad has no default value.
+      // _d has no default value.
+      // _di has no default value.
+      // _isf has no default value.
+      // _t has no default value.
+      // _m has no default value.
+      // _comment has no default value.
+      // _cmt has no default value.
+      // _imp has no default value.
+      // _cond has no default value.
+      // _path has no default value.
+      // _absann has no default value.
+      // _ann has no default value.
+      // _variability has no default value.
+      // _parallelism has no default value.
+      // _i has no default value.
+      // _info has no default value.
+      // _cls has no default value.
+      // _sRed has no default value.
+      // _sFin has no default value.
+      // _sRep has no default value.
+      // _sEnc has no default value.
+      // _sPar has no default value.
+      // _vis has no default value.
+      // _ct has no default value.
+      // _prefixes has no default value.
+      // _scc has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 8; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_integer tmp7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_integer tmp11;
+          modelica_metatype tmpMeta12;
+          modelica_integer tmp13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          modelica_boolean tmp18;
+          modelica_metatype tmpMeta19;
+          modelica_metatype tmpMeta20;
+          modelica_metatype tmpMeta21;
+          modelica_metatype tmpMeta22;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_3,0,2) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_3, 2);
+          tmp7 = omc_unbox_integer(tmpMeta6);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_3, 3);
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta8, 2);
+          tmpMeta10 = OMC_BOX_FIELD(tmpMeta8, 3);
+          tmp11 = omc_unbox_integer(tmpMeta10);
+          tmpMeta12 = OMC_BOX_FIELD(tmpMeta8, 5);
+          tmp13 = omc_unbox_integer(tmpMeta12);
+          tmpMeta14 = OMC_BOX_FIELD(tmpMeta8, 6);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta14,10,0) == 0) goto tmp3_end;
+          tmpMeta15 = OMC_BOX_FIELD(tmpMeta8, 7);
+          tmpMeta16 = OMC_BOX_FIELD(tmpMeta8, 11);
+          
+          _rp = tmp7  /* pattern as ty=Boolean */;
+          _n = tmpMeta9;
+          _pa = tmp11  /* pattern as ty=Boolean */;
+          _e = tmp13  /* pattern as ty=Boolean */;
+          _de = tmpMeta15;
+          _i = tmpMeta16;
+          _repl = tmp4_1;
+          _vis = tmp4_2;
+          /* Pattern matching succeeded */
+          _de_1 = omc_AbsynToSCode_translateOperatorDef(threadData, _de, _n, _i ,&_cmt);
+
+          omc_AbsynToSCode_translateRedeclarekeywords(threadData, _repl ,&_redecl);
+
+          _sRed = omc_SCodeUtil_boolRedeclare(threadData, _redecl);
+
+          _sFin = omc_SCodeUtil_boolFinal(threadData, _finalPrefix);
+
+          _scc = omc_AbsynToSCode_translateConstrainClass(threadData, _cc);
+
+          tmp18 = (modelica_boolean)_rp;
+          if(tmp18)
+          {
+            tmpMeta17 = omc_mk_box2(3, &SCode_Replaceable_REPLACEABLE__desc, _scc);
+            tmpMeta19 = tmpMeta17;
+          }
+          else
+          {
+            tmpMeta19 = _OMC_LIT43;
+          }
+          _sRep = tmpMeta19;
+
+          _sEnc = omc_SCodeUtil_boolEncapsulated(threadData, _e);
+
+          _sPar = omc_SCodeUtil_boolPartial(threadData, _pa);
+
+          tmpMeta20 = omc_mk_box6(3, &SCode_Prefixes_PREFIXES__desc, _vis, _sRed, _sFin, _io, _sRep);
+          tmpMeta21 = omc_mk_box9(5, &SCode_Element_CLASS__desc, _n, tmpMeta20, _sEnc, _sPar, _OMC_LIT76, _de_1, _cmt, _i);
+          _cls = tmpMeta21;
+          tmpMeta22 = mmc_mk_cons(_cls, MMC_REFSTRUCTLIT(mmc_nil));
+          tmpMeta1 = tmpMeta22;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta23;
+          modelica_integer tmp24;
+          modelica_metatype tmpMeta25;
+          modelica_metatype tmpMeta26;
+          modelica_metatype tmpMeta27;
+          modelica_integer tmp28;
+          modelica_metatype tmpMeta29;
+          modelica_integer tmp30;
+          modelica_metatype tmpMeta31;
+          modelica_metatype tmpMeta32;
+          modelica_metatype tmpMeta33;
+          modelica_metatype tmpMeta34;
+          modelica_boolean tmp35;
+          modelica_metatype tmpMeta36;
+          modelica_metatype tmpMeta37;
+          modelica_metatype tmpMeta38;
+          modelica_metatype tmpMeta39;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_3,0,2) == 0) goto tmp3_end;
+          tmpMeta23 = OMC_BOX_FIELD(tmp4_3, 2);
+          tmp24 = omc_unbox_integer(tmpMeta23);
+          tmpMeta25 = OMC_BOX_FIELD(tmp4_3, 3);
+          tmpMeta26 = OMC_BOX_FIELD(tmpMeta25, 2);
+          tmpMeta27 = OMC_BOX_FIELD(tmpMeta25, 3);
+          tmp28 = omc_unbox_integer(tmpMeta27);
+          tmpMeta29 = OMC_BOX_FIELD(tmpMeta25, 5);
+          tmp30 = omc_unbox_integer(tmpMeta29);
+          tmpMeta31 = OMC_BOX_FIELD(tmpMeta25, 6);
+          tmpMeta32 = OMC_BOX_FIELD(tmpMeta25, 7);
+          tmpMeta33 = OMC_BOX_FIELD(tmpMeta25, 11);
+          
+          _rp = tmp24  /* pattern as ty=Boolean */;
+          _cl = tmpMeta25;
+          _n = tmpMeta26;
+          _pa = tmp28  /* pattern as ty=Boolean */;
+          _e = tmp30  /* pattern as ty=Boolean */;
+          _re = tmpMeta31;
+          _de = tmpMeta32;
+          _i = tmpMeta33;
+          _repl = tmp4_1;
+          _vis = tmp4_2;
+          /* Pattern matching succeeded */
+          _re_1 = omc_AbsynToSCode_translateRestriction(threadData, _cl, _re);
+
+          _de_1 = omc_AbsynToSCode_translateClassdef(threadData, _de, _i, _re_1 ,&_cmt);
+
+          omc_AbsynToSCode_translateRedeclarekeywords(threadData, _repl ,&_redecl);
+
+          _sRed = omc_SCodeUtil_boolRedeclare(threadData, _redecl);
+
+          _sFin = omc_SCodeUtil_boolFinal(threadData, _finalPrefix);
+
+          _scc = omc_AbsynToSCode_translateConstrainClass(threadData, _cc);
+
+          tmp35 = (modelica_boolean)_rp;
+          if(tmp35)
+          {
+            tmpMeta34 = omc_mk_box2(3, &SCode_Replaceable_REPLACEABLE__desc, _scc);
+            tmpMeta36 = tmpMeta34;
+          }
+          else
+          {
+            tmpMeta36 = _OMC_LIT43;
+          }
+          _sRep = tmpMeta36;
+
+          _sEnc = omc_SCodeUtil_boolEncapsulated(threadData, _e);
+
+          _sPar = omc_SCodeUtil_boolPartial(threadData, _pa);
+
+          tmpMeta37 = omc_mk_box6(3, &SCode_Prefixes_PREFIXES__desc, _vis, _sRed, _sFin, _io, _sRep);
+          tmpMeta38 = omc_mk_box9(5, &SCode_Element_CLASS__desc, _n, tmpMeta37, _sEnc, _sPar, _re_1, _de_1, _cmt, _i);
+          _cls = tmpMeta38;
+          tmpMeta39 = mmc_mk_cons(_cls, MMC_REFSTRUCTLIT(mmc_nil));
+          tmpMeta1 = tmpMeta39;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta40;
+          modelica_metatype tmpMeta41;
+          modelica_metatype tmpMeta42;
+          modelica_metatype tmpMeta43;
+          modelica_metatype tmpMeta44;
+          modelica_metatype tmpMeta45;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_3,1,3) == 0) goto tmp3_end;
+          tmpMeta40 = OMC_BOX_FIELD(tmp4_3, 2);
+          tmpMeta41 = OMC_BOX_FIELD(tmp4_3, 3);
+          tmpMeta42 = OMC_BOX_FIELD(tmp4_3, 4);
+          if (!optionNone(tmpMeta42)) goto tmp3_end;
+          
+          _path = tmpMeta40;
+          _args = tmpMeta41;
+          _vis = tmp4_2;
+          _info = tmp4_4;
+          /* Pattern matching succeeded */
+          tmpMeta43 = omc_mk_box3(3, &Absyn_Modification_CLASSMOD__desc, _args, _OMC_LIT52);
+          _mod = omc_AbsynToSCode_translateMod(threadData, mmc_mk_some(tmpMeta43), _OMC_LIT49, _OMC_LIT26, mmc_mk_none(), _OMC_LIT75, 0 /* false */);
+          tmpMeta45 = omc_mk_box6(4, &SCode_Element_EXTENDS__desc, _path, _vis, _mod, mmc_mk_none(), _info);
+          tmpMeta44 = mmc_mk_cons(tmpMeta45, MMC_REFSTRUCTLIT(mmc_nil));
+          tmpMeta1 = tmpMeta44;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta46;
+          modelica_metatype tmpMeta47;
+          modelica_metatype tmpMeta48;
+          modelica_metatype tmpMeta49;
+          modelica_metatype tmpMeta50;
+          modelica_metatype tmpMeta51;
+          modelica_metatype tmpMeta52;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_3,1,3) == 0) goto tmp3_end;
+          tmpMeta46 = OMC_BOX_FIELD(tmp4_3, 2);
+          tmpMeta47 = OMC_BOX_FIELD(tmp4_3, 3);
+          tmpMeta48 = OMC_BOX_FIELD(tmp4_3, 4);
+          if (optionNone(tmpMeta48)) goto tmp3_end;
+          tmpMeta49 = OMC_BOX_FIELD(tmpMeta48, 1);
+          
+          _path = tmpMeta46;
+          _args = tmpMeta47;
+          _absann = tmpMeta49;
+          _vis = tmp4_2;
+          _info = tmp4_4;
+          /* Pattern matching succeeded */
+          tmpMeta50 = omc_mk_box3(3, &Absyn_Modification_CLASSMOD__desc, _args, _OMC_LIT52);
+          _mod = omc_AbsynToSCode_translateMod(threadData, mmc_mk_some(tmpMeta50), _OMC_LIT49, _OMC_LIT26, mmc_mk_none(), _OMC_LIT75, 0 /* false */);
+
+          _ann = omc_AbsynToSCode_translateAnnotation(threadData, _absann);
+          tmpMeta52 = omc_mk_box6(4, &SCode_Element_EXTENDS__desc, _path, _vis, _mod, _ann, _info);
+          tmpMeta51 = mmc_mk_cons(tmpMeta52, MMC_REFSTRUCTLIT(mmc_nil));
+          tmpMeta1 = tmpMeta51;
+          goto tmp3_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta53;
+          modelica_metatype tmpMeta54;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_3,3,3) == 0) goto tmp3_end;
+          tmpMeta53 = OMC_BOX_FIELD(tmp4_3, 4);
+          if (!listEmpty(tmpMeta53)) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta54 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = tmpMeta54;
+          goto tmp3_done;
+        }
+        case 5: {
+          modelica_metatype tmpMeta55;
+          modelica_metatype tmpMeta56;
+          modelica_integer tmp57;
+          modelica_metatype tmpMeta58;
+          modelica_integer tmp59;
+          modelica_metatype tmpMeta60;
+          modelica_metatype tmpMeta61;
+          modelica_metatype tmpMeta62;
+          modelica_metatype tmpMeta63;
+          modelica_metatype tmpMeta64;
+          modelica_metatype tmpMeta65;
+          modelica_metatype tmpMeta66;
+          modelica_metatype tmpMeta67;
+          modelica_metatype tmpMeta68;
+          modelica_metatype tmpMeta69;
+          modelica_metatype tmpMeta70;
+          modelica_metatype tmpMeta71;
+          modelica_metatype tmpMeta72;
+          modelica_metatype tmpMeta73;
+          modelica_metatype tmpMeta74;
+          modelica_metatype tmpMeta75;
+          modelica_boolean tmp76;
+          modelica_metatype tmpMeta77;
+          modelica_metatype tmpMeta78;
+          modelica_metatype tmpMeta79;
+          modelica_metatype tmpMeta99;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_3,3,3) == 0) goto tmp3_end;
+          tmpMeta55 = OMC_BOX_FIELD(tmp4_3, 2);
+          tmpMeta56 = OMC_BOX_FIELD(tmpMeta55, 2);
+          tmp57 = omc_unbox_integer(tmpMeta56);
+          tmpMeta58 = OMC_BOX_FIELD(tmpMeta55, 3);
+          tmp59 = omc_unbox_integer(tmpMeta58);
+          tmpMeta60 = OMC_BOX_FIELD(tmpMeta55, 4);
+          tmpMeta61 = OMC_BOX_FIELD(tmpMeta55, 5);
+          tmpMeta62 = OMC_BOX_FIELD(tmpMeta55, 6);
+          tmpMeta63 = OMC_BOX_FIELD(tmpMeta55, 7);
+          tmpMeta64 = OMC_BOX_FIELD(tmpMeta55, 8);
+          tmpMeta65 = OMC_BOX_FIELD(tmp4_3, 3);
+          
+          _fl = tmp57  /* pattern as ty=Boolean */;
+          _st = tmp59  /* pattern as ty=Boolean */;
+          _parallelism = tmpMeta60;
+          _variability = tmpMeta61;
+          _di = tmpMeta62;
+          _isf = tmpMeta63;
+          _ad = tmpMeta64;
+          _t = tmpMeta65;
+          _repl = tmp4_1;
+          _vis = tmp4_2;
+          _info = tmp4_4;
+          /* Pattern matching succeeded */
+          tmpMeta66 = MMC_REFSTRUCTLIT(mmc_nil);
+          _xs_1 = tmpMeta66;
+
+          {
+            modelica_metatype _comp;
+            for (tmpMeta67 = (OMC_BOX_FIELD(_inElementSpec4, 4)); !listEmpty(tmpMeta67); tmpMeta67=MMC_CDR(tmpMeta67))
+            {
+              _comp = MMC_CAR(tmpMeta67);
+              /* Pattern-matching assignment */
+              tmpMeta68 = _comp;
+              tmpMeta69 = OMC_BOX_FIELD(tmpMeta68, 2);
+              tmpMeta70 = OMC_BOX_FIELD(tmpMeta69, 2);
+              tmpMeta71 = OMC_BOX_FIELD(tmpMeta69, 3);
+              tmpMeta72 = OMC_BOX_FIELD(tmpMeta69, 4);
+              tmpMeta73 = OMC_BOX_FIELD(tmpMeta68, 3);
+              tmpMeta74 = OMC_BOX_FIELD(tmpMeta68, 4);
+              _n = tmpMeta70;
+              _d = tmpMeta71;
+              _m = tmpMeta72;
+              _cond = tmpMeta73;
+              _comment = tmpMeta74;
+
+              omc_AbsynToSCode_checkTypeSpec(threadData, _t, _info);
+
+              omc_AbsynToSCode_setHasInnerOuterDefinitionsHandler(threadData, _io);
+
+              omc_AbsynToSCode_setHasStreamConnectorsHandler(threadData, _st);
+
+              _mod = omc_AbsynToSCode_translateMod(threadData, _m, _OMC_LIT49, _OMC_LIT26, mmc_mk_none(), _info, 0 /* false */);
+
+              _prl1 = omc_AbsynToSCode_translateParallelism(threadData, _parallelism);
+
+              _var1 = omc_AbsynToSCode_translateVariability(threadData, _variability);
+
+              _tot_dim = listAppend(_d, _ad);
+
+              _repl_1 = omc_AbsynToSCode_translateRedeclarekeywords(threadData, _repl ,&_redecl);
+
+              _cmt = omc_AbsynToSCode_translateCommentWithLineInfoChanges(threadData, _comment, _info ,&_info);
+
+              _sFin = omc_SCodeUtil_boolFinal(threadData, _finalPrefix);
+
+              _sRed = omc_SCodeUtil_boolRedeclare(threadData, _redecl);
+
+              _scc = omc_AbsynToSCode_translateConstrainClass(threadData, _cc);
+
+              tmp76 = (modelica_boolean)_repl_1;
+              if(tmp76)
+              {
+                tmpMeta75 = omc_mk_box2(3, &SCode_Replaceable_REPLACEABLE__desc, _scc);
+                tmpMeta77 = tmpMeta75;
+              }
+              else
+              {
+                tmpMeta77 = _OMC_LIT43;
+              }
+              _sRep = tmpMeta77;
+
+              _ct = omc_AbsynToSCode_translateConnectorType(threadData, _fl, _st);
+
+              tmpMeta78 = omc_mk_box6(3, &SCode_Prefixes_PREFIXES__desc, _vis, _sRed, _sFin, _io, _sRep);
+              _prefixes = tmpMeta78;
+
+              { /* match expression */
+                modelica_metatype tmp82_1;
+                tmp82_1 = _di;
+                {
+                  modelica_metatype _attr1 = NULL;
+                  modelica_metatype _attr2 = NULL;
+                  modelica_metatype _mod2 = NULL;
+                  modelica_string _inName = NULL;
+                  volatile mmc_switch_type tmp82;
+                  int tmp83;
+                  // _attr1 has no default value.
+                  // _attr2 has no default value.
+                  // _mod2 has no default value.
+                  // _inName has no default value.
+                  tmp82 = 0;
+                  for (; tmp82 < 2; tmp82++) {
+                    switch (MMC_SWITCH_CAST(tmp82)) {
+                    case 0: {
+                      modelica_string tmp84;
+                      modelica_metatype tmpMeta85;
+                      modelica_metatype tmpMeta86;
+                      modelica_metatype tmpMeta87;
+                      modelica_metatype tmpMeta88;
+                      modelica_metatype tmpMeta89;
+                      modelica_metatype tmpMeta90;
+                      modelica_metatype tmpMeta91;
+                      modelica_metatype tmpMeta92;
+                      modelica_metatype tmpMeta93;
+                      modelica_metatype tmpMeta94;
+                      modelica_metatype tmpMeta95;
+                      if (mmc__uniontype__metarecord__typedef__equal(tmp82_1,3,0) == 0) goto tmp81_end;
+                      /* Pattern matching succeeded */
+                      /* Check guard condition after assignments */
+                      if (!(!omc_Flags_isSet(threadData, _OMC_LIT82))) goto tmp81_end;
+                      tmp84 = stringAppend(_OMC_LIT77,_n);
+                      omc_string_store(&(_inName), tmp84);
+
+                      tmpMeta85 = omc_mk_box7(3, &SCode_Attributes_ATTR__desc, _tot_dim, _ct, _prl1, _var1, _OMC_LIT78, _isf);
+                      _attr1 = tmpMeta85;
+
+                      tmpMeta86 = omc_mk_box7(3, &SCode_Attributes_ATTR__desc, _tot_dim, _ct, _prl1, _var1, _OMC_LIT79, _isf);
+                      _attr2 = tmpMeta86;
+
+                      tmpMeta87 = MMC_REFSTRUCTLIT(mmc_nil);
+                      tmpMeta88 = MMC_REFSTRUCTLIT(mmc_nil);
+                      tmpMeta89 = omc_mk_box3(5, &Absyn_ComponentRef_CREF__IDENT__desc, _inName, tmpMeta88);
+                      tmpMeta90 = omc_mk_box2(5, &Absyn_Exp_CREF__desc, tmpMeta89);
+                      tmpMeta91 = omc_mk_box7(3, &SCode_Mod_MOD__desc, _OMC_LIT41, _OMC_LIT26, tmpMeta87, mmc_mk_some(tmpMeta90), mmc_mk_none(), _info);
+                      _mod2 = tmpMeta91;
+                      tmpMeta93 = omc_mk_box9(6, &SCode_Element_COMPONENT__desc, _n, _prefixes, _attr2, _t, _mod2, _cmt, _cond, _info);
+                      tmpMeta95 = omc_mk_box9(6, &SCode_Element_COMPONENT__desc, _inName, _prefixes, _attr1, _t, _mod, _cmt, _cond, _info);
+                      tmpMeta94 = mmc_mk_cons(tmpMeta95, _xs_1);
+                      tmpMeta92 = mmc_mk_cons(tmpMeta93, tmpMeta94);
+                      tmpMeta79 = tmpMeta92;
+                      goto tmp81_done;
+                    }
+                    case 1: {
+                      modelica_metatype tmpMeta96;
+                      modelica_metatype tmpMeta97;
+                      modelica_metatype tmpMeta98;
+                      
+                      /* Pattern matching succeeded */
+                      tmpMeta97 = omc_mk_box7(3, &SCode_Attributes_ATTR__desc, _tot_dim, _ct, _prl1, _var1, _di, _isf);
+                      tmpMeta98 = omc_mk_box9(6, &SCode_Element_COMPONENT__desc, _n, _prefixes, tmpMeta97, _t, _mod, _cmt, _cond, _info);
+                      tmpMeta96 = mmc_mk_cons(tmpMeta98, _xs_1);
+                      tmpMeta79 = tmpMeta96;
+                      goto tmp81_done;
+                    }
+                    }
+                    goto tmp81_end;
+                    tmp81_end: ;
+                  }
+                  goto goto_80;
+                  goto_80:;
+                  goto goto_2;
+                  goto tmp81_done;
+                  tmp81_done:;
+                }
+              }
+              _xs_1 = tmpMeta79;
+            }
+          }
+          tmpMeta1 = listReverseInPlace(_xs_1);
+          goto tmp3_done;
+        }
+        case 6: {
+          modelica_metatype tmpMeta100;
+          modelica_metatype tmpMeta101;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_3,2,3) == 0) goto tmp3_end;
+          tmpMeta100 = OMC_BOX_FIELD(tmp4_3, 2);
+          tmpMeta101 = OMC_BOX_FIELD(tmp4_3, 4);
+          
+          _imp = tmpMeta100;
+          _info = tmpMeta101;
+          _vis = tmp4_2;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_AbsynToSCode_translateImports(threadData, _imp, _vis, _info);
+          goto tmp3_done;
+        }
+        case 7: {
+          
+          /* Pattern matching succeeded */
+          omc_Error_addMessage(threadData, _OMC_LIT55, _OMC_LIT84);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outElementLst = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outElementLst;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateElementspec(threadData_t *threadData, modelica_metatype _cc, modelica_metatype _finalPrefix, modelica_metatype _io, modelica_metatype _inRedeclareKeywords, modelica_metatype _inVisibility, modelica_metatype _inElementSpec4, modelica_metatype _inInfo)
+{
+  modelica_integer tmp1;
+  modelica_metatype _outElementLst = NULL;
+  tmp1 = omc_unbox_integer(_finalPrefix);
+  _outElementLst = omc_AbsynToSCode_translateElementspec(threadData, _cc, tmp1, _io, _inRedeclareKeywords, _inVisibility, _inElementSpec4, _inInfo);
+  /* skip box _outElementLst; list<SCode.Element> */
+  return _outElementLst;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateDefineunitParam2(threadData_t *threadData, modelica_metatype _inArgs, modelica_string _inArg)
+{
+  modelica_metatype _weightOpt = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _weightOpt has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_string tmp4_2;
+    tmp4_1 = _inArgs;
+    tmp4_2 = _inArg;
+    {
+      modelica_string _name = NULL;
+      modelica_string _arg = NULL;
+      modelica_string _s = NULL;
+      modelica_real _r;
+      modelica_metatype _args = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _name has no default value.
+      // _arg has no default value.
+      // _s has no default value.
+      // _r has no default value.
+      // _args has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = MMC_CAR(tmp4_1);
+          tmpMeta7 = MMC_CDR(tmp4_1);
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta6, 2);
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta6, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta9,1,1) == 0) goto tmp3_end;
+          tmpMeta10 = OMC_BOX_FIELD(tmpMeta9, 2);
+          
+          _name = tmpMeta8;
+          _s = tmpMeta10;
+          _arg = tmp4_2;
+          /* Pattern matching succeeded */
+          /* Check guard condition after assignments */
+          if (!(stringEqual(_name, _arg))) goto tmp3_end;
+          _r = stringReal(_s);
+          tmpMeta1 = mmc_mk_some(omc_mk_real(_r));
+          goto tmp3_done;
+        }
+        case 1: {
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = mmc_mk_none();
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta11 = MMC_CAR(tmp4_1);
+          tmpMeta12 = MMC_CDR(tmp4_1);
+          
+          _args = tmpMeta12;
+          _arg = tmp4_2;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inArgs = _args;
+          _inArg = _arg;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _weightOpt = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _weightOpt;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateDefineunitParam(threadData_t *threadData, modelica_metatype _inArgs, modelica_string _inArg)
+{
+  modelica_metatype _expOpt = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _expOpt has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_string tmp4_2;
+    tmp4_1 = _inArgs;
+    tmp4_2 = _inArg;
+    {
+      modelica_string _str = NULL;
+      modelica_string _name = NULL;
+      modelica_string _arg = NULL;
+      modelica_metatype _args = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _str has no default value.
+      // _name has no default value.
+      // _arg has no default value.
+      // _args has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = MMC_CAR(tmp4_1);
+          tmpMeta7 = MMC_CDR(tmp4_1);
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta6, 2);
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta6, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta9,3,1) == 0) goto tmp3_end;
+          tmpMeta10 = OMC_BOX_FIELD(tmpMeta9, 2);
+          
+          _name = tmpMeta8;
+          _str = tmpMeta10;
+          _arg = tmp4_2;
+          /* Pattern matching succeeded */
+          /* Check guard condition after assignments */
+          if (!(stringEqual(_name, _arg))) goto tmp3_end;
+          tmpMeta1 = mmc_mk_some(_str);
+          goto tmp3_done;
+        }
+        case 1: {
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = mmc_mk_none();
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta11 = MMC_CAR(tmp4_1);
+          tmpMeta12 = MMC_CDR(tmp4_1);
+          
+          _args = tmpMeta12;
+          _arg = tmp4_2;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inArgs = _args;
+          _inArg = _arg;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _expOpt = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _expOpt;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_translateElement(threadData_t *threadData, modelica_metatype _inElement, modelica_metatype _inVisibility)
+{
+  modelica_metatype _outElementLst = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outElementLst has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_metatype tmp4_2;
+    tmp4_1 = _inElement;
+    tmp4_2 = _inVisibility;
+    {
+      modelica_boolean _f;
+      modelica_metatype _repl = NULL;
+      modelica_metatype _s = NULL;
+      modelica_metatype _io = NULL;
+      modelica_metatype _info = NULL;
+      modelica_metatype _cc = NULL;
+      modelica_metatype _expOpt = NULL;
+      modelica_metatype _weightOpt = NULL;
+      modelica_metatype _args = NULL;
+      modelica_string _name = NULL;
+      modelica_metatype _vis = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _f has no default value.
+      // _repl has no default value.
+      // _s has no default value.
+      // _io has no default value.
+      // _info has no default value.
+      // _cc has no default value.
+      // _expOpt has no default value.
+      // _weightOpt has no default value.
+      // _args has no default value.
+      // _name has no default value.
+      // _vis has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_integer tmp7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,6) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmp7 = omc_unbox_integer(tmpMeta6);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 5);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 6);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 7);
+          
+          _f = tmp7  /* pattern as ty=Boolean */;
+          _repl = tmpMeta8;
+          _io = tmpMeta9;
+          _s = tmpMeta10;
+          _info = tmpMeta11;
+          _cc = tmpMeta12;
+          _vis = tmp4_2;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_AbsynToSCode_translateElementspec(threadData, _cc, _f, _io, _repl, _vis, _s, _info);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta15 = OMC_BOX_FIELD(tmp4_1, 4);
+          
+          _name = tmpMeta13;
+          _args = tmpMeta14;
+          _info = tmpMeta15;
+          _vis = tmp4_2;
+          /* Pattern matching succeeded */
+          _expOpt = omc_AbsynToSCode_translateDefineunitParam(threadData, _args, _OMC_LIT85);
+
+          _weightOpt = omc_AbsynToSCode_translateDefineunitParam2(threadData, _args, _OMC_LIT86);
+          tmpMeta17 = omc_mk_box6(7, &SCode_Element_DEFINEUNIT__desc, _name, _vis, _expOpt, _weightOpt, _info);
+          tmpMeta16 = mmc_mk_cons(tmpMeta17, MMC_REFSTRUCTLIT(mmc_nil));
+          tmpMeta1 = tmpMeta16;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outElementLst = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outElementLst;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_translateAnnotationOpt(threadData_t *threadData, modelica_metatype _absynAnnotation)
+{
+  modelica_metatype _scodeAnnotation = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _scodeAnnotation has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _absynAnnotation;
+    {
+      modelica_metatype _ann = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _ann has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 1);
+          _ann = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_AbsynToSCode_translateAnnotation(threadData, _ann);
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = mmc_mk_none();
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _scodeAnnotation = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _scodeAnnotation;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_translateAnnotation(threadData_t *threadData, modelica_metatype _inAnnotation)
+{
+  modelica_metatype _outAnnotation = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outAnnotation has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inAnnotation;
+    {
+      modelica_metatype _args = NULL;
+      modelica_metatype _m = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _args has no default value.
+      // _m has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (!listEmpty(tmpMeta6)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = mmc_mk_none();
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_boolean tmp10;
+          modelica_metatype tmpMeta11;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 2);
+          _args = tmpMeta7;
+          /* Pattern matching succeeded */
+          tmpMeta8 = omc_mk_box3(3, &Absyn_Modification_CLASSMOD__desc, _args, _OMC_LIT52);
+          _m = omc_AbsynToSCode_translateMod(threadData, mmc_mk_some(tmpMeta8), _OMC_LIT49, _OMC_LIT26, mmc_mk_none(), _OMC_LIT75, 1 /* true */);
+          tmp10 = (modelica_boolean)omc_SCodeUtil_isEmptyMod(threadData, _m);
+          if(tmp10)
+          {
+            tmpMeta11 = mmc_mk_none();
+          }
+          else
+          {
+            tmpMeta9 = omc_mk_box2(3, &SCode_Annotation_ANNOTATION__desc, _m);
+            tmpMeta11 = mmc_mk_some(tmpMeta9);
+          }
+          tmpMeta1 = tmpMeta11;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outAnnotation = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outAnnotation;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_translateEitemlist(threadData_t *threadData, modelica_metatype _inAbsynElementItemLst, modelica_metatype _inVisibility)
+{
+  modelica_metatype _outElementLst = NULL;
+  modelica_metatype _l = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype _es = NULL;
+  modelica_metatype _ei = NULL;
+  modelica_metatype _e = NULL;
+  modelica_metatype tmpMeta2;
+  modelica_metatype tmpMeta8;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outElementLst has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _l = tmpMeta1;
+  _es = _inAbsynElementItemLst;
+  // _ei has no default value.
+  // _e has no default value.
+  {
+    modelica_metatype _ei;
+    for (tmpMeta2 = _es; !listEmpty(tmpMeta2); tmpMeta2=MMC_CDR(tmpMeta2))
+    {
+      _ei = MMC_CAR(tmpMeta2);
+      { /* match expression */
+        modelica_metatype tmp5_1;
+        tmp5_1 = _ei;
+        {
+          modelica_metatype _e_1 = NULL;
+          volatile mmc_switch_type tmp5;
+          int tmp6;
+          // _e_1 has no default value.
+          tmp5 = 0;
+          for (; tmp5 < 2; tmp5++) {
+            switch (MMC_SWITCH_CAST(tmp5)) {
+            case 0: {
+              modelica_metatype tmpMeta7;
+              if (mmc__uniontype__metarecord__typedef__equal(tmp5_1,0,1) == 0) goto tmp4_end;
+              tmpMeta7 = OMC_BOX_FIELD(tmp5_1, 2);
+              _e = tmpMeta7;
+              /* Pattern matching succeeded */
+              _e_1 = omc_AbsynToSCode_translateElement(threadData, _e, _inVisibility);
+
+              _l = omc_List_append__reverse(threadData, _e_1, _l);
+              goto tmp4_done;
+            }
+            case 1: {
+              
+              /* Pattern matching succeeded */
+              goto tmp4_done;
+            }
+            }
+            goto tmp4_end;
+            tmp4_end: ;
+          }
+          goto goto_3;
+          goto_3:;
+          OMC_THROW_INTERNAL();
+          goto tmp4_done;
+          tmp4_done:;
+        }
+      }
+      ;
+    }
+  }
+
+  _outElementLst = listReverseInPlace(_l);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outElementLst;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefExternaldecls(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst)
+{
+  modelica_metatype _outAbsynExternalDeclOption = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outAbsynExternalDeclOption has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inAbsynClassPartLst;
+    {
+      modelica_metatype _rest = NULL;
+      modelica_metatype _fn_name = NULL;
+      modelica_metatype _lang = NULL;
+      modelica_metatype _output_ = NULL;
+      modelica_metatype _args = NULL;
+      modelica_metatype _aann = NULL;
+      modelica_metatype _sann = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _rest has no default value.
+      // _fn_name has no default value.
+      // _lang has no default value.
+      // _output_ has no default value.
+      // _args has no default value.
+      // _aann has no default value.
+      // _sann has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = MMC_CAR(tmp4_1);
+          tmpMeta7 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,7,2) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta6, 2);
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta8, 2);
+          tmpMeta10 = OMC_BOX_FIELD(tmpMeta8, 3);
+          tmpMeta11 = OMC_BOX_FIELD(tmpMeta8, 4);
+          tmpMeta12 = OMC_BOX_FIELD(tmpMeta8, 5);
+          tmpMeta13 = OMC_BOX_FIELD(tmpMeta8, 6);
+          
+          _fn_name = tmpMeta9;
+          _lang = tmpMeta10;
+          _output_ = tmpMeta11;
+          _args = tmpMeta12;
+          _aann = tmpMeta13;
+          /* Pattern matching succeeded */
+          _sann = omc_AbsynToSCode_translateAnnotationOpt(threadData, _aann);
+          tmpMeta14 = omc_mk_box6(3, &SCode_ExternalDecl_EXTERNALDECL__desc, _fn_name, _lang, _output_, _args, _sann);
+          tmpMeta1 = mmc_mk_some(tmpMeta14);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta15 = MMC_CAR(tmp4_1);
+          tmpMeta16 = MMC_CDR(tmp4_1);
+          _rest = tmpMeta16;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inAbsynClassPartLst = _rest;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 2: {
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = mmc_mk_none();
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outAbsynExternalDeclOption = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outAbsynExternalDeclOption;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateAlgBranches(threadData_t *threadData, modelica_metatype _inBranches)
+{
+  modelica_metatype _outBranches = NULL;
+  modelica_metatype _condition = NULL;
+  modelica_metatype _body = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outBranches has no default value.
+  // _condition has no default value.
+  // _body has no default value.
+  {
+    modelica_metatype __omcQ_24tmpVar7;
+    modelica_metatype* tmp2;
+    modelica_metatype tmpMeta3;
+    modelica_metatype tmpMeta4;
+    modelica_metatype __omcQ_24tmpVar6;
+    modelica_integer tmp12;
+    modelica_metatype _branch_loopVar = 0;
+    modelica_metatype _branch;
+    _branch_loopVar = _inBranches;
+    tmpMeta3 = MMC_REFSTRUCTLIT(mmc_nil);
+    __omcQ_24tmpVar7 = tmpMeta3; /* defaultValue */
+    tmp2 = &__omcQ_24tmpVar7;
+    while(1) {
+      tmp12 = 1;
+      if (!listEmpty(_branch_loopVar)) {
+        _branch = MMC_CAR(_branch_loopVar);
+        _branch_loopVar = MMC_CDR(_branch_loopVar);
+        tmp12--;
+      }
+      if (tmp12 == 0) {
+        { /* match expression */
+          modelica_metatype tmp7_1;
+          tmp7_1 = _branch;
+          {
+            volatile mmc_switch_type tmp7;
+            int tmp8;
+            tmp7 = 0;
+            for (; tmp7 < 1; tmp7++) {
+              switch (MMC_SWITCH_CAST(tmp7)) {
+              case 0: {
+                modelica_metatype tmpMeta9;
+                modelica_metatype tmpMeta10;
+                modelica_metatype tmpMeta11;
+                tmpMeta9 = OMC_BOX_FIELD(tmp7_1, 1);
+                tmpMeta10 = OMC_BOX_FIELD(tmp7_1, 2);
+                _condition = tmpMeta9;
+                _body = tmpMeta10;
+                /* Pattern matching succeeded */
+                tmpMeta11 = omc_mk_box2(0, _condition, omc_AbsynToSCode_translateClassdefAlgorithmitems(threadData, _body));
+                tmpMeta4 = tmpMeta11;
+                goto tmp6_done;
+              }
+              }
+              goto tmp6_end;
+              tmp6_end: ;
+            }
+            goto goto_5;
+            goto_5:;
+            OMC_THROW_INTERNAL();
+            goto tmp6_done;
+            tmp6_done:;
+          }
+        }__omcQ_24tmpVar6 = tmpMeta4;
+        *tmp2 = mmc_mk_cons(__omcQ_24tmpVar6,0);
+        tmp2 = &MMC_CDR(*tmp2);
+      } else if (tmp12 == 1) {
+        break;
+      } else {
+        OMC_THROW_INTERNAL();
+      }
+    }
+    *tmp2 = mmc_mk_nil();
+    tmpMeta1 = __omcQ_24tmpVar7;
+  }
+  _outBranches = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outBranches;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefAlgorithmItem(threadData_t *threadData, modelica_metatype _inAlgorithm)
+{
+  modelica_metatype _outStatement = NULL;
+  modelica_metatype _absynComment = NULL;
+  modelica_metatype _comment = NULL;
+  modelica_metatype _info = NULL;
+  modelica_metatype _alg = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype tmpMeta3;
+  modelica_metatype tmpMeta4;
+  modelica_metatype tmpMeta5;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outStatement has no default value.
+  // _absynComment has no default value.
+  // _comment has no default value.
+  // _info has no default value.
+  // _alg has no default value.
+  /* Pattern-matching assignment */
+  tmpMeta1 = _inAlgorithm;
+  if (mmc__uniontype__metarecord__typedef__equal(tmpMeta1,0,3) == 0) OMC_THROW_INTERNAL();
+  tmpMeta2 = OMC_BOX_FIELD(tmpMeta1, 2);
+  tmpMeta3 = OMC_BOX_FIELD(tmpMeta1, 3);
+  tmpMeta4 = OMC_BOX_FIELD(tmpMeta1, 4);
+  _alg = tmpMeta2;
+  _absynComment = tmpMeta3;
+  _info = tmpMeta4;
+
+  _comment = omc_AbsynToSCode_translateCommentWithLineInfoChanges(threadData, _absynComment, _info ,&_info);
+
+  { /* match expression */
+    modelica_metatype tmp8_1;
+    tmp8_1 = _alg;
+    {
+      modelica_metatype _body = NULL;
+      modelica_metatype _else_body = NULL;
+      modelica_metatype _branches = NULL;
+      modelica_string _iter_name = NULL;
+      modelica_metatype _iter_range = NULL;
+      modelica_metatype _e1 = NULL;
+      modelica_metatype _e2 = NULL;
+      modelica_metatype _e3 = NULL;
+      volatile mmc_switch_type tmp8;
+      int tmp9;
+      // _body has no default value.
+      // _else_body has no default value.
+      // _branches has no default value.
+      // _iter_name has no default value.
+      // _iter_range has no default value.
+      // _e1 has no default value.
+      // _e2 has no default value.
+      // _e3 has no default value.
+      tmp8 = 0;
+      for (; tmp8 < 17; tmp8++) {
+        switch (MMC_SWITCH_CAST(tmp8)) {
+        case 0: {
+          modelica_metatype tmpMeta10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,0,2) == 0) goto tmp7_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta10 = omc_mk_box5(3, &SCode_Statement_ALG__ASSIGN__desc, (OMC_BOX_FIELD(_alg, 2)), (OMC_BOX_FIELD(_alg, 3)), _comment, _info);
+          tmpMeta5 = tmpMeta10;
+          goto tmp7_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta11;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,1,4) == 0) goto tmp7_end;
+          
+          /* Pattern matching succeeded */
+          _body = omc_AbsynToSCode_translateClassdefAlgorithmitems(threadData, (OMC_BOX_FIELD(_alg, 3)));
+
+          _else_body = omc_AbsynToSCode_translateClassdefAlgorithmitems(threadData, (OMC_BOX_FIELD(_alg, 5)));
+
+          _branches = omc_AbsynToSCode_translateAlgBranches(threadData, (OMC_BOX_FIELD(_alg, 4)));
+          tmpMeta11 = omc_mk_box7(4, &SCode_Statement_ALG__IF__desc, (OMC_BOX_FIELD(_alg, 2)), _body, _branches, _else_body, _comment, _info);
+          tmpMeta5 = tmpMeta11;
+          goto tmp7_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,2,2) == 0) goto tmp7_end;
+          
+          /* Pattern matching succeeded */
+          _body = omc_AbsynToSCode_translateClassdefAlgorithmitems(threadData, (OMC_BOX_FIELD(_alg, 3)));
+
+          {
+            modelica_metatype _i;
+            for (tmpMeta12 = listReverse((OMC_BOX_FIELD(_alg, 2))); !listEmpty(tmpMeta12); tmpMeta12=MMC_CDR(tmpMeta12))
+            {
+              _i = MMC_CAR(tmpMeta12);
+              _iter_name = omc_AbsynToSCode_translateIterator(threadData, _i, _info ,&_iter_range);
+
+              tmpMeta14 = omc_mk_box6(5, &SCode_Statement_ALG__FOR__desc, _iter_name, _iter_range, _body, _comment, _info);
+              tmpMeta13 = mmc_mk_cons(tmpMeta14, MMC_REFSTRUCTLIT(mmc_nil));
+              _body = tmpMeta13;
+            }
+          }
+          tmpMeta5 = listHead(_body);
+          goto tmp7_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,3,2) == 0) goto tmp7_end;
+          
+          /* Pattern matching succeeded */
+          _body = omc_AbsynToSCode_translateClassdefAlgorithmitems(threadData, (OMC_BOX_FIELD(_alg, 3)));
+
+          {
+            modelica_metatype _i;
+            for (tmpMeta16 = listReverse((OMC_BOX_FIELD(_alg, 2))); !listEmpty(tmpMeta16); tmpMeta16=MMC_CDR(tmpMeta16))
+            {
+              _i = MMC_CAR(tmpMeta16);
+              _iter_name = omc_AbsynToSCode_translateIterator(threadData, _i, _info ,&_iter_range);
+
+              tmpMeta18 = omc_mk_box6(6, &SCode_Statement_ALG__PARFOR__desc, _iter_name, _iter_range, _body, _comment, _info);
+              tmpMeta17 = mmc_mk_cons(tmpMeta18, MMC_REFSTRUCTLIT(mmc_nil));
+              _body = tmpMeta17;
+            }
+          }
+          tmpMeta5 = listHead(_body);
+          goto tmp7_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta20;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,4,2) == 0) goto tmp7_end;
+          
+          /* Pattern matching succeeded */
+          _body = omc_AbsynToSCode_translateClassdefAlgorithmitems(threadData, (OMC_BOX_FIELD(_alg, 3)));
+          tmpMeta20 = omc_mk_box5(7, &SCode_Statement_ALG__WHILE__desc, (OMC_BOX_FIELD(_alg, 2)), _body, _comment, _info);
+          tmpMeta5 = tmpMeta20;
+          goto tmp7_done;
+        }
+        case 5: {
+          modelica_metatype tmpMeta21;
+          modelica_metatype tmpMeta22;
+          modelica_metatype tmpMeta23;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,5,3) == 0) goto tmp7_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta22 = omc_mk_box2(0, (OMC_BOX_FIELD(_alg, 2)), (OMC_BOX_FIELD(_alg, 3)));
+          tmpMeta21 = mmc_mk_cons(tmpMeta22, (OMC_BOX_FIELD(_alg, 4)));
+          _branches = omc_AbsynToSCode_translateAlgBranches(threadData, tmpMeta21);
+          tmpMeta23 = omc_mk_box4(8, &SCode_Statement_ALG__WHEN__A__desc, _branches, _comment, _info);
+          tmpMeta5 = tmpMeta23;
+          goto tmp7_done;
+        }
+        case 6: {
+          modelica_metatype tmpMeta24;
+          modelica_metatype tmpMeta25;
+          modelica_metatype tmpMeta26;
+          modelica_metatype tmpMeta27;
+          modelica_metatype tmpMeta28;
+          modelica_metatype tmpMeta29;
+          modelica_metatype tmpMeta30;
+          modelica_metatype tmpMeta31;
+          modelica_metatype tmpMeta32;
+          modelica_metatype tmpMeta33;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,6,2) == 0) goto tmp7_end;
+          tmpMeta24 = OMC_BOX_FIELD(tmp8_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta24,2,2) == 0) goto tmp7_end;
+          tmpMeta25 = OMC_BOX_FIELD(tmpMeta24, 2);
+          if (6 != omc_string_len(tmpMeta25) || strcmp(omc_string_data(_OMC_LIT64), omc_string_data(tmpMeta25)) != 0) goto tmp7_end;
+          tmpMeta26 = OMC_BOX_FIELD(tmp8_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta26,0,2) == 0) goto tmp7_end;
+          tmpMeta27 = OMC_BOX_FIELD(tmpMeta26, 2);
+          if (listEmpty(tmpMeta27)) goto tmp7_end;
+          tmpMeta28 = MMC_CAR(tmpMeta27);
+          tmpMeta29 = MMC_CDR(tmpMeta27);
+          if (listEmpty(tmpMeta29)) goto tmp7_end;
+          tmpMeta30 = MMC_CAR(tmpMeta29);
+          tmpMeta31 = MMC_CDR(tmpMeta29);
+          if (!listEmpty(tmpMeta31)) goto tmp7_end;
+          tmpMeta32 = OMC_BOX_FIELD(tmpMeta26, 3);
+          if (!listEmpty(tmpMeta32)) goto tmp7_end;
+          _e1 = tmpMeta28;
+          _e2 = tmpMeta30;
+          /* Pattern matching succeeded */
+          tmpMeta33 = omc_mk_box6(9, &SCode_Statement_ALG__ASSERT__desc, _e1, _e2, _OMC_LIT63, _comment, _info);
+          tmpMeta5 = tmpMeta33;
+          goto tmp7_done;
+        }
+        case 7: {
+          modelica_metatype tmpMeta34;
+          modelica_metatype tmpMeta35;
+          modelica_metatype tmpMeta36;
+          modelica_metatype tmpMeta37;
+          modelica_metatype tmpMeta38;
+          modelica_metatype tmpMeta39;
+          modelica_metatype tmpMeta40;
+          modelica_metatype tmpMeta41;
+          modelica_metatype tmpMeta42;
+          modelica_metatype tmpMeta43;
+          modelica_metatype tmpMeta44;
+          modelica_metatype tmpMeta45;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,6,2) == 0) goto tmp7_end;
+          tmpMeta34 = OMC_BOX_FIELD(tmp8_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta34,2,2) == 0) goto tmp7_end;
+          tmpMeta35 = OMC_BOX_FIELD(tmpMeta34, 2);
+          if (6 != omc_string_len(tmpMeta35) || strcmp(omc_string_data(_OMC_LIT64), omc_string_data(tmpMeta35)) != 0) goto tmp7_end;
+          tmpMeta36 = OMC_BOX_FIELD(tmp8_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta36,0,2) == 0) goto tmp7_end;
+          tmpMeta37 = OMC_BOX_FIELD(tmpMeta36, 2);
+          if (listEmpty(tmpMeta37)) goto tmp7_end;
+          tmpMeta38 = MMC_CAR(tmpMeta37);
+          tmpMeta39 = MMC_CDR(tmpMeta37);
+          if (listEmpty(tmpMeta39)) goto tmp7_end;
+          tmpMeta40 = MMC_CAR(tmpMeta39);
+          tmpMeta41 = MMC_CDR(tmpMeta39);
+          if (listEmpty(tmpMeta41)) goto tmp7_end;
+          tmpMeta42 = MMC_CAR(tmpMeta41);
+          tmpMeta43 = MMC_CDR(tmpMeta41);
+          if (!listEmpty(tmpMeta43)) goto tmp7_end;
+          tmpMeta44 = OMC_BOX_FIELD(tmpMeta36, 3);
+          if (!listEmpty(tmpMeta44)) goto tmp7_end;
+          _e1 = tmpMeta38;
+          _e2 = tmpMeta40;
+          _e3 = tmpMeta42;
+          /* Pattern matching succeeded */
+          tmpMeta45 = omc_mk_box6(9, &SCode_Statement_ALG__ASSERT__desc, _e1, _e2, _e3, _comment, _info);
+          tmpMeta5 = tmpMeta45;
+          goto tmp7_done;
+        }
+        case 8: {
+          modelica_metatype tmpMeta46;
+          modelica_metatype tmpMeta47;
+          modelica_metatype tmpMeta48;
+          modelica_metatype tmpMeta49;
+          modelica_metatype tmpMeta50;
+          modelica_metatype tmpMeta51;
+          modelica_metatype tmpMeta52;
+          modelica_metatype tmpMeta53;
+          modelica_metatype tmpMeta54;
+          modelica_metatype tmpMeta55;
+          modelica_metatype tmpMeta56;
+          modelica_metatype tmpMeta57;
+          modelica_metatype tmpMeta58;
+          modelica_metatype tmpMeta59;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,6,2) == 0) goto tmp7_end;
+          tmpMeta46 = OMC_BOX_FIELD(tmp8_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta46,2,2) == 0) goto tmp7_end;
+          tmpMeta47 = OMC_BOX_FIELD(tmpMeta46, 2);
+          if (6 != omc_string_len(tmpMeta47) || strcmp(omc_string_data(_OMC_LIT64), omc_string_data(tmpMeta47)) != 0) goto tmp7_end;
+          tmpMeta48 = OMC_BOX_FIELD(tmp8_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta48,0,2) == 0) goto tmp7_end;
+          tmpMeta49 = OMC_BOX_FIELD(tmpMeta48, 2);
+          if (listEmpty(tmpMeta49)) goto tmp7_end;
+          tmpMeta50 = MMC_CAR(tmpMeta49);
+          tmpMeta51 = MMC_CDR(tmpMeta49);
+          if (listEmpty(tmpMeta51)) goto tmp7_end;
+          tmpMeta52 = MMC_CAR(tmpMeta51);
+          tmpMeta53 = MMC_CDR(tmpMeta51);
+          if (!listEmpty(tmpMeta53)) goto tmp7_end;
+          tmpMeta54 = OMC_BOX_FIELD(tmpMeta48, 3);
+          if (listEmpty(tmpMeta54)) goto tmp7_end;
+          tmpMeta55 = MMC_CAR(tmpMeta54);
+          tmpMeta56 = MMC_CDR(tmpMeta54);
+          tmpMeta57 = OMC_BOX_FIELD(tmpMeta55, 2);
+          if (5 != omc_string_len(tmpMeta57) || strcmp(omc_string_data(_OMC_LIT65), omc_string_data(tmpMeta57)) != 0) goto tmp7_end;
+          tmpMeta58 = OMC_BOX_FIELD(tmpMeta55, 3);
+          if (!listEmpty(tmpMeta56)) goto tmp7_end;
+          _e1 = tmpMeta50;
+          _e2 = tmpMeta52;
+          _e3 = tmpMeta58;
+          /* Pattern matching succeeded */
+          tmpMeta59 = omc_mk_box6(9, &SCode_Statement_ALG__ASSERT__desc, _e1, _e2, _e3, _comment, _info);
+          tmpMeta5 = tmpMeta59;
+          goto tmp7_done;
+        }
+        case 9: {
+          modelica_metatype tmpMeta60;
+          modelica_metatype tmpMeta61;
+          modelica_metatype tmpMeta62;
+          modelica_metatype tmpMeta63;
+          modelica_metatype tmpMeta64;
+          modelica_metatype tmpMeta65;
+          modelica_metatype tmpMeta66;
+          modelica_metatype tmpMeta67;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,6,2) == 0) goto tmp7_end;
+          tmpMeta60 = OMC_BOX_FIELD(tmp8_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta60,2,2) == 0) goto tmp7_end;
+          tmpMeta61 = OMC_BOX_FIELD(tmpMeta60, 2);
+          if (9 != omc_string_len(tmpMeta61) || strcmp(omc_string_data(_OMC_LIT66), omc_string_data(tmpMeta61)) != 0) goto tmp7_end;
+          tmpMeta62 = OMC_BOX_FIELD(tmp8_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta62,0,2) == 0) goto tmp7_end;
+          tmpMeta63 = OMC_BOX_FIELD(tmpMeta62, 2);
+          if (listEmpty(tmpMeta63)) goto tmp7_end;
+          tmpMeta64 = MMC_CAR(tmpMeta63);
+          tmpMeta65 = MMC_CDR(tmpMeta63);
+          if (!listEmpty(tmpMeta65)) goto tmp7_end;
+          tmpMeta66 = OMC_BOX_FIELD(tmpMeta62, 3);
+          if (!listEmpty(tmpMeta66)) goto tmp7_end;
+          _e1 = tmpMeta64;
+          /* Pattern matching succeeded */
+          tmpMeta67 = omc_mk_box4(10, &SCode_Statement_ALG__TERMINATE__desc, _e1, _comment, _info);
+          tmpMeta5 = tmpMeta67;
+          goto tmp7_done;
+        }
+        case 10: {
+          modelica_metatype tmpMeta68;
+          modelica_metatype tmpMeta69;
+          modelica_metatype tmpMeta70;
+          modelica_metatype tmpMeta71;
+          modelica_metatype tmpMeta72;
+          modelica_metatype tmpMeta73;
+          modelica_metatype tmpMeta74;
+          modelica_metatype tmpMeta75;
+          modelica_metatype tmpMeta76;
+          modelica_metatype tmpMeta77;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,6,2) == 0) goto tmp7_end;
+          tmpMeta68 = OMC_BOX_FIELD(tmp8_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta68,2,2) == 0) goto tmp7_end;
+          tmpMeta69 = OMC_BOX_FIELD(tmpMeta68, 2);
+          if (6 != omc_string_len(tmpMeta69) || strcmp(omc_string_data(_OMC_LIT67), omc_string_data(tmpMeta69)) != 0) goto tmp7_end;
+          tmpMeta70 = OMC_BOX_FIELD(tmp8_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta70,0,2) == 0) goto tmp7_end;
+          tmpMeta71 = OMC_BOX_FIELD(tmpMeta70, 2);
+          if (listEmpty(tmpMeta71)) goto tmp7_end;
+          tmpMeta72 = MMC_CAR(tmpMeta71);
+          tmpMeta73 = MMC_CDR(tmpMeta71);
+          if (listEmpty(tmpMeta73)) goto tmp7_end;
+          tmpMeta74 = MMC_CAR(tmpMeta73);
+          tmpMeta75 = MMC_CDR(tmpMeta73);
+          if (!listEmpty(tmpMeta75)) goto tmp7_end;
+          tmpMeta76 = OMC_BOX_FIELD(tmpMeta70, 3);
+          if (!listEmpty(tmpMeta76)) goto tmp7_end;
+          _e1 = tmpMeta72;
+          _e2 = tmpMeta74;
+          /* Pattern matching succeeded */
+          tmpMeta77 = omc_mk_box5(11, &SCode_Statement_ALG__REINIT__desc, _e1, _e2, _comment, _info);
+          tmpMeta5 = tmpMeta77;
+          goto tmp7_done;
+        }
+        case 11: {
+          modelica_metatype tmpMeta78;
+          modelica_metatype tmpMeta79;
+          modelica_metatype tmpMeta80;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,6,2) == 0) goto tmp7_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta78 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta79 = omc_mk_box4(14, &Absyn_Exp_CALL__desc, (OMC_BOX_FIELD(_alg, 2)), (OMC_BOX_FIELD(_alg, 3)), tmpMeta78);
+          _e1 = tmpMeta79;
+          tmpMeta80 = omc_mk_box4(12, &SCode_Statement_ALG__NORETCALL__desc, _e1, _comment, _info);
+          tmpMeta5 = tmpMeta80;
+          goto tmp7_done;
+        }
+        case 12: {
+          modelica_metatype tmpMeta81;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,9,1) == 0) goto tmp7_end;
+          
+          /* Pattern matching succeeded */
+          _body = omc_AbsynToSCode_translateClassdefAlgorithmitems(threadData, (OMC_BOX_FIELD(_alg, 2)));
+          tmpMeta81 = omc_mk_box4(15, &SCode_Statement_ALG__FAILURE__desc, _body, _comment, _info);
+          tmpMeta5 = tmpMeta81;
+          goto tmp7_done;
+        }
+        case 13: {
+          modelica_metatype tmpMeta82;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,10,2) == 0) goto tmp7_end;
+          
+          /* Pattern matching succeeded */
+          _body = omc_AbsynToSCode_translateClassdefAlgorithmitems(threadData, (OMC_BOX_FIELD(_alg, 2)));
+
+          _else_body = omc_AbsynToSCode_translateClassdefAlgorithmitems(threadData, (OMC_BOX_FIELD(_alg, 3)));
+          tmpMeta82 = omc_mk_box5(16, &SCode_Statement_ALG__TRY__desc, _body, _else_body, _comment, _info);
+          tmpMeta5 = tmpMeta82;
+          goto tmp7_done;
+        }
+        case 14: {
+          modelica_metatype tmpMeta83;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,7,0) == 0) goto tmp7_end;
+          /* Pattern matching succeeded */
+          tmpMeta83 = omc_mk_box3(13, &SCode_Statement_ALG__RETURN__desc, _comment, _info);
+          tmpMeta5 = tmpMeta83;
+          goto tmp7_done;
+        }
+        case 15: {
+          modelica_metatype tmpMeta84;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,8,0) == 0) goto tmp7_end;
+          /* Pattern matching succeeded */
+          tmpMeta84 = omc_mk_box3(14, &SCode_Statement_ALG__BREAK__desc, _comment, _info);
+          tmpMeta5 = tmpMeta84;
+          goto tmp7_done;
+        }
+        case 16: {
+          modelica_metatype tmpMeta85;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp8_1,11,0) == 0) goto tmp7_end;
+          /* Pattern matching succeeded */
+          tmpMeta85 = omc_mk_box3(17, &SCode_Statement_ALG__CONTINUE__desc, _comment, _info);
+          tmpMeta5 = tmpMeta85;
+          goto tmp7_done;
+        }
+        }
+        goto tmp7_end;
+        tmp7_end: ;
+      }
+      goto goto_6;
+      goto_6:;
+      OMC_THROW_INTERNAL();
+      goto tmp7_done;
+      tmp7_done:;
+    }
+  }
+  _outStatement = tmpMeta5;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outStatement;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_translateClassdefAlgorithmitems(threadData_t *threadData, modelica_metatype _inStatements)
+{
+  modelica_metatype _outStatements = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outStatements has no default value.
+  {
+    modelica_metatype __omcQ_24tmpVar9;
+    modelica_metatype* tmp2;
+    modelica_metatype tmpMeta3;
+    modelica_metatype __omcQ_24tmpVar8;
+    modelica_integer tmp4;
+    modelica_metatype _stmt_loopVar = 0;
+    modelica_metatype _stmt;
+    _stmt_loopVar = _inStatements;
+    tmpMeta3 = MMC_REFSTRUCTLIT(mmc_nil);
+    __omcQ_24tmpVar9 = tmpMeta3; /* defaultValue */
+    tmp2 = &__omcQ_24tmpVar9;
+    while(1) {
+      tmp4 = 1;
+      while (!listEmpty(_stmt_loopVar)) {
+        _stmt = MMC_CAR(_stmt_loopVar);
+        _stmt_loopVar = MMC_CDR(_stmt_loopVar);
+        if (omc_AbsynUtil_isAlgorithmItem(threadData, _stmt)) {
+          tmp4--;
+          break;
+        }
+      }
+      if (tmp4 == 0) {
+        __omcQ_24tmpVar8 = omc_AbsynToSCode_translateClassdefAlgorithmItem(threadData, _stmt);
+        *tmp2 = mmc_mk_cons(__omcQ_24tmpVar8,0);
+        tmp2 = &MMC_CDR(*tmp2);
+      } else if (tmp4 == 1) {
+        break;
+      } else {
+        OMC_THROW_INTERNAL();
+      }
+    }
+    *tmp2 = mmc_mk_nil();
+    tmpMeta1 = __omcQ_24tmpVar9;
+  }
+  _outStatements = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outStatements;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefInitialalgorithms(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst)
+{
+  modelica_metatype _outAlgorithmLst = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outAlgorithmLst has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inAbsynClassPartLst;
+    {
+      modelica_metatype _als = NULL;
+      modelica_metatype _stmts = NULL;
+      modelica_metatype _al = NULL;
+      modelica_metatype _rest = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _als has no default value.
+      // _stmts has no default value.
+      // _al has no default value.
+      // _rest has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta6 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = tmpMeta6;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta7 = MMC_CAR(tmp4_1);
+          tmpMeta8 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,6,1) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta7, 2);
+          _al = tmpMeta9;
+          _rest = tmpMeta8;
+          /* Pattern matching succeeded */
+          _stmts = omc_AbsynToSCode_translateClassdefAlgorithmitems(threadData, _al);
+
+          _als = omc_AbsynToSCode_translateClassdefInitialalgorithms(threadData, _rest);
+          tmpMeta11 = omc_mk_box2(3, &SCode_AlgorithmSection_ALGORITHM__desc, _stmts);
+          tmpMeta10 = mmc_mk_cons(tmpMeta11, _als);
+          tmpMeta1 = tmpMeta10;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta12 = MMC_CAR(tmp4_1);
+          tmpMeta13 = MMC_CDR(tmp4_1);
+          _rest = tmpMeta13;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inAbsynClassPartLst = _rest;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outAlgorithmLst = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outAlgorithmLst;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefConstraints(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst)
+{
+  modelica_metatype _outConstraintLst = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outConstraintLst has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inAbsynClassPartLst;
+    {
+      modelica_metatype _cos = NULL;
+      modelica_metatype _consts = NULL;
+      modelica_metatype _rest = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cos has no default value.
+      // _consts has no default value.
+      // _rest has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 4; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta6 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = tmpMeta6;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta7 = MMC_CAR(tmp4_1);
+          tmpMeta8 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,2,1) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta7, 2);
+          _consts = tmpMeta9;
+          _rest = tmpMeta8;
+          /* Pattern matching succeeded */
+          _cos = omc_AbsynToSCode_translateClassdefConstraints(threadData, _rest);
+          tmpMeta11 = omc_mk_box2(3, &SCode_ConstraintSection_CONSTRAINTS__desc, _consts);
+          tmpMeta10 = mmc_mk_cons(tmpMeta11, _cos);
+          tmpMeta1 = tmpMeta10;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta12 = MMC_CAR(tmp4_1);
+          tmpMeta13 = MMC_CDR(tmp4_1);
+          _rest = tmpMeta13;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inAbsynClassPartLst = _rest;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_boolean tmp14;
+          
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp14 = omc_Flags_isSet(threadData, _OMC_LIT89);
+          if (1 /* true */ != tmp14) goto goto_2;
+
+          omc_Debug_trace(threadData, _OMC_LIT90);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outConstraintLst = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outConstraintLst;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefAlgorithms(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst)
+{
+  modelica_metatype _outAlgorithmLst = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outAlgorithmLst has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inAbsynClassPartLst;
+    {
+      modelica_metatype _als = NULL;
+      modelica_metatype _al_1 = NULL;
+      modelica_metatype _al = NULL;
+      modelica_metatype _rest = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _als has no default value.
+      // _al_1 has no default value.
+      // _al has no default value.
+      // _rest has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 4; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta6 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = tmpMeta6;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta7 = MMC_CAR(tmp4_1);
+          tmpMeta8 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,5,1) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta7, 2);
+          _al = tmpMeta9;
+          _rest = tmpMeta8;
+          /* Pattern matching succeeded */
+          _al_1 = omc_AbsynToSCode_translateClassdefAlgorithmitems(threadData, _al);
+
+          _als = omc_AbsynToSCode_translateClassdefAlgorithms(threadData, _rest);
+          tmpMeta11 = omc_mk_box2(3, &SCode_AlgorithmSection_ALGORITHM__desc, _al_1);
+          tmpMeta10 = mmc_mk_cons(tmpMeta11, _als);
+          tmpMeta1 = tmpMeta10;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta12 = MMC_CAR(tmp4_1);
+          tmpMeta13 = MMC_CDR(tmp4_1);
+          _rest = tmpMeta13;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inAbsynClassPartLst = _rest;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_boolean tmp14;
+          
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp14 = omc_Flags_isSet(threadData, _OMC_LIT89);
+          if (1 /* true */ != tmp14) goto goto_2;
+
+          omc_Debug_trace(threadData, _OMC_LIT91);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outAlgorithmLst = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outAlgorithmLst;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefInitialequations(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst)
+{
+  modelica_metatype _outEquationLst = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outEquationLst has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inAbsynClassPartLst;
+    {
+      modelica_metatype _eqs = NULL;
+      modelica_metatype _eql_1 = NULL;
+      modelica_metatype _eql = NULL;
+      modelica_metatype _rest = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _eqs has no default value.
+      // _eql_1 has no default value.
+      // _eql has no default value.
+      // _rest has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta6 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = tmpMeta6;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta7 = MMC_CAR(tmp4_1);
+          tmpMeta8 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,4,1) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta7, 2);
+          _eql = tmpMeta9;
+          _rest = tmpMeta8;
+          /* Pattern matching succeeded */
+          _eql_1 = omc_AbsynToSCode_translateEquations(threadData, _eql, 1 /* true */);
+
+          _eqs = omc_AbsynToSCode_translateClassdefInitialequations(threadData, _rest);
+          tmpMeta1 = listAppend(_eqs, _eql_1);
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta10 = MMC_CAR(tmp4_1);
+          tmpMeta11 = MMC_CDR(tmp4_1);
+          _rest = tmpMeta11;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inAbsynClassPartLst = _rest;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outEquationLst = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outEquationLst;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdefEquations(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst)
+{
+  modelica_metatype _outEquationLst = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outEquationLst has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inAbsynClassPartLst;
+    {
+      modelica_metatype _eqs = NULL;
+      modelica_metatype _eql_1 = NULL;
+      modelica_metatype _eql = NULL;
+      modelica_metatype _rest = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _eqs has no default value.
+      // _eql_1 has no default value.
+      // _eql has no default value.
+      // _rest has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta6 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = tmpMeta6;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta7 = MMC_CAR(tmp4_1);
+          tmpMeta8 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,3,1) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta7, 2);
+          _eql = tmpMeta9;
+          _rest = tmpMeta8;
+          /* Pattern matching succeeded */
+          _eql_1 = omc_AbsynToSCode_translateEquations(threadData, _eql, 0 /* false */);
+
+          _eqs = omc_AbsynToSCode_translateClassdefEquations(threadData, _rest);
+          tmpMeta1 = listAppend(_eqs, _eql_1);
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta10 = MMC_CAR(tmp4_1);
+          tmpMeta11 = MMC_CDR(tmp4_1);
+          _rest = tmpMeta11;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inAbsynClassPartLst = _rest;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outEquationLst = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outEquationLst;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_translateClassdefElements(threadData_t *threadData, modelica_metatype _inAbsynClassPartLst)
+{
+  modelica_metatype _outElementLst = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outElementLst has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inAbsynClassPartLst;
+    {
+      modelica_metatype _els = NULL;
+      modelica_metatype _es_1 = NULL;
+      modelica_metatype _es = NULL;
+      modelica_metatype _rest = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _els has no default value.
+      // _es_1 has no default value.
+      // _es has no default value.
+      // _rest has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 4; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta6 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = tmpMeta6;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta7 = MMC_CAR(tmp4_1);
+          tmpMeta8 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,0,1) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta7, 2);
+          _es = tmpMeta9;
+          _rest = tmpMeta8;
+          /* Pattern matching succeeded */
+          _es_1 = omc_AbsynToSCode_translateEitemlist(threadData, _es, _OMC_LIT39);
+
+          _els = omc_AbsynToSCode_translateClassdefElements(threadData, _rest);
+          tmpMeta1 = listAppend(_es_1, _els);
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta10 = MMC_CAR(tmp4_1);
+          tmpMeta11 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta10,1,1) == 0) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmpMeta10, 2);
+          _es = tmpMeta12;
+          _rest = tmpMeta11;
+          /* Pattern matching succeeded */
+          _es_1 = omc_AbsynToSCode_translateEitemlist(threadData, _es, _OMC_LIT92);
+
+          _els = omc_AbsynToSCode_translateClassdefElements(threadData, _rest);
+          tmpMeta1 = listAppend(_es_1, _els);
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta13 = MMC_CAR(tmp4_1);
+          tmpMeta14 = MMC_CDR(tmp4_1);
+          _rest = tmpMeta14;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inAbsynClassPartLst = _rest;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outElementLst = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outElementLst;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateEnumlist(threadData_t *threadData, modelica_metatype _inAbsynEnumLiteralLst)
+{
+  modelica_metatype _outEnumLst = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outEnumLst has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inAbsynEnumLiteralLst;
+    {
+      modelica_metatype _res = NULL;
+      modelica_string _id = NULL;
+      modelica_metatype _cmtOpt = NULL;
+      modelica_metatype _cmt = NULL;
+      modelica_metatype _rest = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _res has no default value.
+      // _id has no default value.
+      // _cmtOpt has no default value.
+      // _cmt has no default value.
+      // _rest has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta6 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = tmpMeta6;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta7 = MMC_CAR(tmp4_1);
+          tmpMeta8 = MMC_CDR(tmp4_1);
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta7, 2);
+          tmpMeta10 = OMC_BOX_FIELD(tmpMeta7, 3);
+          _id = tmpMeta9;
+          _cmtOpt = tmpMeta10;
+          _rest = tmpMeta8;
+          /* Pattern matching succeeded */
+          _cmt = omc_AbsynToSCode_translateComment(threadData, _cmtOpt);
+
+          _res = omc_AbsynToSCode_translateEnumlist(threadData, _rest);
+          tmpMeta12 = omc_mk_box3(3, &SCode_Enum_ENUM__desc, _id, _cmt);
+          tmpMeta11 = mmc_mk_cons(tmpMeta12, _res);
+          tmpMeta1 = tmpMeta11;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outEnumLst = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outEnumLst;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_AbsynToSCode_translateAlternativeExternalAnnotation_whitelist__mod(threadData_t *threadData, modelica_metatype _submod)
+{
+  modelica_boolean _keep;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _keep has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = (OMC_BOX_FIELD(_submod, 2));
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 6; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (7 != omc_string_len(tmp4_1) || strcmp(omc_string_data(_OMC_LIT93), omc_string_data(tmp4_1)) != 0) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          if (7 != omc_string_len(tmp4_1) || strcmp(omc_string_data(_OMC_LIT94), omc_string_data(tmp4_1)) != 0) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 2: {
+          if (16 != omc_string_len(tmp4_1) || strcmp(omc_string_data(_OMC_LIT95), omc_string_data(tmp4_1)) != 0) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 3: {
+          if (15 != omc_string_len(tmp4_1) || strcmp(omc_string_data(_OMC_LIT96), omc_string_data(tmp4_1)) != 0) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 4: {
+          if (7 != omc_string_len(tmp4_1) || strcmp(omc_string_data(_OMC_LIT97), omc_string_data(tmp4_1)) != 0) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 5: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _keep = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _keep;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateAlternativeExternalAnnotation_whitelist__mod(threadData_t *threadData, modelica_metatype _submod)
+{
+  modelica_boolean _keep;
+  modelica_metatype out_keep;
+  _keep = omc_AbsynToSCode_translateAlternativeExternalAnnotation_whitelist__mod(threadData, _submod);
+  out_keep = omc_mk_icon(_keep);
+  return out_keep;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateAlternativeExternalAnnotation(threadData_t *threadData, modelica_metatype _decl, modelica_metatype _comment, modelica_metatype _info)
+{
+  modelica_metatype _outDecl = NULL;
+  modelica_metatype _ext_decl = NULL;
+  modelica_metatype _ann = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outDecl has no default value.
+  // _ext_decl has no default value.
+  // _ann has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_metatype tmp4_2;
+    tmp4_1 = _decl;
+    tmp4_2 = _comment;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_2, 2);
+          if (optionNone(tmpMeta6)) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 1);
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 1);
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta8, 6);
+          if (!optionNone(tmpMeta9)) goto tmp3_end;
+          _ann = tmpMeta7;
+          _ext_decl = tmpMeta8;
+          /* Pattern matching succeeded */
+          tmpMeta10 = MMC_TAGPTR(mmc_alloc_words(3));
+          memcpy(MMC_UNTAGPTR(tmpMeta10), MMC_UNTAGPTR(_ann), 3*sizeof(modelica_metatype));
+          ((modelica_metatype*)MMC_UNTAGPTR(tmpMeta10))[2] = omc_SCodeUtil_filterSubMods(threadData, (OMC_BOX_FIELD(_ann, 2)), boxvar_AbsynToSCode_translateAlternativeExternalAnnotation_whitelist__mod);
+          _ann = tmpMeta10;
+
+          if((!omc_SCodeUtil_isEmptyMod(threadData, (OMC_BOX_FIELD(_ann, 2)))))
+          {
+            if(omc_Config_languageStandardAtLeast(threadData, 6))
+            {
+              tmpMeta11 = MMC_REFSTRUCTLIT(mmc_nil);
+              omc_Error_addSourceMessage(threadData, _OMC_LIT100, tmpMeta11, _info);
+            }
+
+            tmpMeta12 = MMC_TAGPTR(mmc_alloc_words(7));
+            memcpy(MMC_UNTAGPTR(tmpMeta12), MMC_UNTAGPTR(_ext_decl), 7*sizeof(modelica_metatype));
+            ((modelica_metatype*)MMC_UNTAGPTR(tmpMeta12))[6] = mmc_mk_some(_ann);
+            _ext_decl = tmpMeta12;
+          }
+          tmpMeta1 = mmc_mk_some(_ext_decl);
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _decl;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outDecl = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outDecl;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClassdef(threadData_t *threadData, modelica_metatype _inClassDef, modelica_metatype _info, modelica_metatype _re, modelica_metatype *out_outComment)
+{
+  modelica_metatype _outClassDef = NULL;
+  modelica_metatype _outComment = NULL;
+  modelica_metatype omc_ret_;
+  modelica_metatype tmpMeta[2] __attribute__((unused)) = {0};
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outClassDef has no default value.
+  // _outComment has no default value.
+  
+  
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inClassDef;
+    {
+      modelica_metatype _mod = NULL;
+      modelica_metatype _t = NULL;
+      modelica_metatype _attr = NULL;
+      modelica_metatype _a = NULL;
+      modelica_metatype _cmod = NULL;
+      modelica_metatype _cmt = NULL;
+      modelica_metatype _cmtString = NULL;
+      modelica_metatype _els = NULL;
+      modelica_metatype _tvels = NULL;
+      modelica_metatype _eqs = NULL;
+      modelica_metatype _initeqs = NULL;
+      modelica_metatype _als = NULL;
+      modelica_metatype _initals = NULL;
+      modelica_metatype _cos = NULL;
+      modelica_metatype _decl = NULL;
+      modelica_metatype _parts = NULL;
+      modelica_metatype _vars = NULL;
+      modelica_metatype _lst_1 = NULL;
+      modelica_metatype _lst = NULL;
+      modelica_metatype _scodeCmt = NULL;
+      modelica_metatype _path = NULL;
+      modelica_metatype _pathLst = NULL;
+      modelica_metatype _typeVars = NULL;
+      modelica_metatype _scodeAttr = NULL;
+      modelica_metatype _classAttrs = NULL;
+      modelica_metatype _ann = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _mod has no default value.
+      // _t has no default value.
+      // _attr has no default value.
+      // _a has no default value.
+      // _cmod has no default value.
+      // _cmt has no default value.
+      // _cmtString has no default value.
+      // _els has no default value.
+      // _tvels has no default value.
+      // _eqs has no default value.
+      // _initeqs has no default value.
+      // _als has no default value.
+      // _initals has no default value.
+      // _cos has no default value.
+      // _decl has no default value.
+      // _parts has no default value.
+      // _vars has no default value.
+      // _lst_1 has no default value.
+      // _lst has no default value.
+      // _scodeCmt has no default value.
+      // _path has no default value.
+      // _pathLst has no default value.
+      // _typeVars has no default value.
+      // _scodeAttr has no default value.
+      // _classAttrs has no default value.
+      // _ann has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 8; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 5);
+          _t = tmpMeta6;
+          _attr = tmpMeta7;
+          _a = tmpMeta8;
+          _cmt = tmpMeta9;
+          /* Pattern matching succeeded */
+          omc_AbsynToSCode_checkTypeSpec(threadData, _t, _info);
+
+          tmpMeta10 = omc_mk_box3(3, &Absyn_Modification_CLASSMOD__desc, _a, _OMC_LIT52);
+          _mod = omc_AbsynToSCode_translateMod(threadData, mmc_mk_some(tmpMeta10), _OMC_LIT49, _OMC_LIT26, mmc_mk_none(), _info, 0 /* false */);
+
+          tmpMeta11 = MMC_REFSTRUCTLIT(mmc_nil);
+          _scodeAttr = omc_AbsynToSCode_translateAttributes(threadData, _attr, tmpMeta11);
+
+          _scodeCmt = omc_AbsynToSCode_translateComment(threadData, _cmt);
+          tmpMeta12 = omc_mk_box4(5, &SCode_ClassDef_DERIVED__desc, _t, _mod, _scodeAttr);
+          tmpMeta[0+0] = tmpMeta12;
+          tmpMeta[0+1] = _scodeCmt;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta22;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,5) == 0) goto tmp3_end;
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta15 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta16 = OMC_BOX_FIELD(tmp4_1, 5);
+          tmpMeta17 = OMC_BOX_FIELD(tmp4_1, 6);
+          _typeVars = tmpMeta13;
+          _classAttrs = tmpMeta14;
+          _parts = tmpMeta15;
+          _ann = tmpMeta16;
+          _cmtString = tmpMeta17;
+          /* Pattern matching succeeded */
+          { /* match expression */
+            modelica_metatype tmp21_1;
+            tmp21_1 = _re;
+            {
+              int tmp21;
+              {
+                switch (MMC_SWITCH_CAST(valueConstructor(tmp21_1))) {
+                case 20: {
+                  
+                  /* Pattern matching succeeded */
+                  tmpMeta18 = omc_List_union(threadData, _typeVars, (OMC_BOX_FIELD(_re, 6)));
+                  goto tmp20_done;
+                }
+                case 21: {
+                  
+                  /* Pattern matching succeeded */
+                  tmpMeta18 = omc_List_union(threadData, _typeVars, (OMC_BOX_FIELD(_re, 2)));
+                  goto tmp20_done;
+                }
+                default:
+                tmp20_default: OMC_LABEL_UNUSED; {
+                  
+                  /* Pattern matching succeeded */
+                  tmpMeta18 = _typeVars;
+                  goto tmp20_done;
+                }
+                }
+                goto tmp20_end;
+                tmp20_end: ;
+              }
+              goto goto_19;
+              goto_19:;
+              goto goto_2;
+              goto tmp20_done;
+              tmp20_done:;
+            }
+          }
+          _typeVars = tmpMeta18;
+
+          _tvels = omc_List_map1(threadData, _typeVars, boxvar_AbsynToSCode_makeTypeVarElement, _info);
+
+          _els = omc_AbsynToSCode_translateClassdefElements(threadData, _parts);
+
+          _els = listAppend(_tvels, _els);
+
+          _eqs = omc_AbsynToSCode_translateClassdefEquations(threadData, _parts);
+
+          _initeqs = omc_AbsynToSCode_translateClassdefInitialequations(threadData, _parts);
+
+          _als = omc_AbsynToSCode_translateClassdefAlgorithms(threadData, _parts);
+
+          _initals = omc_AbsynToSCode_translateClassdefInitialalgorithms(threadData, _parts);
+
+          _cos = omc_AbsynToSCode_translateClassdefConstraints(threadData, _parts);
+
+          _scodeCmt = omc_AbsynToSCode_translateCommentList(threadData, _ann, _cmtString);
+
+          _decl = omc_AbsynToSCode_translateClassdefExternaldecls(threadData, _parts);
+
+          _decl = omc_AbsynToSCode_translateAlternativeExternalAnnotation(threadData, _decl, _scodeCmt, _info);
+          tmpMeta22 = omc_mk_box9(3, &SCode_ClassDef_PARTS__desc, _els, _eqs, _initeqs, _als, _initals, _cos, _classAttrs, _decl);
+          tmpMeta[0+0] = tmpMeta22;
+          tmpMeta[0+1] = _scodeCmt;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta23;
+          modelica_metatype tmpMeta24;
+          modelica_metatype tmpMeta25;
+          modelica_metatype tmpMeta26;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,2) == 0) goto tmp3_end;
+          tmpMeta23 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta23,0,1) == 0) goto tmp3_end;
+          tmpMeta24 = OMC_BOX_FIELD(tmpMeta23, 2);
+          tmpMeta25 = OMC_BOX_FIELD(tmp4_1, 3);
+          _lst = tmpMeta24;
+          _cmt = tmpMeta25;
+          /* Pattern matching succeeded */
+          _lst_1 = omc_AbsynToSCode_translateEnumlist(threadData, _lst);
+
+          _scodeCmt = omc_AbsynToSCode_translateComment(threadData, _cmt);
+          tmpMeta26 = omc_mk_box2(6, &SCode_ClassDef_ENUMERATION__desc, _lst_1);
+          tmpMeta[0+0] = tmpMeta26;
+          tmpMeta[0+1] = _scodeCmt;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta27;
+          modelica_metatype tmpMeta28;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,2) == 0) goto tmp3_end;
+          tmpMeta27 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta27,1,0) == 0) goto tmp3_end;
+          tmpMeta28 = OMC_BOX_FIELD(tmp4_1, 3);
+          _cmt = tmpMeta28;
+          /* Pattern matching succeeded */
+          _scodeCmt = omc_AbsynToSCode_translateComment(threadData, _cmt);
+          tmpMeta[0+0] = _OMC_LIT101;
+          tmpMeta[0+1] = _scodeCmt;
+          goto tmp3_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta29;
+          modelica_metatype tmpMeta30;
+          modelica_metatype tmpMeta31;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,3,2) == 0) goto tmp3_end;
+          tmpMeta29 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta30 = OMC_BOX_FIELD(tmp4_1, 3);
+          _pathLst = tmpMeta29;
+          _cmt = tmpMeta30;
+          /* Pattern matching succeeded */
+          _scodeCmt = omc_AbsynToSCode_translateComment(threadData, _cmt);
+          tmpMeta31 = omc_mk_box2(7, &SCode_ClassDef_OVERLOAD__desc, _pathLst);
+          tmpMeta[0+0] = tmpMeta31;
+          tmpMeta[0+1] = _scodeCmt;
+          goto tmp3_done;
+        }
+        case 5: {
+          modelica_metatype tmpMeta32;
+          modelica_metatype tmpMeta33;
+          modelica_metatype tmpMeta34;
+          modelica_metatype tmpMeta35;
+          modelica_metatype tmpMeta36;
+          modelica_metatype tmpMeta37;
+          modelica_metatype tmpMeta38;
+          modelica_metatype tmpMeta39;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,4,5) == 0) goto tmp3_end;
+          tmpMeta32 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta33 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta34 = OMC_BOX_FIELD(tmp4_1, 5);
+          tmpMeta35 = OMC_BOX_FIELD(tmp4_1, 6);
+          _cmod = tmpMeta32;
+          _cmtString = tmpMeta33;
+          _parts = tmpMeta34;
+          _ann = tmpMeta35;
+          /* Pattern matching succeeded */
+          _els = omc_AbsynToSCode_translateClassdefElements(threadData, _parts);
+
+          _eqs = omc_AbsynToSCode_translateClassdefEquations(threadData, _parts);
+
+          _initeqs = omc_AbsynToSCode_translateClassdefInitialequations(threadData, _parts);
+
+          _als = omc_AbsynToSCode_translateClassdefAlgorithms(threadData, _parts);
+
+          _initals = omc_AbsynToSCode_translateClassdefInitialalgorithms(threadData, _parts);
+
+          _cos = omc_AbsynToSCode_translateClassdefConstraints(threadData, _parts);
+
+          tmpMeta36 = omc_mk_box3(3, &Absyn_Modification_CLASSMOD__desc, _cmod, _OMC_LIT52);
+          _mod = omc_AbsynToSCode_translateMod(threadData, mmc_mk_some(tmpMeta36), _OMC_LIT49, _OMC_LIT26, mmc_mk_none(), _OMC_LIT75, 0 /* false */);
+
+          _scodeCmt = omc_AbsynToSCode_translateCommentList(threadData, _ann, _cmtString);
+
+          _decl = omc_AbsynToSCode_translateClassdefExternaldecls(threadData, _parts);
+
+          _decl = omc_AbsynToSCode_translateAlternativeExternalAnnotation(threadData, _decl, _scodeCmt, _info);
+          tmpMeta37 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta38 = omc_mk_box9(3, &SCode_ClassDef_PARTS__desc, _els, _eqs, _initeqs, _als, _initals, _cos, tmpMeta37, _decl);
+          tmpMeta39 = omc_mk_box3(4, &SCode_ClassDef_CLASS__EXTENDS__desc, _mod, tmpMeta38);
+          tmpMeta[0+0] = tmpMeta39;
+          tmpMeta[0+1] = _scodeCmt;
+          goto tmp3_done;
+        }
+        case 6: {
+          modelica_metatype tmpMeta40;
+          modelica_metatype tmpMeta41;
+          modelica_metatype tmpMeta42;
+          modelica_metatype tmpMeta43;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,5,3) == 0) goto tmp3_end;
+          tmpMeta40 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta41 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta42 = OMC_BOX_FIELD(tmp4_1, 4);
+          _path = tmpMeta40;
+          _vars = tmpMeta41;
+          _cmt = tmpMeta42;
+          /* Pattern matching succeeded */
+          _scodeCmt = omc_AbsynToSCode_translateComment(threadData, _cmt);
+          tmpMeta43 = omc_mk_box3(8, &SCode_ClassDef_PDER__desc, _path, _vars);
+          tmpMeta[0+0] = tmpMeta43;
+          tmpMeta[0+1] = _scodeCmt;
+          goto tmp3_done;
+        }
+        case 7: {
+          
+          /* Pattern matching succeeded */
+          omc_Error_addMessage(threadData, _OMC_LIT55, _OMC_LIT103);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outClassDef = tmpMeta[0+0];
+  _outComment = tmpMeta[0+1];
+  _return: OMC_LABEL_UNUSED
+  if (out_outComment) { *out_outComment = _outComment; }
+  omc_ret_ = _outClassDef;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateConnectorType(threadData_t *threadData, modelica_boolean _inFlow, modelica_boolean _inStream)
+{
+  modelica_metatype _outType = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outType has no default value.
+  { /* match expression */
+    modelica_boolean tmp4_1;modelica_boolean tmp4_2;
+    tmp4_1 = _inFlow;
+    tmp4_2 = _inStream;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 4; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (0 /* false */ != tmp4_1) goto tmp3_end;
+          if (0 /* false */ != tmp4_2) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT33;
+          goto tmp3_done;
+        }
+        case 1: {
+          if (1 /* true */ != tmp4_1) goto tmp3_end;
+          if (0 /* false */ != tmp4_2) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT104;
+          goto tmp3_done;
+        }
+        case 2: {
+          if (0 /* false */ != tmp4_1) goto tmp3_end;
+          if (1 /* true */ != tmp4_2) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT105;
+          goto tmp3_done;
+        }
+        case 3: {
+          if (1 /* true */ != tmp4_1) goto tmp3_end;
+          if (1 /* true */ != tmp4_2) goto tmp3_end;
+          /* Pattern matching succeeded */
+          omc_Error_addMessage(threadData, _OMC_LIT55, _OMC_LIT107);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outType = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outType;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateConnectorType(threadData_t *threadData, modelica_metatype _inFlow, modelica_metatype _inStream)
+{
+  modelica_integer tmp1;
+  modelica_integer tmp2;
+  modelica_metatype _outType = NULL;
+  tmp1 = omc_unbox_integer(_inFlow);
+  tmp2 = omc_unbox_integer(_inStream);
+  _outType = omc_AbsynToSCode_translateConnectorType(threadData, tmp1, tmp2);
+  /* skip box _outType; SCode.ConnectorType */
+  return _outType;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateAttributes(threadData_t *threadData, modelica_metatype _inEA, modelica_metatype _extraArrayDim)
+{
+  modelica_metatype _outA = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outA has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_metatype tmp4_2;
+    tmp4_1 = _inEA;
+    tmp4_2 = _extraArrayDim;
+    {
+      modelica_boolean _f;
+      modelica_boolean _s;
+      modelica_metatype _v = NULL;
+      modelica_metatype _p = NULL;
+      modelica_metatype _adim = NULL;
+      modelica_metatype _extraADim = NULL;
+      modelica_metatype _dir = NULL;
+      modelica_metatype _fi = NULL;
+      modelica_metatype _ct = NULL;
+      modelica_metatype _sp = NULL;
+      modelica_metatype _sv = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _f has no default value.
+      // _s has no default value.
+      // _v has no default value.
+      // _p has no default value.
+      // _adim has no default value.
+      // _extraADim has no default value.
+      // _dir has no default value.
+      // _fi has no default value.
+      // _ct has no default value.
+      // _sp has no default value.
+      // _sv has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 1; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_integer tmp7;
+          modelica_metatype tmpMeta8;
+          modelica_integer tmp9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmp7 = omc_unbox_integer(tmpMeta6);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmp9 = omc_unbox_integer(tmpMeta8);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 5);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 6);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 7);
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_1, 8);
+          
+          _f = tmp7  /* pattern as ty=Boolean */;
+          _s = tmp9  /* pattern as ty=Boolean */;
+          _p = tmpMeta10;
+          _v = tmpMeta11;
+          _dir = tmpMeta12;
+          _fi = tmpMeta13;
+          _adim = tmpMeta14;
+          _extraADim = tmp4_2;
+          /* Pattern matching succeeded */
+          _ct = omc_AbsynToSCode_translateConnectorType(threadData, _f, _s);
+
+          _sv = omc_AbsynToSCode_translateVariability(threadData, _v);
+
+          _sp = omc_AbsynToSCode_translateParallelism(threadData, _p);
+
+          _adim = listAppend(_extraADim, _adim);
+          tmpMeta15 = omc_mk_box7(3, &SCode_Attributes_ATTR__desc, _adim, _ct, _sp, _sv, _dir, _fi);
+          tmpMeta1 = tmpMeta15;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outA = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outA;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_AbsynToSCode_containsExternalFuncDecl(threadData_t *threadData, modelica_metatype _inClass)
+{
+  modelica_boolean _outBoolean;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outBoolean has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inClass;
+    {
+      modelica_metatype _parts = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _parts has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 7);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,0,5) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 4);
+          
+          _parts = tmpMeta7;
+          /* Pattern matching succeeded */
+          tmp1 = omc_List_any(threadData, _parts, boxvar_AbsynUtil_isExternalPart);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 7);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta8,4,5) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta8, 5);
+          
+          _parts = tmpMeta9;
+          /* Pattern matching succeeded */
+          tmp1 = omc_List_any(threadData, _parts, boxvar_AbsynUtil_isExternalPart);
+          goto tmp3_done;
+        }
+        case 2: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outBoolean = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outBoolean;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_containsExternalFuncDecl(threadData_t *threadData, modelica_metatype _inClass)
+{
+  modelica_boolean _outBoolean;
+  modelica_metatype out_outBoolean;
+  _outBoolean = omc_AbsynToSCode_containsExternalFuncDecl(threadData, _inClass);
+  out_outBoolean = omc_mk_icon(_outBoolean);
+  return out_outBoolean;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_translateRestriction(threadData_t *threadData, modelica_metatype _inClass, modelica_metatype _inRestriction)
+{
+  modelica_metatype _outRestriction = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outRestriction has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_metatype tmp4_2;
+    tmp4_1 = _inClass;
+    tmp4_2 = _inRestriction;
+    {
+      modelica_metatype _d = NULL;
+      modelica_metatype _name = NULL;
+      modelica_integer _index;
+      modelica_boolean _singleton;
+      modelica_boolean _moved;
+      modelica_metatype _purity = NULL;
+      modelica_metatype _typeVars = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _d has no default value.
+      // _name has no default value.
+      // _index has no default value.
+      // _singleton has no default value.
+      // _moved has no default value.
+      // _purity has no default value.
+      // _typeVars has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 25; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_boolean tmp12;
+          modelica_metatype tmpMeta13;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,9,1) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_2, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,0,1) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 2);
+          
+          _purity = tmpMeta7;
+          _d = tmp4_1;
+          /* Pattern matching succeeded */
+          tmp12 = (modelica_boolean)omc_AbsynToSCode_containsExternalFuncDecl(threadData, _d);
+          if(tmp12)
+          {
+            tmpMeta8 = omc_mk_box2(4, &SCode_FunctionRestriction_FR__EXTERNAL__FUNCTION__desc, _purity);
+            tmpMeta9 = omc_mk_box2(12, &SCode_Restriction_R__FUNCTION__desc, tmpMeta8);
+            tmpMeta13 = tmpMeta9;
+          }
+          else
+          {
+            tmpMeta10 = omc_mk_box2(3, &SCode_FunctionRestriction_FR__NORMAL__FUNCTION__desc, _purity);
+            tmpMeta11 = omc_mk_box2(12, &SCode_Restriction_R__FUNCTION__desc, tmpMeta10);
+            tmpMeta13 = tmpMeta11;
+          }
+          tmpMeta1 = tmpMeta13;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta14;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,9,1) == 0) goto tmp3_end;
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_2, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta14,1,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT109;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta15;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,9,1) == 0) goto tmp3_end;
+          tmpMeta15 = OMC_BOX_FIELD(tmp4_2, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta15,2,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT111;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta16;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,9,1) == 0) goto tmp3_end;
+          tmpMeta16 = OMC_BOX_FIELD(tmp4_2, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta16,3,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT113;
+          goto tmp3_done;
+        }
+        case 4: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,0,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT114;
+          goto tmp3_done;
+        }
+        case 5: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,1,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT115;
+          goto tmp3_done;
+        }
+        case 6: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,2,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT116;
+          goto tmp3_done;
+        }
+        case 7: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,3,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT117;
+          goto tmp3_done;
+        }
+        case 8: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,11,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT118;
+          goto tmp3_done;
+        }
+        case 9: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,4,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT119;
+          goto tmp3_done;
+        }
+        case 10: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,5,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT120;
+          goto tmp3_done;
+        }
+        case 11: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,6,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          omc_System_setHasExpandableConnectors(threadData, 1 /* true */);
+          tmpMeta1 = _OMC_LIT121;
+          goto tmp3_done;
+        }
+        case 12: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,10,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT76;
+          goto tmp3_done;
+        }
+        case 13: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,7,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT47;
+          goto tmp3_done;
+        }
+        case 14: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,8,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT122;
+          goto tmp3_done;
+        }
+        case 15: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,12,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT123;
+          goto tmp3_done;
+        }
+        case 16: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,13,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT124;
+          goto tmp3_done;
+        }
+        case 17: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,14,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT125;
+          goto tmp3_done;
+        }
+        case 18: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,15,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT126;
+          goto tmp3_done;
+        }
+        case 19: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,16,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT127;
+          goto tmp3_done;
+        }
+        case 20: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,18,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT128;
+          goto tmp3_done;
+        }
+        case 21: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,17,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT129;
+          goto tmp3_done;
+        }
+        case 22: {
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_integer tmp19;
+          modelica_metatype tmpMeta20;
+          modelica_integer tmp21;
+          modelica_metatype tmpMeta22;
+          modelica_integer tmp23;
+          modelica_metatype tmpMeta24;
+          modelica_metatype tmpMeta25;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,20,5) == 0) goto tmp3_end;
+          tmpMeta17 = OMC_BOX_FIELD(tmp4_2, 2);
+          tmpMeta18 = OMC_BOX_FIELD(tmp4_2, 3);
+          tmp19 = omc_unbox_integer(tmpMeta18);
+          tmpMeta20 = OMC_BOX_FIELD(tmp4_2, 4);
+          tmp21 = omc_unbox_integer(tmpMeta20);
+          tmpMeta22 = OMC_BOX_FIELD(tmp4_2, 5);
+          tmp23 = omc_unbox_integer(tmpMeta22);
+          tmpMeta24 = OMC_BOX_FIELD(tmp4_2, 6);
+          
+          _name = tmpMeta17;
+          _index = tmp19  /* pattern as ty=Integer */;
+          _singleton = tmp21  /* pattern as ty=Boolean */;
+          _moved = tmp23  /* pattern as ty=Boolean */;
+          _typeVars = tmpMeta24;
+          /* Pattern matching succeeded */
+          tmpMeta25 = omc_mk_box6(20, &SCode_Restriction_R__METARECORD__desc, _name, omc_mk_integer(_index), omc_mk_boolean(_singleton), omc_mk_boolean(_moved), _typeVars);
+          tmpMeta1 = tmpMeta25;
+          goto tmp3_done;
+        }
+        case 23: {
+          modelica_metatype tmpMeta26;
+          modelica_metatype tmpMeta27;
+          modelica_metatype tmpMeta28;
+          tmpMeta26 = OMC_BOX_FIELD(tmp4_1, 7);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta26,0,5) == 0) goto tmp3_end;
+          tmpMeta27 = OMC_BOX_FIELD(tmpMeta26, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,19,0) == 0) goto tmp3_end;
+          _typeVars = tmpMeta27;
+          /* Pattern matching succeeded */
+          tmpMeta28 = omc_mk_box2(21, &SCode_Restriction_R__UNIONTYPE__desc, _typeVars);
+          tmpMeta1 = tmpMeta28;
+          goto tmp3_done;
+        }
+        case 24: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,19,0) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT130;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outRestriction = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outRestriction;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_getListofQualOperatorFuncsfromOperator(threadData_t *threadData, modelica_metatype _inOperator)
+{
+  modelica_metatype _outNames = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outNames has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inOperator;
+    {
+      modelica_metatype _els = NULL;
+      modelica_string _opername = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _els has no default value.
+      // _opername has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,8) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 6);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,6,0) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 7);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta8,0,8) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta8, 2);
+          
+          _opername = tmpMeta6;
+          _els = tmpMeta9;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_List_map1(threadData, _els, boxvar_AbsynToSCode_getOperatorQualName, _opername);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,8) == 0) goto tmp3_end;
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 6);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta11,9,1) == 0) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmpMeta11, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta12,2,0) == 0) goto tmp3_end;
+          
+          _opername = tmpMeta10;
+          /* Pattern matching succeeded */
+          tmpMeta14 = omc_mk_box2(4, &Absyn_Path_IDENT__desc, _opername);
+          tmpMeta13 = mmc_mk_cons(tmpMeta14, MMC_REFSTRUCTLIT(mmc_nil));
+          tmpMeta1 = tmpMeta13;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outNames = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outNames;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_getOperatorQualName(threadData_t *threadData, modelica_metatype _inOperatorFunction, modelica_string _operName)
+{
+  modelica_metatype _outName = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outName has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_string tmp4_2;
+    tmp4_1 = _inOperatorFunction;
+    tmp4_2 = _operName;
+    {
+      modelica_string _name = NULL;
+      modelica_string _opname = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _name has no default value.
+      // _opname has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 1; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,8) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 6);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,9,1) == 0) goto tmp3_end;
+          
+          _name = tmpMeta6;
+          _opname = tmp4_2;
+          /* Pattern matching succeeded */
+          tmpMeta8 = omc_mk_box2(4, &Absyn_Path_IDENT__desc, _opname);
+          tmpMeta9 = omc_mk_box2(4, &Absyn_Path_IDENT__desc, _name);
+          tmpMeta1 = omc_AbsynUtil_joinPaths(threadData, tmpMeta8, tmpMeta9);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outName = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outName;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_getOperatorGivenName(threadData_t *threadData, modelica_metatype _inOperatorFunction)
+{
+  modelica_metatype _outName = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outName has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inOperatorFunction;
+    {
+      modelica_string _name = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _name has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 1; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,8) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 6);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,9,1) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta7, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta8,2,0) == 0) goto tmp3_end;
+          
+          _name = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta9 = omc_mk_box2(4, &Absyn_Path_IDENT__desc, _name);
+          tmpMeta1 = tmpMeta9;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outName = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outName;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_translateOperatorDef(threadData_t *threadData, modelica_metatype _inClassDef, modelica_string _operatorName, modelica_metatype _info, modelica_metatype *out_cmt)
+{
+  modelica_metatype _outOperDef = NULL;
+  modelica_metatype _cmt = NULL;
+  modelica_metatype omc_ret_;
+  modelica_metatype tmpMeta[2] __attribute__((unused)) = {0};
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outOperDef has no default value.
+  // _cmt has no default value.
+  
+  
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inClassDef;
+    {
+      modelica_metatype _cmtString = NULL;
+      modelica_metatype _els = NULL;
+      modelica_metatype _parts = NULL;
+      modelica_metatype _aann = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cmtString has no default value.
+      // _els has no default value.
+      // _parts has no default value.
+      // _aann has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,5) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 5);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 6);
+          _parts = tmpMeta6;
+          _aann = tmpMeta7;
+          _cmtString = tmpMeta8;
+          /* Pattern matching succeeded */
+          _els = omc_AbsynToSCode_translateClassdefElements(threadData, _parts);
+
+          _cmt = omc_AbsynToSCode_translateCommentList(threadData, _aann, _cmtString);
+          tmpMeta9 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta10 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta11 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta12 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta13 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta14 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta15 = omc_mk_box9(3, &SCode_ClassDef_PARTS__desc, _els, tmpMeta9, tmpMeta10, tmpMeta11, tmpMeta12, tmpMeta13, tmpMeta14, mmc_mk_none());
+          tmpMeta[0+0] = tmpMeta15;
+          tmpMeta[0+1] = _cmt;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          omc_Error_addSourceMessage(threadData, _OMC_LIT55, _OMC_LIT132, _info);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outOperDef = tmpMeta[0+0];
+  _cmt = tmpMeta[0+1];
+  _return: OMC_LABEL_UNUSED
+  if (out_cmt) { *out_cmt = _cmt; }
+  omc_ret_ = _outOperDef;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_AbsynToSCode_translateClass2(threadData_t *threadData, modelica_metatype _inClass, modelica_integer _inNumMessages)
+{
+  modelica_metatype _outClass = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outClass has no default value.
+  { /* matchcontinue expression */
+    volatile modelica_metatype tmp4_1;
+    tmp4_1 = _inClass;
+    {
+      modelica_metatype _d_1 = NULL;
+      modelica_metatype _r_1 = NULL;
+      modelica_metatype _c = NULL;
+      modelica_string _n = NULL;
+      modelica_boolean _p;
+      modelica_boolean _f;
+      modelica_boolean _e;
+      modelica_metatype _r = NULL;
+      modelica_metatype _d = NULL;
+      modelica_metatype _file_info = NULL;
+      modelica_metatype _sFin = NULL;
+      modelica_metatype _sEnc = NULL;
+      modelica_metatype _sPar = NULL;
+      modelica_metatype _cmt = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _d_1 has no default value.
+      // _r_1 has no default value.
+      // _c has no default value.
+      // _n has no default value.
+      // _p has no default value.
+      // _f has no default value.
+      // _e has no default value.
+      // _r has no default value.
+      // _d has no default value.
+      // _file_info has no default value.
+      // _sFin has no default value.
+      // _sEnc has no default value.
+      // _sPar has no default value.
+      // _cmt has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_integer tmp8;
+          modelica_metatype tmpMeta9;
+          modelica_integer tmp10;
+          modelica_metatype tmpMeta11;
+          modelica_integer tmp12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmp8 = omc_unbox_integer(tmpMeta7);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmp10 = omc_unbox_integer(tmpMeta9);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 5);
+          tmp12 = omc_unbox_integer(tmpMeta11);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 6);
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_1, 7);
+          tmpMeta15 = OMC_BOX_FIELD(tmp4_1, 11);
+          _c = tmp4_1;
+          _n = tmpMeta6;
+          _p = tmp8  /* pattern as ty=Boolean */;
+          _f = tmp10  /* pattern as ty=Boolean */;
+          _e = tmp12  /* pattern as ty=Boolean */;
+          _r = tmpMeta13;
+          _d = tmpMeta14;
+          _file_info = tmpMeta15;
+          /* Pattern matching succeeded */
+          _r_1 = omc_AbsynToSCode_translateRestriction(threadData, _c, _r);
+
+          _d_1 = omc_AbsynToSCode_translateClassdef(threadData, _d, _file_info, _r_1 ,&_cmt);
+
+          _sFin = omc_SCodeUtil_boolFinal(threadData, _f);
+
+          _sEnc = omc_SCodeUtil_boolEncapsulated(threadData, _e);
+
+          _sPar = omc_SCodeUtil_boolPartial(threadData, _p);
+          tmpMeta16 = omc_mk_box6(3, &SCode_Prefixes_PREFIXES__desc, _OMC_LIT39, _OMC_LIT40, _sFin, _OMC_LIT42, _OMC_LIT43);
+          tmpMeta17 = omc_mk_box9(5, &SCode_Element_CLASS__desc, _n, tmpMeta16, _sEnc, _sPar, _r_1, _d_1, _cmt, _file_info);
+          tmpMeta1 = tmpMeta17;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          modelica_boolean tmp20;
+          modelica_string tmp21;
+          modelica_metatype tmpMeta22;
+          tmpMeta18 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta19 = OMC_BOX_FIELD(tmp4_1, 11);
+          _n = tmpMeta18;
+          _file_info = tmpMeta19;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp20 = (omc_Error_getNumMessages(threadData) == _inNumMessages);
+          if (1 /* true */ != tmp20) goto goto_2;
+
+          tmp21 = stringAppend(_OMC_LIT133,_n);
+          omc_string_store(&(_n), tmp21);
+
+          tmpMeta22 = mmc_mk_cons(_n, MMC_REFSTRUCTLIT(mmc_nil));
+          omc_Error_addSourceMessage(threadData, _OMC_LIT55, tmpMeta22, _file_info);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 2) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _outClass = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outClass;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_AbsynToSCode_translateClass2(threadData_t *threadData, modelica_metatype _inClass, modelica_metatype _inNumMessages)
+{
+  modelica_integer tmp1;
+  modelica_metatype _outClass = NULL;
+  tmp1 = omc_unbox_integer(_inNumMessages);
+  _outClass = omc_AbsynToSCode_translateClass2(threadData, _inClass, tmp1);
+  /* skip box _outClass; SCode.Element */
+  return _outClass;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_translateClass(threadData_t *threadData, modelica_metatype _inClass)
+{
+  modelica_metatype _outClass = NULL;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outClass has no default value.
+  _outClass = omc_AbsynToSCode_translateClass2(threadData, _inClass, omc_Error_getNumMessages(threadData));
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outClass;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_AbsynToSCode_translateAbsyn2SCode(threadData_t *threadData, modelica_metatype _inProgram)
+{
+  modelica_metatype _outProgram = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outProgram has no default value.
+  { /* match expression */
+    {
+      modelica_metatype _inClasses = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _inClasses has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 1; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          /* Pattern matching succeeded */
+          omc_BackendInterface_initInstHashTable(threadData);
+
+          /* Pattern-matching assignment */
+          tmpMeta6 = omc_MetaUtil_createMetaClassesInProgram(threadData, _inProgram);
+          tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 2);
+          _inClasses = tmpMeta7;
+
+          omc_System_setHasInnerOuterDefinitions(threadData, 0 /* false */);
+
+          omc_System_setHasExpandableConnectors(threadData, 0 /* false */);
+
+          omc_System_setHasOverconstrainedConnectors(threadData, 0 /* false */);
+
+          omc_System_setHasStreamConnectors(threadData, 0 /* false */);
+          {
+            modelica_metatype __omcQ_24tmpVar11;
+            modelica_metatype* tmp9;
+            modelica_metatype tmpMeta10;
+            modelica_metatype __omcQ_24tmpVar10;
+            modelica_integer tmp11;
+            modelica_metatype _c_loopVar = 0;
+            modelica_metatype _c;
+            _c_loopVar = _inClasses;
+            tmpMeta10 = MMC_REFSTRUCTLIT(mmc_nil);
+            __omcQ_24tmpVar11 = tmpMeta10; /* defaultValue */
+            tmp9 = &__omcQ_24tmpVar11;
+            while(1) {
+              tmp11 = 1;
+              if (!listEmpty(_c_loopVar)) {
+                _c = MMC_CAR(_c_loopVar);
+                _c_loopVar = MMC_CDR(_c_loopVar);
+                tmp11--;
+              }
+              if (tmp11 == 0) {
+                __omcQ_24tmpVar10 = omc_AbsynToSCode_translateClass(threadData, _c);
+                *tmp9 = mmc_mk_cons(__omcQ_24tmpVar10,0);
+                tmp9 = &MMC_CDR(*tmp9);
+              } else if (tmp11 == 1) {
+                break;
+              } else {
+                goto goto_2;
+              }
+            }
+            *tmp9 = mmc_mk_nil();
+            tmpMeta8 = __omcQ_24tmpVar11;
+          }
+          tmpMeta1 = tmpMeta8;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outProgram = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outProgram;
+  return omc_ret_;
+}
+

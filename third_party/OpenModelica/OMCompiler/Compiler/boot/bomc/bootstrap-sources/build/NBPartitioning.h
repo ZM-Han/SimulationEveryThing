@@ -1,0 +1,375 @@
+#ifndef NBPartitioning__H
+#define NBPartitioning__H
+#include "meta/meta_modelica.h"
+#include "util/modelica.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <errno.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+extern struct record_description Absyn_Path_IDENT__desc;
+
+extern struct record_description BackendDAE_SubClock_SUBCLOCK__desc;
+
+extern struct record_description DAE_FunctionAttributes_FUNCTION__ATTRIBUTES__desc;
+
+extern struct record_description DAE_FunctionBuiltin_FUNCTION__BUILTIN__desc;
+
+extern struct record_description DAE_FunctionParallelism_FP__NON__PARALLEL__desc;
+
+extern struct record_description DAE_InlineType_NO__INLINE__desc;
+
+extern struct record_description ErrorTypes_Message_MESSAGE__desc;
+
+extern struct record_description ErrorTypes_MessageType_TRANSLATION__desc;
+
+extern struct record_description ErrorTypes_Severity_ERROR__desc;
+
+extern struct record_description Flags_DebugFlag_DEBUG__FLAG__desc;
+
+extern struct record_description NBEquation_Iterator_EMPTY__desc;
+
+extern struct record_description NBPartition_Association_CLOCKED__desc;
+
+extern struct record_description NBPartition_Association_CONTINUOUS__desc;
+
+extern struct record_description NBPartition_Partition_PARTITION__desc;
+
+extern struct record_description NBPartitioning_BClock_BASE__CLOCK__desc;
+
+extern struct record_description NBPartitioning_BClock_SUB__CLOCK__desc;
+
+extern struct record_description NBPartitioning_ClockedInfo_CLOCKED__INFO__desc;
+
+extern struct record_description NBPartitioning_Cluster_CLUSTER__desc;
+
+extern struct record_description NBPartitioning_DisjointSetForest_FOREST__desc;
+
+extern struct record_description NFAttributes_ATTRIBUTES__desc;
+
+extern struct record_description NFBackendExtension_VariableKind_CLOCKED__desc;
+
+extern struct record_description NFBinding_UNBOUND__desc;
+
+extern struct record_description NFClockKind_REAL__CLOCK__desc;
+
+extern struct record_description NFComponent_COMPONENT__desc;
+
+extern struct record_description NFExpression_CALL__desc;
+
+extern struct record_description NFExpression_CLKCONST__desc;
+
+extern struct record_description NFExpression_REAL__desc;
+
+extern struct record_description NFFunction_Function_FUNCTION__desc;
+
+extern struct record_description NFInstNode_InstNode_COMPONENT__NODE__desc;
+
+extern struct record_description NFInstNode_InstNode_EMPTY__NODE__desc;
+
+extern struct record_description NFInstNode_InstNodeType_NORMAL__COMP__desc;
+
+extern struct record_description NFInstNode_NodeHandle_VALUE__desc;
+
+extern struct record_description NFPrefixes_Replaceable_NOT__REPLACEABLE__desc;
+
+extern struct record_description NFType_BOOLEAN__desc;
+
+extern struct record_description NFType_CLOCK__desc;
+
+extern struct record_description NFType_INTEGER__desc;
+
+extern struct record_description NFType_REAL__desc;
+
+extern struct record_description Rational_RATIONAL__desc;
+
+extern struct record_description SCode_Comment_COMMENT__desc;
+
+extern struct record_description SourceInfo_SOURCEINFO__desc;
+
+
+#define boxptr_NBPartitioning_replaceClockedWhen omc_NBPartitioning_replaceClockedWhen
+
+
+#define boxptr_NBPartitioning_replaceClockedFunctionExp omc_NBPartitioning_replaceClockedFunctionExp
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_replaceClockedFunctions_replaceSample(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype _call, modelica_boolean _basic);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_replaceClockedFunctions_replaceSample(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype _call, modelica_metatype _basic);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_replaceClockedFunctions_replaceSample,2,0) {(void*) boxptr_NBPartitioning_replaceClockedFunctions_replaceSample,0}};
+#define boxvar_NBPartitioning_replaceClockedFunctions_replaceSample MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_replaceClockedFunctions_replaceSample)
+
+
+#define boxptr_NBPartitioning_replaceClockedFunctions omc_NBPartitioning_replaceClockedFunctions
+
+
+#define boxptr_NBPartitioning_addCrefToSet omc_NBPartitioning_addCrefToSet
+
+
+#define boxptr_NBPartitioning_collectPartitioningCrefs omc_NBPartitioning_collectPartitioningCrefs
+
+
+#define boxptr_NBPartitioning_sortClockedPartitions omc_NBPartitioning_sortClockedPartitions
+
+
+#define boxptr_NBPartitioning_sortAndMergeClockedPartitions omc_NBPartitioning_sortAndMergeClockedPartitions
+
+
+DLLModelDirection
+modelica_integer omc_NBPartitioning_DisjointSetForest_unite(threadData_t *threadData, modelica_metatype _dsf, modelica_metatype _indices);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_DisjointSetForest_unite(threadData_t *threadData, modelica_metatype _dsf, modelica_metatype _indices);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_DisjointSetForest_unite,2,0) {(void*) boxptr_NBPartitioning_DisjointSetForest_unite,0}};
+#define boxvar_NBPartitioning_DisjointSetForest_unite MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_DisjointSetForest_unite)
+
+
+DLLModelDirection
+modelica_integer omc_NBPartitioning_DisjointSetForest_find(threadData_t *threadData, modelica_metatype _dsf, modelica_integer __omcQ_24in_5Findex);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_DisjointSetForest_find(threadData_t *threadData, modelica_metatype _dsf, modelica_metatype __omcQ_24in_5Findex);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_DisjointSetForest_find,2,0) {(void*) boxptr_NBPartitioning_DisjointSetForest_find,0}};
+#define boxvar_NBPartitioning_DisjointSetForest_find MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_DisjointSetForest_find)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_DisjointSetForest_new(threadData_t *threadData, modelica_integer _n);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_DisjointSetForest_new(threadData_t *threadData, modelica_metatype _n);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_DisjointSetForest_new,2,0) {(void*) boxptr_NBPartitioning_DisjointSetForest_new,0}};
+#define boxvar_NBPartitioning_DisjointSetForest_new MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_DisjointSetForest_new)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_Cluster_toPartition(threadData_t *threadData, modelica_metatype _cluster, modelica_metatype _variables, modelica_metatype _equations, modelica_integer _kind, modelica_metatype _info, modelica_metatype _held_crefs, modelica_metatype _infer_del);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_Cluster_toPartition(threadData_t *threadData, modelica_metatype _cluster, modelica_metatype _variables, modelica_metatype _equations, modelica_metatype _kind, modelica_metatype _info, modelica_metatype _held_crefs, modelica_metatype _infer_del);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_Cluster_toPartition,2,0) {(void*) boxptr_NBPartitioning_Cluster_toPartition,0}};
+#define boxvar_NBPartitioning_Cluster_toPartition MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_Cluster_toPartition)
+
+
+#define boxptr_NBPartitioning_Cluster_addToClockMap_findClock omc_NBPartitioning_Cluster_addToClockMap_findClock
+
+
+DLLModelDirection
+void omc_NBPartitioning_Cluster_addToClockMap(threadData_t *threadData, modelica_metatype _cluster, modelica_metatype _equations, modelica_metatype _info, modelica_metatype _clock_map);
+#define boxptr_NBPartitioning_Cluster_addToClockMap omc_NBPartitioning_Cluster_addToClockMap
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_Cluster_addToClockMap,2,0) {(void*) boxptr_NBPartitioning_Cluster_addToClockMap,0}};
+#define boxvar_NBPartitioning_Cluster_addToClockMap MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_Cluster_addToClockMap)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_Cluster_addElement(threadData_t *threadData, modelica_metatype _cluster_opt, modelica_metatype _cref, modelica_integer _ty);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_Cluster_addElement(threadData_t *threadData, modelica_metatype _cluster_opt, modelica_metatype _cref, modelica_metatype _ty);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_Cluster_addElement,2,0) {(void*) boxptr_NBPartitioning_Cluster_addElement,0}};
+#define boxvar_NBPartitioning_Cluster_addElement MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_Cluster_addElement)
+
+
+DLLModelDirection
+modelica_string omc_NBPartitioning_Cluster_toString(threadData_t *threadData, modelica_metatype _cluster);
+#define boxptr_NBPartitioning_Cluster_toString omc_NBPartitioning_Cluster_toString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_Cluster_toString,2,0) {(void*) boxptr_NBPartitioning_Cluster_toString,0}};
+#define boxvar_NBPartitioning_Cluster_toString MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_Cluster_toString)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_extractClocks(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype _clck_coll, modelica_metatype _infr_coll, modelica_metatype _new_clocks, modelica_metatype _new_infers, modelica_metatype _idx, modelica_boolean _when_cond);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_extractClocks(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype _clck_coll, modelica_metatype _infr_coll, modelica_metatype _new_clocks, modelica_metatype _new_infers, modelica_metatype _idx, modelica_metatype _when_cond);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_extractClocks,2,0) {(void*) boxptr_NBPartitioning_extractClocks,0}};
+#define boxvar_NBPartitioning_extractClocks MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_extractClocks)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_extractClocksWhenCond(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fbody_5Fopt, modelica_metatype _clck_coll, modelica_metatype _infr_coll, modelica_metatype _new_clocks, modelica_metatype _new_infers, modelica_metatype _idx);
+#define boxptr_NBPartitioning_extractClocksWhenCond omc_NBPartitioning_extractClocksWhenCond
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_extractClocksWhenCond,2,0) {(void*) boxptr_NBPartitioning_extractClocksWhenCond,0}};
+#define boxvar_NBPartitioning_extractClocksWhenCond MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_extractClocksWhenCond)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_extractClocksEqn(threadData_t *threadData, modelica_metatype __omcQ_24in_5Feqn, modelica_metatype _clck_coll, modelica_metatype _infr_coll, modelica_metatype _new_clocks, modelica_metatype _new_infers, modelica_metatype _idx);
+#define boxptr_NBPartitioning_extractClocksEqn omc_NBPartitioning_extractClocksEqn
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_extractClocksEqn,2,0) {(void*) boxptr_NBPartitioning_extractClocksEqn,0}};
+#define boxvar_NBPartitioning_extractClocksEqn MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_extractClocksEqn)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_categorize(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fbdae);
+#define boxptr_NBPartitioning_categorize omc_NBPartitioning_categorize
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_categorize,2,0) {(void*) boxptr_NBPartitioning_categorize,0}};
+#define boxvar_NBPartitioning_categorize MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_categorize)
+
+
+DLLModelDirection
+modelica_fnptr omc_NBPartitioning_getModule(threadData_t *threadData);
+#define boxptr_NBPartitioning_getModule omc_NBPartitioning_getModule
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_getModule,2,0) {(void*) boxptr_NBPartitioning_getModule,0}};
+#define boxvar_NBPartitioning_getModule MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_getModule)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_main(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fbdae, modelica_integer _kind);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_main(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fbdae, modelica_metatype _kind);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_main,2,0) {(void*) boxptr_NBPartitioning_main,0}};
+#define boxvar_NBPartitioning_main MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_main)
+
+
+#define boxptr_NBPartitioning_ClockedInfo_addSubClock omc_NBPartitioning_ClockedInfo_addSubClock
+
+
+#define boxptr_NBPartitioning_ClockedInfo_resolveSubClock omc_NBPartitioning_ClockedInfo_resolveSubClock
+
+
+#define boxptr_NBPartitioning_ClockedInfo_resolveImplicitSubClock omc_NBPartitioning_ClockedInfo_resolveImplicitSubClock
+
+
+DLLModelDirection
+modelica_integer omc_NBPartitioning_ClockedInfo_subClockCount(threadData_t *threadData, modelica_metatype _info);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_ClockedInfo_subClockCount(threadData_t *threadData, modelica_metatype _info);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_ClockedInfo_subClockCount,2,0) {(void*) boxptr_NBPartitioning_ClockedInfo_subClockCount,0}};
+#define boxvar_NBPartitioning_ClockedInfo_subClockCount MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_ClockedInfo_subClockCount)
+
+
+DLLModelDirection
+modelica_integer omc_NBPartitioning_ClockedInfo_baseClockCount(threadData_t *threadData, modelica_metatype _info, modelica_boolean _countInferred);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_ClockedInfo_baseClockCount(threadData_t *threadData, modelica_metatype _info, modelica_metatype _countInferred);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_ClockedInfo_baseClockCount,2,0) {(void*) boxptr_NBPartitioning_ClockedInfo_baseClockCount,0}};
+#define boxvar_NBPartitioning_ClockedInfo_baseClockCount MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_ClockedInfo_baseClockCount)
+
+
+DLLModelDirection
+void omc_NBPartitioning_ClockedInfo_resolveSubClocks(threadData_t *threadData, modelica_metatype _info, modelica_metatype _clock_map);
+#define boxptr_NBPartitioning_ClockedInfo_resolveSubClocks omc_NBPartitioning_ClockedInfo_resolveSubClocks
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_ClockedInfo_resolveSubClocks,2,0) {(void*) boxptr_NBPartitioning_ClockedInfo_resolveSubClocks,0}};
+#define boxvar_NBPartitioning_ClockedInfo_resolveSubClocks MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_ClockedInfo_resolveSubClocks)
+
+
+DLLModelDirection
+modelica_boolean omc_NBPartitioning_ClockedInfo_isEmpty(threadData_t *threadData, modelica_metatype _info);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_ClockedInfo_isEmpty(threadData_t *threadData, modelica_metatype _info);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_ClockedInfo_isEmpty,2,0) {(void*) boxptr_NBPartitioning_ClockedInfo_isEmpty,0}};
+#define boxvar_NBPartitioning_ClockedInfo_isEmpty MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_ClockedInfo_isEmpty)
+
+
+DLLModelDirection
+modelica_string omc_NBPartitioning_ClockedInfo_toString(threadData_t *threadData, modelica_metatype _info);
+#define boxptr_NBPartitioning_ClockedInfo_toString omc_NBPartitioning_ClockedInfo_toString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_ClockedInfo_toString,2,0) {(void*) boxptr_NBPartitioning_ClockedInfo_toString,0}};
+#define boxvar_NBPartitioning_ClockedInfo_toString MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_ClockedInfo_toString)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_ClockedInfo_new(threadData_t *threadData);
+#define boxptr_NBPartitioning_ClockedInfo_new omc_NBPartitioning_ClockedInfo_new
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_ClockedInfo_new,2,0) {(void*) boxptr_NBPartitioning_ClockedInfo_new,0}};
+#define boxvar_NBPartitioning_ClockedInfo_new MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_ClockedInfo_new)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_BClock_updateSubClock(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fdest, modelica_metatype _src);
+#define boxptr_NBPartitioning_BClock_updateSubClock omc_NBPartitioning_BClock_updateSubClock
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_updateSubClock,2,0) {(void*) boxptr_NBPartitioning_BClock_updateSubClock,0}};
+#define boxvar_NBPartitioning_BClock_updateSubClock MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_updateSubClock)
+
+
+#define boxptr_NBPartitioning_BClock_fromExp omc_NBPartitioning_BClock_fromExp
+
+
+#define boxptr_NBPartitioning_BClock_create omc_NBPartitioning_BClock_create
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_BClock_toExp(threadData_t *threadData, modelica_metatype _clock);
+#define boxptr_NBPartitioning_BClock_toExp omc_NBPartitioning_BClock_toExp
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_toExp,2,0) {(void*) boxptr_NBPartitioning_BClock_toExp,0}};
+#define boxvar_NBPartitioning_BClock_toExp MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_toExp)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_BClock_convertSub(threadData_t *threadData, modelica_metatype _clock);
+#define boxptr_NBPartitioning_BClock_convertSub omc_NBPartitioning_BClock_convertSub
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_convertSub,2,0) {(void*) boxptr_NBPartitioning_BClock_convertSub,0}};
+#define boxvar_NBPartitioning_BClock_convertSub MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_convertSub)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_BClock_convertBase(threadData_t *threadData, modelica_metatype _clock);
+#define boxptr_NBPartitioning_BClock_convertBase omc_NBPartitioning_BClock_convertBase
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_convertBase,2,0) {(void*) boxptr_NBPartitioning_BClock_convertBase,0}};
+#define boxvar_NBPartitioning_BClock_convertBase MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_convertBase)
+
+
+DLLModelDirection
+modelica_metatype omc_NBPartitioning_BClock_baseClockInferrence(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fclock, modelica_metatype _base_clock_inferrence);
+#define boxptr_NBPartitioning_BClock_baseClockInferrence omc_NBPartitioning_BClock_baseClockInferrence
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_baseClockInferrence,2,0) {(void*) boxptr_NBPartitioning_BClock_baseClockInferrence,0}};
+#define boxvar_NBPartitioning_BClock_baseClockInferrence MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_baseClockInferrence)
+
+
+DLLModelDirection
+modelica_boolean omc_NBPartitioning_BClock_isEventClock(threadData_t *threadData, modelica_metatype _clock);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_BClock_isEventClock(threadData_t *threadData, modelica_metatype _clock);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_isEventClock,2,0) {(void*) boxptr_NBPartitioning_BClock_isEventClock,0}};
+#define boxvar_NBPartitioning_BClock_isEventClock MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_isEventClock)
+
+
+DLLModelDirection
+modelica_boolean omc_NBPartitioning_BClock_isInferredClock(threadData_t *threadData, modelica_metatype _clock);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_BClock_isInferredClock(threadData_t *threadData, modelica_metatype _clock);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_isInferredClock,2,0) {(void*) boxptr_NBPartitioning_BClock_isInferredClock,0}};
+#define boxvar_NBPartitioning_BClock_isInferredClock MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_isInferredClock)
+
+
+DLLModelDirection
+modelica_boolean omc_NBPartitioning_BClock_isBaseClock(threadData_t *threadData, modelica_metatype _clock);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_BClock_isBaseClock(threadData_t *threadData, modelica_metatype _clock);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_isBaseClock,2,0) {(void*) boxptr_NBPartitioning_BClock_isBaseClock,0}};
+#define boxvar_NBPartitioning_BClock_isBaseClock MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_isBaseClock)
+
+
+DLLModelDirection
+void omc_NBPartitioning_BClock_add(threadData_t *threadData, modelica_metatype _eqn, modelica_metatype _info);
+#define boxptr_NBPartitioning_BClock_add omc_NBPartitioning_BClock_add
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_add,2,0) {(void*) boxptr_NBPartitioning_BClock_add,0}};
+#define boxvar_NBPartitioning_BClock_add MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_add)
+
+
+DLLModelDirection
+modelica_boolean omc_NBPartitioning_BClock_isEqual(threadData_t *threadData, modelica_metatype _clock1, modelica_metatype _clock2);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_BClock_isEqual(threadData_t *threadData, modelica_metatype _clock1, modelica_metatype _clock2);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_isEqual,2,0) {(void*) boxptr_NBPartitioning_BClock_isEqual,0}};
+#define boxvar_NBPartitioning_BClock_isEqual MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_isEqual)
+
+
+DLLModelDirection
+modelica_integer omc_NBPartitioning_BClock_hash(threadData_t *threadData, modelica_metatype _clock);
+DLLModelDirection
+modelica_metatype boxptr_NBPartitioning_BClock_hash(threadData_t *threadData, modelica_metatype _clock);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_hash,2,0) {(void*) boxptr_NBPartitioning_BClock_hash,0}};
+#define boxvar_NBPartitioning_BClock_hash MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_hash)
+
+
+DLLModelDirection
+modelica_string omc_NBPartitioning_BClock_toString(threadData_t *threadData, modelica_metatype _clock);
+#define boxptr_NBPartitioning_BClock_toString omc_NBPartitioning_BClock_toString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_toString,2,0) {(void*) boxptr_NBPartitioning_BClock_toString,0}};
+#define boxvar_NBPartitioning_BClock_toString MMC_REFSTRUCTLIT(boxvar_lit_NBPartitioning_BClock_toString)
+
+#ifdef __cplusplus
+}
+#endif
+#endif

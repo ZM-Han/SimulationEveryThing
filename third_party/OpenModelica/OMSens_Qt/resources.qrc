@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/OMSens">
+        <file alias="ModelWithVariousParams.mo">resource/ModelWithVariousParams.mo</file>
+        <file alias="indiv/help.html">dialogs/indiv/help.html</file>
+        <file alias="sweep/help.html">dialogs/sweep/help.html</file>
+        <file alias="vect/help.html">dialogs/vect/help.html</file>
+        <file alias="help/help.html">resource/help/help.html</file>
+        <file alias="help/image_1.jpg">resource/help/image_1.jpg</file>
+    </qresource>
+</RCC>

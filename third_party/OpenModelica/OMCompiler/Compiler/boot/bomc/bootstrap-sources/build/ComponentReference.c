@@ -1,0 +1,9939 @@
+#include "omc_simulation_settings.h"
+#include "ComponentReference.h"
+#define _OMC_LIT0_data "time"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT0,4,_OMC_LIT0_data);
+#define _OMC_LIT0 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT0)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT1,1,11) {&DAE_Type_T__UNKNOWN__desc,}};
+#define _OMC_LIT1 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT1)
+#define _OMC_LIT2_data "$pDER"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT2,5,_OMC_LIT2_data);
+#define _OMC_LIT2 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT2)
+#define _OMC_LIT3_data "["
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT3,1,_OMC_LIT3_data);
+#define _OMC_LIT3 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT3)
+#define _OMC_LIT4_data ","
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT4,1,_OMC_LIT4_data);
+#define _OMC_LIT4 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT4)
+#define _OMC_LIT5_data ":"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT5,1,_OMC_LIT5_data);
+#define _OMC_LIT5 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT5)
+#define _OMC_LIT6_data "%d"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT6,2,_OMC_LIT6_data);
+#define _OMC_LIT6 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT6)
+#define _OMC_LIT7_data "]"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT7,1,_OMC_LIT7_data);
+#define _OMC_LIT7 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT7)
+#define _OMC_LIT8_data "der("
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT8,4,_OMC_LIT8_data);
+#define _OMC_LIT8 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT8)
+#define _OMC_LIT9_data ")"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT9,1,_OMC_LIT9_data);
+#define _OMC_LIT9 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT9)
+#define _OMC_LIT10_data "previous("
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT10,9,_OMC_LIT10_data);
+#define _OMC_LIT10 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT10)
+#define _OMC_LIT11_data "."
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT11,1,_OMC_LIT11_data);
+#define _OMC_LIT11 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT11)
+#define _OMC_LIT12_data "$DER"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT12,4,_OMC_LIT12_data);
+#define _OMC_LIT12 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT12)
+#define _OMC_LIT13_data "$CLKPRE"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT13,7,_OMC_LIT13_data);
+#define _OMC_LIT13 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT13)
+#define _OMC_LIT14_data "_P"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT14,2,_OMC_LIT14_data);
+#define _OMC_LIT14 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT14)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT15,1,5) {&ErrorTypes_MessageType_TRANSLATION__desc,}};
+#define _OMC_LIT15 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT15)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT16,1,4) {&ErrorTypes_Severity_ERROR__desc,}};
+#define _OMC_LIT16 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT16)
+#define _OMC_LIT17_data "Subscript '%s' for dimension %s (size = %s) of %s is out of bounds."
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT17,67,_OMC_LIT17_data);
+#define _OMC_LIT17 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT17)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT18,5,3) {&ErrorTypes_Message_MESSAGE__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(99)),_OMC_LIT15,_OMC_LIT16,_OMC_LIT17}};
+#define _OMC_LIT18 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT18)
+#define _OMC_LIT19_data "$P"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT19,2,_OMC_LIT19_data);
+#define _OMC_LIT19 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT19)
+#define _OMC_LIT20_data "function ComponentReference.makeCrefsFromSubScriptExp for:"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT20,58,_OMC_LIT20_data);
+#define _OMC_LIT20 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT20)
+#define _OMC_LIT21_data "\n"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT21,1,_OMC_LIT21_data);
+#define _OMC_LIT21 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT21)
+#define _OMC_LIT22_data "ComponentReference.mo"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT22,21,_OMC_LIT22_data);
+#define _OMC_LIT22 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT22)
+static const MMC_DEFREALLIT(_OMC_LIT_STRUCT23_6,0.0);
+#define _OMC_LIT23_6 MMC_REFREALLIT(_OMC_LIT_STRUCT23_6)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT23,8,3) {&SourceInfo_SOURCEINFO__desc,_OMC_LIT22,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */)),MMC_IMMEDIATE(MMC_TAGFIXNUM(2698)),MMC_IMMEDIATE(MMC_TAGFIXNUM(7)),MMC_IMMEDIATE(MMC_TAGFIXNUM(2698)),MMC_IMMEDIATE(MMC_TAGFIXNUM(118)),_OMC_LIT23_6}};
+#define _OMC_LIT23 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT23)
+#define _OMC_LIT24_data "function ComponentReference.makeCrefsFromSubScriptLst for:"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT24,58,_OMC_LIT24_data);
+#define _OMC_LIT24 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT24)
+static const MMC_DEFREALLIT(_OMC_LIT_STRUCT25_6,0.0);
+#define _OMC_LIT25_6 MMC_REFREALLIT(_OMC_LIT_STRUCT25_6)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT25,8,3) {&SourceInfo_SOURCEINFO__desc,_OMC_LIT22,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */)),MMC_IMMEDIATE(MMC_TAGFIXNUM(2654)),MMC_IMMEDIATE(MMC_TAGFIXNUM(9)),MMC_IMMEDIATE(MMC_TAGFIXNUM(2654)),MMC_IMMEDIATE(MMC_TAGFIXNUM(120)),_OMC_LIT25_6}};
+#define _OMC_LIT25 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT25)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT26,1,3) {&DAE_Subscript_WHOLEDIM__desc,}};
+#define _OMC_LIT26 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT26)
+#define _OMC_LIT27_data "failtrace"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT27,9,_OMC_LIT27_data);
+#define _OMC_LIT27 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT27)
+#define _OMC_LIT28_data "Sets whether to print a failtrace or not."
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT28,41,_OMC_LIT28_data);
+#define _OMC_LIT28 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT28)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT29,5,3) {&Flags_DebugFlag_DEBUG__FLAG__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(1)),_OMC_LIT27,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */)),_OMC_LIT28}};
+#define _OMC_LIT29 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT29)
+#define _OMC_LIT30_data "- ComponentReference.expandCref failed on "
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT30,42,_OMC_LIT30_data);
+#define _OMC_LIT30 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT30)
+#define _OMC_LIT31_data "{"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT31,1,_OMC_LIT31_data);
+#define _OMC_LIT31 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT31)
+#define _OMC_LIT32_data ", "
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT32,2,_OMC_LIT32_data);
+#define _OMC_LIT32 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT32)
+#define _OMC_LIT33_data "}\n"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT33,2,_OMC_LIT33_data);
+#define _OMC_LIT33 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT33)
+#define _OMC_LIT34_data "_L"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT34,2,_OMC_LIT34_data);
+#define _OMC_LIT34 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT34)
+#define _OMC_LIT35_data "_R"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT35,2,_OMC_LIT35_data);
+#define _OMC_LIT35 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT35)
+#define _OMC_LIT36_data "_"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT36,1,_OMC_LIT36_data);
+#define _OMC_LIT36 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT36)
+#define _OMC_LIT37_data "__"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT37,2,_OMC_LIT37_data);
+#define _OMC_LIT37 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT37)
+#define _OMC_LIT38_data ""
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT38,0,_OMC_LIT38_data);
+#define _OMC_LIT38 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT38)
+#define _OMC_LIT39_data "$SEED_"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT39,6,_OMC_LIT39_data);
+#define _OMC_LIT39 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT39)
+#define _OMC_LIT40_data "WARNING - Expression.replaceCref_SliceSub setting subscript last, not containing dimension\n"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT40,91,_OMC_LIT40_data);
+#define _OMC_LIT40 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT40)
+#define _OMC_LIT41_data "- Expression.replaceCref_SliceSub failed\n"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT41,41,_OMC_LIT41_data);
+#define _OMC_LIT41 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT41)
+#define _OMC_LIT42_data "ComponentReference.crefSetType was applied on a cref that has no type: "
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT42,71,_OMC_LIT42_data);
+#define _OMC_LIT42 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT42)
+static const MMC_DEFREALLIT(_OMC_LIT_STRUCT43_6,0.0);
+#define _OMC_LIT43_6 MMC_REFREALLIT(_OMC_LIT_STRUCT43_6)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT43,8,3) {&SourceInfo_SOURCEINFO__desc,_OMC_LIT22,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */)),MMC_IMMEDIATE(MMC_TAGFIXNUM(1660)),MMC_IMMEDIATE(MMC_TAGFIXNUM(7)),MMC_IMMEDIATE(MMC_TAGFIXNUM(1660)),MMC_IMMEDIATE(MMC_TAGFIXNUM(124)),_OMC_LIT43_6}};
+#define _OMC_LIT43 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT43)
+#define _OMC_LIT44_data "ComponentReference.crefApplySubs ["
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT44,34,_OMC_LIT44_data);
+#define _OMC_LIT44 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT44)
+#define _OMC_LIT45_data "] to ident "
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT45,11,_OMC_LIT45_data);
+#define _OMC_LIT45 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT45)
+#define _OMC_LIT46_data " with "
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT46,6,_OMC_LIT46_data);
+#define _OMC_LIT46 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT46)
+#define _OMC_LIT47_data " dimensions\n"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT47,12,_OMC_LIT47_data);
+#define _OMC_LIT47 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT47)
+static const MMC_DEFREALLIT(_OMC_LIT_STRUCT48_6,0.0);
+#define _OMC_LIT48_6 MMC_REFREALLIT(_OMC_LIT_STRUCT48_6)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT48,8,3) {&SourceInfo_SOURCEINFO__desc,_OMC_LIT22,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */)),MMC_IMMEDIATE(MMC_TAGFIXNUM(1606)),MMC_IMMEDIATE(MMC_TAGFIXNUM(11)),MMC_IMMEDIATE(MMC_TAGFIXNUM(1608)),MMC_IMMEDIATE(MMC_TAGFIXNUM(150)),_OMC_LIT48_6}};
+#define _OMC_LIT48 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT48)
+#define _OMC_LIT49_data "] to qual "
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT49,10,_OMC_LIT49_data);
+#define _OMC_LIT49 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT49)
+static const MMC_DEFREALLIT(_OMC_LIT_STRUCT50_6,0.0);
+#define _OMC_LIT50_6 MMC_REFREALLIT(_OMC_LIT_STRUCT50_6)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT50,8,3) {&SourceInfo_SOURCEINFO__desc,_OMC_LIT22,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */)),MMC_IMMEDIATE(MMC_TAGFIXNUM(1623)),MMC_IMMEDIATE(MMC_TAGFIXNUM(11)),MMC_IMMEDIATE(MMC_TAGFIXNUM(1625)),MMC_IMMEDIATE(MMC_TAGFIXNUM(150)),_OMC_LIT50_6}};
+#define _OMC_LIT50 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT50)
+#define _OMC_LIT51_data "ComponentReference.crefApplySubs to non array "
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT51,46,_OMC_LIT51_data);
+#define _OMC_LIT51 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT51)
+static const MMC_DEFREALLIT(_OMC_LIT_STRUCT52_6,0.0);
+#define _OMC_LIT52_6 MMC_REFREALLIT(_OMC_LIT_STRUCT52_6)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT52,8,3) {&SourceInfo_SOURCEINFO__desc,_OMC_LIT22,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */)),MMC_IMMEDIATE(MMC_TAGFIXNUM(1639)),MMC_IMMEDIATE(MMC_TAGFIXNUM(9)),MMC_IMMEDIATE(MMC_TAGFIXNUM(1639)),MMC_IMMEDIATE(MMC_TAGFIXNUM(166)),_OMC_LIT52_6}};
+#define _OMC_LIT52 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT52)
+#define _OMC_LIT53_data "$START"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT53,6,_OMC_LIT53_data);
+#define _OMC_LIT53 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT53)
+#define _OMC_LIT54_data "$PRE"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT54,4,_OMC_LIT54_data);
+#define _OMC_LIT54 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT54)
+#define _OMC_LIT55_data "$AUX"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT55,4,_OMC_LIT55_data);
+#define _OMC_LIT55 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT55)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT56,2,4) {&DAE_Type_T__REAL__desc,MMC_REFSTRUCTLIT(mmc_nil)}};
+#define _OMC_LIT56 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT56)
+#define _OMC_LIT57_data "$concealed"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT57,10,_OMC_LIT57_data);
+#define _OMC_LIT57 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT57)
+#define _OMC_LIT58_data "Cpp"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT58,3,_OMC_LIT58_data);
+#define _OMC_LIT58 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT58)
+#define _OMC_LIT59_data "-ComponentReference.crefType failed on Cref:"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT59,44,_OMC_LIT59_data);
+#define _OMC_LIT59 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT59)
+#define _OMC_LIT60_data "ComponentReference.crefType failed on cref: "
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT60,44,_OMC_LIT60_data);
+#define _OMC_LIT60 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT60)
+#define _OMC_LIT61_data "ComponentReference.crefTypeFull2 failed on cref: "
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT61,49,_OMC_LIT61_data);
+#define _OMC_LIT61 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT61)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT62,2,3) {&DAE_Exp_ICONST__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(1))}};
+#define _OMC_LIT62 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT62)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT63,2,5) {&DAE_Subscript_INDEX__desc,_OMC_LIT62}};
+#define _OMC_LIT63 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT63)
+#define _OMC_LIT64_data "traverseCref failed!"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT64,20,_OMC_LIT64_data);
+#define _OMC_LIT64 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT64)
+#define _OMC_LIT65_data "$outputAlias_"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT65,13,_OMC_LIT65_data);
+#define _OMC_LIT65 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT65)
+#define _OMC_LIT66_data "$"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT66,1,_OMC_LIT66_data);
+#define _OMC_LIT66 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT66)
+#define _OMC_LIT67_data " ["
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT67,2,_OMC_LIT67_data);
+#define _OMC_LIT67 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT67)
+#define _OMC_LIT68_data "] ."
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT68,3,_OMC_LIT68_data);
+#define _OMC_LIT68 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT68)
+#define _OMC_LIT69_data "] __"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT69,4,_OMC_LIT69_data);
+#define _OMC_LIT69 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT69)
+#define _OMC_LIT70_data "NONE()"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT70,6,_OMC_LIT70_data);
+#define _OMC_LIT70 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT70)
+#define _OMC_LIT71_data "SOME("
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT71,5,_OMC_LIT71_data);
+#define _OMC_LIT71 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT71)
+#define _OMC_LIT72_data "modelicaOutput"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT72,14,_OMC_LIT72_data);
+#define _OMC_LIT72 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT72)
+#define _OMC_LIT73_data "m"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT73,1,_OMC_LIT73_data);
+#define _OMC_LIT73 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT73)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT74,1,1) {_OMC_LIT73}};
+#define _OMC_LIT74 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT74)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT75,1,4) {&Flags_FlagVisibility_EXTERNAL__desc,}};
+#define _OMC_LIT75 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT75)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT76,2,4) {&Flags_FlagData_BOOL__FLAG__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(0 /* false */))}};
+#define _OMC_LIT76 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT76)
+#define _OMC_LIT77_data "Enables valid modelica output for flat modelica."
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT77,48,_OMC_LIT77_data);
+#define _OMC_LIT77 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT77)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT78,8,3) {&Flags_ConfigFlag_CONFIG__FLAG__desc,MMC_IMMEDIATE(MMC_TAGFIXNUM(21)),_OMC_LIT72,_OMC_LIT74,_OMC_LIT75,_OMC_LIT76,MMC_REFSTRUCTLIT(mmc_none),_OMC_LIT77}};
+#define _OMC_LIT78 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT78)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT79,1,6) {&DAE_ComponentRef_WILD__desc,}};
+#define _OMC_LIT79 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT79)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT80,1,3) {&Absyn_Subscript_NOSUB__desc,}};
+#define _OMC_LIT80 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT80)
+#define _OMC_LIT81_data "ComponentReference.unelabCref failed on: "
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT81,41,_OMC_LIT81_data);
+#define _OMC_LIT81 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT81)
+#define _OMC_LIT82_data "dummy"
+static const MMC_DEFSTRINGLIT(_OMC_LIT_STRUCT82,5,_OMC_LIT82_data);
+#define _OMC_LIT82 MMC_REFSTRINGLIT(_OMC_LIT_STRUCT82)
+static const MMC_DEFSTRUCTLIT(_OMC_LIT_STRUCT83,4,4) {&DAE_ComponentRef_CREF__IDENT__desc,_OMC_LIT82,_OMC_LIT1,MMC_REFSTRUCTLIT(mmc_nil)}};
+#define _OMC_LIT83 MMC_REFSTRUCTLIT(_OMC_LIT_STRUCT83)
+#include "util/modelica.h"
+
+#include "ComponentReference_includes.h"
+
+
+/* default, do not make protected functions static */
+#if !defined(PROTECTED_FUNCTION_STATIC)
+#define PROTECTED_FUNCTION_STATIC
+#endif
+PROTECTED_FUNCTION_STATIC void omc_ComponentReference_printSubscriptBoundsError(threadData_t *threadData, modelica_metatype _inSubscriptExp, modelica_metatype _inDimension, modelica_integer _inIndex, modelica_metatype _inCref, modelica_metatype _inInfo);
+PROTECTED_FUNCTION_STATIC void boxptr_ComponentReference_printSubscriptBoundsError(threadData_t *threadData, modelica_metatype _inSubscriptExp, modelica_metatype _inDimension, modelica_metatype _inIndex, modelica_metatype _inCref, modelica_metatype _inInfo);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_printSubscriptBoundsError,2,0) {(void*) boxptr_ComponentReference_printSubscriptBoundsError,0}};
+#define boxvar_ComponentReference_printSubscriptBoundsError MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_printSubscriptBoundsError)
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_ComponentReference_subscriptExpOutOfBounds(threadData_t *threadData, modelica_integer _inDimSize, modelica_metatype _inSubscriptExp);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_subscriptExpOutOfBounds(threadData_t *threadData, modelica_metatype _inDimSize, modelica_metatype _inSubscriptExp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_subscriptExpOutOfBounds,2,0) {(void*) boxptr_ComponentReference_subscriptExpOutOfBounds,0}};
+#define boxvar_ComponentReference_subscriptExpOutOfBounds MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_subscriptExpOutOfBounds)
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_ComponentReference_checkCrefSubscriptBounds(threadData_t *threadData, modelica_metatype _inSubscript, modelica_metatype _inDimension, modelica_integer _inIndex, modelica_metatype _inWholeCref, modelica_metatype _inInfo);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_checkCrefSubscriptBounds(threadData_t *threadData, modelica_metatype _inSubscript, modelica_metatype _inDimension, modelica_metatype _inIndex, modelica_metatype _inWholeCref, modelica_metatype _inInfo);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_checkCrefSubscriptBounds,2,0) {(void*) boxptr_ComponentReference_checkCrefSubscriptBounds,0}};
+#define boxvar_ComponentReference_checkCrefSubscriptBounds MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_checkCrefSubscriptBounds)
+PROTECTED_FUNCTION_STATIC void omc_ComponentReference_checkCrefSubscriptsBounds4(threadData_t *threadData, modelica_metatype _inSubscripts, modelica_metatype _inDimensions, modelica_integer _inIndex, modelica_metatype _inWholeCref, modelica_metatype _inInfo);
+PROTECTED_FUNCTION_STATIC void boxptr_ComponentReference_checkCrefSubscriptsBounds4(threadData_t *threadData, modelica_metatype _inSubscripts, modelica_metatype _inDimensions, modelica_metatype _inIndex, modelica_metatype _inWholeCref, modelica_metatype _inInfo);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_checkCrefSubscriptsBounds4,2,0) {(void*) boxptr_ComponentReference_checkCrefSubscriptsBounds4,0}};
+#define boxvar_ComponentReference_checkCrefSubscriptsBounds4 MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_checkCrefSubscriptsBounds4)
+PROTECTED_FUNCTION_STATIC void omc_ComponentReference_checkCrefSubscriptsBounds3(threadData_t *threadData, modelica_metatype _inCrefType, modelica_metatype _inSubscripts, modelica_metatype _inWholeCref, modelica_metatype _inInfo);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_checkCrefSubscriptsBounds3,2,0) {(void*) boxptr_ComponentReference_checkCrefSubscriptsBounds3,0}};
+#define boxvar_ComponentReference_checkCrefSubscriptsBounds3 MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_checkCrefSubscriptsBounds3)
+PROTECTED_FUNCTION_STATIC void omc_ComponentReference_checkCrefSubscriptsBounds2(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _inWholeCref, modelica_metatype _inInfo);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_checkCrefSubscriptsBounds2,2,0) {(void*) boxptr_ComponentReference_checkCrefSubscriptsBounds2,0}};
+#define boxvar_ComponentReference_checkCrefSubscriptsBounds2 MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_checkCrefSubscriptsBounds2)
+PROTECTED_FUNCTION_STATIC modelica_integer omc_ComponentReference_identifierCount__tail(threadData_t *threadData, modelica_metatype _inCref, modelica_integer _inAccumCount);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_identifierCount__tail(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _inAccumCount);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_identifierCount__tail,2,0) {(void*) boxptr_ComponentReference_identifierCount__tail,0}};
+#define boxvar_ComponentReference_identifierCount__tail MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_identifierCount__tail)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_implode__tail(threadData_t *threadData, modelica_metatype _inParts, modelica_metatype _inAccumCref);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_implode__tail,2,0) {(void*) boxptr_ComponentReference_implode__tail,0}};
+#define boxvar_ComponentReference_implode__tail MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_implode__tail)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_explode__tail(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _inParts);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_explode__tail,2,0) {(void*) boxptr_ComponentReference_explode__tail,0}};
+#define boxvar_ComponentReference_explode__tail MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_explode__tail)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_expandArrayCref1(threadData_t *threadData, modelica_metatype _inCr, modelica_metatype _inSubscripts, modelica_metatype _inAccumSubs, modelica_metatype _inAccumCrefs);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_expandArrayCref1,2,0) {(void*) boxptr_ComponentReference_expandArrayCref1,0}};
+#define boxvar_ComponentReference_expandArrayCref1 MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_expandArrayCref1)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_expandCref2(threadData_t *threadData, modelica_string _inId, modelica_metatype _inType, modelica_metatype _inSubscripts, modelica_metatype _inDimensions);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_expandCref2,2,0) {(void*) boxptr_ComponentReference_expandCref2,0}};
+#define boxvar_ComponentReference_expandCref2 MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_expandCref2)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_expandCrefQual(threadData_t *threadData, modelica_metatype _inHeadCrefs, modelica_metatype _inRestCrefs);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_expandCrefQual,2,0) {(void*) boxptr_ComponentReference_expandCrefQual,0}};
+#define boxvar_ComponentReference_expandCrefQual MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_expandCrefQual)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_expandCrefLst(threadData_t *threadData, modelica_metatype _inCrefs, modelica_metatype _varLst, modelica_metatype _inCrefsAcc);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_expandCrefLst,2,0) {(void*) boxptr_ComponentReference_expandCrefLst,0}};
+#define boxvar_ComponentReference_expandCrefLst MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_expandCrefLst)
+PROTECTED_FUNCTION_STATIC modelica_integer omc_ComponentReference_crefDepth1(threadData_t *threadData, modelica_metatype _inCref, modelica_integer _iDepth);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_crefDepth1(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _iDepth);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_crefDepth1,2,0) {(void*) boxptr_ComponentReference_crefDepth1,0}};
+#define boxvar_ComponentReference_crefDepth1 MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_crefDepth1)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_toStringList__tail(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _inAccumStrings);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_toStringList__tail,2,0) {(void*) boxptr_ComponentReference_toStringList__tail,0}};
+#define boxvar_ComponentReference_toStringList__tail MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_toStringList__tail)
+PROTECTED_FUNCTION_STATIC void omc_ComponentReference_printComponentRef2(threadData_t *threadData, modelica_string _inString, modelica_metatype _inSubscriptLst);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_printComponentRef2,2,0) {(void*) boxptr_ComponentReference_printComponentRef2,0}};
+#define boxvar_ComponentReference_printComponentRef2 MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_printComponentRef2)
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_ComponentReference_crefStripSubsExceptModelSubs_is__model__array(threadData_t *threadData, modelica_metatype _ty);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_crefStripSubsExceptModelSubs_is__model__array(threadData_t *threadData, modelica_metatype _ty);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_crefStripSubsExceptModelSubs_is__model__array,2,0) {(void*) boxptr_ComponentReference_crefStripSubsExceptModelSubs_is__model__array,0}};
+#define boxvar_ComponentReference_crefStripSubsExceptModelSubs_is__model__array MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_crefStripSubsExceptModelSubs_is__model__array)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_removeSliceSubs(threadData_t *threadData, modelica_metatype _subs);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_removeSliceSubs,2,0) {(void*) boxptr_ComponentReference_removeSliceSubs,0}};
+#define boxvar_ComponentReference_removeSliceSubs MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_removeSliceSubs)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_replaceSliceSub(threadData_t *threadData, modelica_metatype _inSubs, modelica_metatype _inSub);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_replaceSliceSub,2,0) {(void*) boxptr_ComponentReference_replaceSliceSub,0}};
+#define boxvar_ComponentReference_replaceSliceSub MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_replaceSliceSub)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_crefTypeFullComputeDims(threadData_t *threadData, modelica_metatype _inDims, modelica_metatype _inSubs);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_crefTypeFullComputeDims,2,0) {(void*) boxptr_ComponentReference_crefTypeFullComputeDims,0}};
+#define boxvar_ComponentReference_crefTypeFullComputeDims MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_crefTypeFullComputeDims)
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_ComponentReference_containWholeDim3(threadData_t *threadData, modelica_metatype _inExp, modelica_metatype _ad);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_containWholeDim3(threadData_t *threadData, modelica_metatype _inExp, modelica_metatype _ad);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_containWholeDim3,2,0) {(void*) boxptr_ComponentReference_containWholeDim3,0}};
+#define boxvar_ComponentReference_containWholeDim3 MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_containWholeDim3)
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_ComponentReference_containWholeDim2(threadData_t *threadData, modelica_metatype _inRef, modelica_metatype _inType);
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_containWholeDim2(threadData_t *threadData, modelica_metatype _inRef, modelica_metatype _inType);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_containWholeDim2,2,0) {(void*) boxptr_ComponentReference_containWholeDim2,0}};
+#define boxvar_ComponentReference_containWholeDim2 MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_containWholeDim2)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_toExpCrefSubs(threadData_t *threadData, modelica_metatype _absynSubs);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_toExpCrefSubs,2,0) {(void*) boxptr_ComponentReference_toExpCrefSubs,0}};
+#define boxvar_ComponentReference_toExpCrefSubs MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_toExpCrefSubs)
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_unelabSubscripts(threadData_t *threadData, modelica_metatype _inSubscriptLst);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_ComponentReference_unelabSubscripts,2,0) {(void*) boxptr_ComponentReference_unelabSubscripts,0}};
+#define boxvar_ComponentReference_unelabSubscripts MMC_REFSTRUCTLIT(boxvar_lit_ComponentReference_unelabSubscripts)
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_uniqueList(threadData_t *threadData, modelica_metatype _crefs)
+{
+  modelica_metatype _uniqueCrefs = NULL;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _uniqueCrefs has no default value.
+  _uniqueCrefs = omc_UnorderedSet_unique__list(threadData, _crefs, boxvar_ComponentReferenceBasics_hashComponentRef, boxvar_ComponentReferenceBasics_crefEqual);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _uniqueCrefs;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_isWild(threadData_t *threadData, modelica_metatype _cref)
+{
+  modelica_boolean _b;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _b has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cref;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,3,0) == 0) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _b = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _b;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_isWild(threadData_t *threadData, modelica_metatype _cref)
+{
+  modelica_boolean _b;
+  modelica_metatype out_b;
+  _b = omc_ComponentReference_isWild(threadData, _cref);
+  out_b = omc_mk_icon(_b);
+  return out_b;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_isTime(threadData_t *threadData, modelica_metatype _cref)
+{
+  modelica_boolean _b;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _b has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cref;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (4 != omc_string_len(tmpMeta6) || strcmp(omc_string_data(_OMC_LIT0), omc_string_data(tmpMeta6)) != 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _b = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _b;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_isTime(threadData_t *threadData, modelica_metatype _cref)
+{
+  modelica_boolean _b;
+  modelica_metatype out_b;
+  _b = omc_ComponentReference_isTime(threadData, _cref);
+  out_b = omc_mk_icon(_b);
+  return out_b;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_createDifferentiatedCrefName(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _inX, modelica_string _inMatrixName)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype _subs = NULL;
+  modelica_boolean _debug;
+  modelica_string tmp1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  // _subs has no default value.
+  _debug = 0 /* false */;
+  _subs = omc_ComponentReference_crefLastSubs(threadData, _inCref);
+
+  _outCref = omc_ComponentReferenceBasics_crefStripLastSubs(threadData, _inCref);
+
+  _outCref = omc_ComponentReference_replaceSubsWithString(threadData, _outCref);
+
+  _outCref = omc_ComponentReference_crefSetLastType(threadData, _outCref, _OMC_LIT1);
+
+  tmp1 = stringAppend(_OMC_LIT2,_inMatrixName);
+  tmpMeta2 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outCref = omc_ComponentReference_joinCrefs(threadData, _outCref, omc_ComponentReferenceBasics_makeCrefIdent(threadData, tmp1, _OMC_LIT1, tmpMeta2));
+
+  _outCref = omc_ComponentReference_joinCrefs(threadData, _outCref, _inX);
+
+  _outCref = omc_ComponentReference_crefSetLastSubs(threadData, _outCref, _subs);
+
+  _outCref = omc_ComponentReference_crefSetLastType(threadData, _outCref, omc_ComponentReference_crefLastType(threadData, _inCref));
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_real omc_ComponentReference_getConsumedMemory(threadData_t *threadData, modelica_metatype _inCref, modelica_real *out_szTypes, modelica_real *out_szSubs)
+{
+  modelica_real _szIdents;
+  modelica_real _szTypes;
+  modelica_real _szSubs;
+  modelica_metatype _cr = NULL;
+  modelica_boolean _b;
+  modelica_boolean tmp1_c0 __attribute__((unused)) = 0;
+  modelica_real omc_ret_;
+  modelica_metatype tmpMeta[2] __attribute__((unused)) = {0};
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  _szIdents = 0.0;
+  _szTypes = 0.0;
+  _szSubs = 0.0;
+  _cr = _inCref;
+  _b = 1 /* true */;
+  while(1)
+  {
+    if(!_b) break;
+    
+    
+    { /* match expression */
+      modelica_metatype tmp4_1;
+      tmp4_1 = _cr;
+      {
+        int tmp4;
+        {
+          switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+          case 4: {
+            
+            /* Pattern matching succeeded */
+            _szIdents = _szIdents + (omc_System_getSizeOfData(threadData, (OMC_BOX_FIELD(_cr, 2)), NULL, NULL));
+
+            _szTypes = _szTypes + (omc_System_getSizeOfData(threadData, (OMC_BOX_FIELD(_cr, 3)), NULL, NULL));
+
+            _szSubs = _szSubs + (omc_System_getSizeOfData(threadData, (OMC_BOX_FIELD(_cr, 4)), NULL, NULL));
+            tmp1_c0 = 0 /* false */;
+            tmpMeta[0+1] = _cr;
+            goto tmp3_done;
+          }
+          case 3: {
+            
+            /* Pattern matching succeeded */
+            _szIdents = _szIdents + (omc_System_getSizeOfData(threadData, (OMC_BOX_FIELD(_cr, 2)), NULL, NULL));
+
+            _szTypes = _szTypes + (omc_System_getSizeOfData(threadData, (OMC_BOX_FIELD(_cr, 3)), NULL, NULL));
+
+            _szSubs = _szSubs + (omc_System_getSizeOfData(threadData, (OMC_BOX_FIELD(_cr, 4)), NULL, NULL));
+            tmp1_c0 = 1 /* true */;
+            tmpMeta[0+1] = (OMC_BOX_FIELD(_cr, 5));
+            goto tmp3_done;
+          }
+          default:
+          tmp3_default: OMC_LABEL_UNUSED; {
+            
+            /* Pattern matching succeeded */
+            tmp1_c0 = 0 /* false */;
+            tmpMeta[0+1] = _cr;
+            goto tmp3_done;
+          }
+          }
+          goto tmp3_end;
+          tmp3_end: ;
+        }
+        goto goto_2;
+        goto_2:;
+        OMC_THROW_INTERNAL();
+        goto tmp3_done;
+        tmp3_done:;
+      }
+    }
+    _b = tmp1_c0;
+    _cr = tmpMeta[0+1];
+  }
+  _return: OMC_LABEL_UNUSED
+  if (out_szTypes) { *out_szTypes = _szTypes; }
+  if (out_szSubs) { *out_szSubs = _szSubs; }
+  omc_ret_ = _szIdents;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_getConsumedMemory(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype *out_szTypes, modelica_metatype *out_szSubs)
+{
+  modelica_real _szTypes;
+  modelica_real _szSubs;
+  modelica_real _szIdents;
+  modelica_metatype out_szIdents;
+  _szIdents = omc_ComponentReference_getConsumedMemory(threadData, _inCref, &_szTypes, &_szSubs);
+  out_szIdents = omc_mk_rcon(_szIdents);
+  if (out_szTypes) { *out_szTypes = omc_mk_rcon(_szTypes); }
+  if (out_szSubs) { *out_szSubs = omc_mk_rcon(_szSubs); }
+  return out_szIdents;
+}
+
+DLLModelDirection
+void omc_ComponentReference_writeSubscripts(threadData_t *threadData, modelica_complex _file, modelica_metatype _subs, modelica_integer _escape)
+{
+  modelica_boolean _first;
+  modelica_integer _i;
+  modelica_metatype _exp = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta18;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  _first = 1 /* true */;
+  // _i has no default value.
+  // _exp has no default value.
+  if(listEmpty(_subs))
+  {
+    goto _return;
+  }
+
+  omc_File_write(threadData, _file, _OMC_LIT3);
+
+  {
+    modelica_metatype _s;
+    for (tmpMeta1 = _subs; !listEmpty(tmpMeta1); tmpMeta1=MMC_CDR(tmpMeta1))
+    {
+      _s = MMC_CAR(tmpMeta1);
+      if((!_first))
+      {
+        omc_File_write(threadData, _file, _OMC_LIT4);
+      }
+      else
+      {
+        _first = 0 /* false */;
+      }
+
+      { /* match expression */
+        modelica_metatype tmp4_1;
+        tmp4_1 = _s;
+        {
+          volatile mmc_switch_type tmp4;
+          int tmp5;
+          tmp4 = 0;
+          for (; tmp4 < 7; tmp4++) {
+            switch (MMC_SWITCH_CAST(tmp4)) {
+            case 0: {
+              if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,0) == 0) goto tmp3_end;
+              /* Pattern matching succeeded */
+              omc_File_write(threadData, _file, _OMC_LIT5);
+              goto tmp3_done;
+            }
+            case 1: {
+              modelica_metatype tmpMeta6;
+              modelica_metatype tmpMeta7;
+              modelica_integer tmp8;
+              if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,1) == 0) goto tmp3_end;
+              tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+              if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,0,1) == 0) goto tmp3_end;
+              tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 2);
+              tmp8 = omc_unbox_integer(tmpMeta7);
+              _i = tmp8  /* pattern as ty=Integer */;
+              /* Pattern matching succeeded */
+              omc_File_writeInt(threadData, _file, _i, _OMC_LIT6);
+              goto tmp3_done;
+            }
+            case 2: {
+              modelica_metatype tmpMeta9;
+              modelica_metatype tmpMeta10;
+              modelica_integer tmp11;
+              if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,1) == 0) goto tmp3_end;
+              tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 2);
+              if (mmc__uniontype__metarecord__typedef__equal(tmpMeta9,0,1) == 0) goto tmp3_end;
+              tmpMeta10 = OMC_BOX_FIELD(tmpMeta9, 2);
+              tmp11 = omc_unbox_integer(tmpMeta10);
+              _i = tmp11  /* pattern as ty=Integer */;
+              /* Pattern matching succeeded */
+              omc_File_writeInt(threadData, _file, _i, _OMC_LIT6);
+              goto tmp3_done;
+            }
+            case 3: {
+              modelica_metatype tmpMeta12;
+              modelica_metatype tmpMeta13;
+              modelica_integer tmp14;
+              if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,3,1) == 0) goto tmp3_end;
+              tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 2);
+              if (mmc__uniontype__metarecord__typedef__equal(tmpMeta12,0,1) == 0) goto tmp3_end;
+              tmpMeta13 = OMC_BOX_FIELD(tmpMeta12, 2);
+              tmp14 = omc_unbox_integer(tmpMeta13);
+              _i = tmp14  /* pattern as ty=Integer */;
+              /* Pattern matching succeeded */
+              omc_File_writeInt(threadData, _file, _i, _OMC_LIT6);
+              goto tmp3_done;
+            }
+            case 4: {
+              modelica_metatype tmpMeta15;
+              if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,1) == 0) goto tmp3_end;
+              tmpMeta15 = OMC_BOX_FIELD(tmp4_1, 2);
+              _exp = tmpMeta15;
+              /* Pattern matching succeeded */
+              omc_File_write(threadData, _file, omc_ExpressionBasics_printExpStr(threadData, _exp));
+              goto tmp3_done;
+            }
+            case 5: {
+              modelica_metatype tmpMeta16;
+              if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,1) == 0) goto tmp3_end;
+              tmpMeta16 = OMC_BOX_FIELD(tmp4_1, 2);
+              _exp = tmpMeta16;
+              /* Pattern matching succeeded */
+              omc_File_write(threadData, _file, omc_ExpressionBasics_printExpStr(threadData, _exp));
+              goto tmp3_done;
+            }
+            case 6: {
+              modelica_metatype tmpMeta17;
+              if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,3,1) == 0) goto tmp3_end;
+              tmpMeta17 = OMC_BOX_FIELD(tmp4_1, 2);
+              _exp = tmpMeta17;
+              /* Pattern matching succeeded */
+              omc_File_write(threadData, _file, omc_ExpressionBasics_printExpStr(threadData, _exp));
+              goto tmp3_done;
+            }
+            }
+            goto tmp3_end;
+            tmp3_end: ;
+          }
+          goto goto_2;
+          goto_2:;
+          OMC_THROW_INTERNAL();
+          goto tmp3_done;
+          tmp3_done:;
+        }
+      }
+      ;
+    }
+  }
+
+  omc_File_write(threadData, _file, _OMC_LIT7);
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+void boxptr_ComponentReference_writeSubscripts(threadData_t *threadData, modelica_metatype _file, modelica_metatype _subs, modelica_metatype _escape)
+{
+  modelica_integer tmp1;
+  tmp1 = omc_unbox_integer(_escape);
+  omc_ComponentReference_writeSubscripts(threadData, _file, _subs, tmp1);
+  return;
+}
+
+DLLModelDirection
+void omc_ComponentReference_writeCref(threadData_t *threadData, modelica_complex _file, modelica_metatype _cref, modelica_integer _escape)
+{
+  modelica_metatype _c = NULL;
+  modelica_metatype tmpMeta1;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  _c = _cref;
+  while(1)
+  {
+    if(!1 /* true */) break;
+    { /* match expression */
+      modelica_metatype tmp4_1;
+      tmp4_1 = _c;
+      {
+        volatile mmc_switch_type tmp4;
+        int tmp5;
+        tmp4 = 0;
+        for (; tmp4 < 4; tmp4++) {
+          switch (MMC_SWITCH_CAST(tmp4)) {
+          case 0: {
+            if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+            
+            /* Pattern matching succeeded */
+            omc_File_writeEscape(threadData, _file, (OMC_BOX_FIELD(_c, 2)), (modelica_integer)_escape);
+
+            omc_ComponentReference_writeSubscripts(threadData, _file, (OMC_BOX_FIELD(_c, 4)), (modelica_integer)_escape);
+
+            goto _return;
+            goto goto_2;
+            goto tmp3_done;
+          }
+          case 1: {
+            modelica_metatype tmpMeta6;
+            if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+            tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+            if (4 != omc_string_len(tmpMeta6) || strcmp(omc_string_data(_OMC_LIT12), omc_string_data(tmpMeta6)) != 0) goto tmp3_end;
+            
+            /* Pattern matching succeeded */
+            omc_File_write(threadData, _file, _OMC_LIT8);
+
+            omc_ComponentReference_writeCref(threadData, _file, (OMC_BOX_FIELD(_c, 5)), (modelica_integer)_escape);
+
+            omc_File_write(threadData, _file, _OMC_LIT9);
+
+            goto _return;
+            goto goto_2;
+            goto tmp3_done;
+          }
+          case 2: {
+            modelica_metatype tmpMeta7;
+            if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+            tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 2);
+            if (7 != omc_string_len(tmpMeta7) || strcmp(omc_string_data(_OMC_LIT13), omc_string_data(tmpMeta7)) != 0) goto tmp3_end;
+            
+            /* Pattern matching succeeded */
+            omc_File_write(threadData, _file, _OMC_LIT10);
+
+            omc_ComponentReference_writeCref(threadData, _file, (OMC_BOX_FIELD(_c, 5)), (modelica_integer)_escape);
+
+            omc_File_write(threadData, _file, _OMC_LIT9);
+
+            goto _return;
+            goto goto_2;
+            goto tmp3_done;
+          }
+          case 3: {
+            if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+            
+            /* Pattern matching succeeded */
+            omc_File_writeEscape(threadData, _file, (OMC_BOX_FIELD(_c, 2)), (modelica_integer)_escape);
+
+            omc_ComponentReference_writeSubscripts(threadData, _file, (OMC_BOX_FIELD(_c, 4)), (modelica_integer)_escape);
+
+            omc_File_write(threadData, _file, _OMC_LIT11);
+            tmpMeta1 = (OMC_BOX_FIELD(_c, 5));
+            goto tmp3_done;
+          }
+          }
+          goto tmp3_end;
+          tmp3_end: ;
+        }
+        goto goto_2;
+        goto_2:;
+        OMC_THROW_INTERNAL();
+        goto tmp3_done;
+        tmp3_done:;
+      }
+    }
+    _c = tmpMeta1;
+  }
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+void boxptr_ComponentReference_writeCref(threadData_t *threadData, modelica_metatype _file, modelica_metatype _cref, modelica_metatype _escape)
+{
+  modelica_integer tmp1;
+  tmp1 = omc_unbox_integer(_escape);
+  omc_ComponentReference_writeCref(threadData, _file, _cref, tmp1);
+  return;
+}
+
+DLLModelDirection
+modelica_string omc_ComponentReference_crefAppendedSubs(threadData_t *threadData, modelica_metatype _cref)
+{
+  modelica_string _s = NULL;
+  modelica_string _s1 = NULL;
+  modelica_string _s2 = NULL;
+  modelica_string tmp1;
+  modelica_string tmp2;
+  modelica_string tmp3;
+  modelica_string omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _s has no default value.
+  // _s1 has no default value.
+  // _s2 has no default value.
+  omc_string_store(&(_s1), stringDelimitList(omc_ComponentReference_toStringList(threadData, _cref), _OMC_LIT14));
+
+  omc_string_store(&(_s2), stringDelimitList(omc_List_mapMap(threadData, omc_ComponentReferenceBasics_crefSubs(threadData, _cref), boxvar_Expression_getSubscriptExp, boxvar_ExpressionBasics_printExpStr), _OMC_LIT4));
+
+  tmp1 = stringAppend(_s1,_OMC_LIT3);
+  tmp2 = stringAppend(tmp1,_s2);
+  tmp3 = stringAppend(tmp2,_OMC_LIT7);
+  omc_string_store(&(_s), tmp3);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _s;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC void omc_ComponentReference_printSubscriptBoundsError(threadData_t *threadData, modelica_metatype _inSubscriptExp, modelica_metatype _inDimension, modelica_integer _inIndex, modelica_metatype _inCref, modelica_metatype _inInfo)
+{
+  modelica_string _sub_str = NULL;
+  modelica_string _dim_str = NULL;
+  modelica_string _idx_str = NULL;
+  modelica_string _cref_str = NULL;
+  modelica_metatype tmpMeta1;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _sub_str has no default value.
+  // _dim_str has no default value.
+  // _idx_str has no default value.
+  // _cref_str has no default value.
+  omc_string_store(&(_sub_str), omc_ExpressionBasics_printExpStr(threadData, _inSubscriptExp));
+
+  omc_string_store(&(_dim_str), omc_ExpressionBasics_dimensionString(threadData, _inDimension));
+
+  omc_string_store(&(_idx_str), intString(_inIndex));
+
+  omc_string_store(&(_cref_str), omc_ComponentReferenceBasics_printComponentRefStr(threadData, _inCref));
+
+  tmpMeta1 = mmc_mk_cons(_sub_str, mmc_mk_cons(_idx_str, mmc_mk_cons(_dim_str, mmc_mk_cons(_cref_str, MMC_REFSTRUCTLIT(mmc_nil)))));
+  omc_Error_addSourceMessage(threadData, _OMC_LIT18, tmpMeta1, _inInfo);
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+PROTECTED_FUNCTION_STATIC void boxptr_ComponentReference_printSubscriptBoundsError(threadData_t *threadData, modelica_metatype _inSubscriptExp, modelica_metatype _inDimension, modelica_metatype _inIndex, modelica_metatype _inCref, modelica_metatype _inInfo)
+{
+  modelica_integer tmp1;
+  tmp1 = omc_unbox_integer(_inIndex);
+  omc_ComponentReference_printSubscriptBoundsError(threadData, _inSubscriptExp, _inDimension, tmp1, _inCref, _inInfo);
+  return;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_ComponentReference_subscriptExpOutOfBounds(threadData_t *threadData, modelica_integer _inDimSize, modelica_metatype _inSubscriptExp)
+{
+  modelica_boolean _outOutOfBounds;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outOutOfBounds has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inSubscriptExp;
+    {
+      modelica_integer _i;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _i has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_integer tmp7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,1) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmp7 = omc_unbox_integer(tmpMeta6);
+          _i = tmp7  /* pattern as ty=Integer */;
+          /* Pattern matching succeeded */
+          tmp1 = ((_i < ((modelica_integer) 1)) || (_i > _inDimSize));
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outOutOfBounds = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outOutOfBounds;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_subscriptExpOutOfBounds(threadData_t *threadData, modelica_metatype _inDimSize, modelica_metatype _inSubscriptExp)
+{
+  modelica_integer tmp1;
+  modelica_boolean _outOutOfBounds;
+  modelica_metatype out_outOutOfBounds;
+  tmp1 = omc_unbox_integer(_inDimSize);
+  _outOutOfBounds = omc_ComponentReference_subscriptExpOutOfBounds(threadData, tmp1, _inSubscriptExp);
+  out_outOutOfBounds = omc_mk_icon(_outOutOfBounds);
+  return out_outOutOfBounds;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_ComponentReference_checkCrefSubscriptBounds(threadData_t *threadData, modelica_metatype _inSubscript, modelica_metatype _inDimension, modelica_integer _inIndex, modelica_metatype _inWholeCref, modelica_metatype _inInfo)
+{
+  modelica_boolean _outIsValid;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outIsValid has no default value.
+  { /* matchcontinue expression */
+    volatile modelica_metatype tmp4_1;volatile modelica_metatype tmp4_2;
+    tmp4_1 = _inSubscript;
+    tmp4_2 = _inDimension;
+    {
+      modelica_integer _idx;
+      modelica_integer _dim;
+      modelica_metatype _expl = NULL;
+      modelica_metatype _exp = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _idx has no default value.
+      // _dim has no default value.
+      // _expl has no default value.
+      // _exp has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_integer tmp7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_integer tmp10;
+          modelica_boolean tmp11;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,0,1) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_2, 2);
+          tmp7 = omc_unbox_integer(tmpMeta6);
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,1) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta8,0,1) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta8, 2);
+          tmp10 = omc_unbox_integer(tmpMeta9);
+          _dim = tmp7  /* pattern as ty=Integer */;
+          _exp = tmpMeta8;
+          _idx = tmp10  /* pattern as ty=Integer */;
+          tmp4 += 1; /* Pattern matching succeeded; we may skip some cases if we fail */
+          /* Pattern-matching assignment */
+          tmp11 = ((_idx > ((modelica_integer) 0)) && (_idx <= _dim));
+          if (0 /* false */ != tmp11) goto goto_2;
+
+          omc_ComponentReference_printSubscriptBoundsError(threadData, _exp, _inDimension, _inIndex, _inWholeCref, _inInfo);
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta12;
+          modelica_integer tmp13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,0,1) == 0) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_2, 2);
+          tmp13 = omc_unbox_integer(tmpMeta12);
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,1) == 0) goto tmp3_end;
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta14,16,3) == 0) goto tmp3_end;
+          tmpMeta15 = OMC_BOX_FIELD(tmpMeta14, 4);
+          _dim = tmp13  /* pattern as ty=Integer */;
+          _expl = tmpMeta15;
+          /* Pattern matching succeeded */
+          _exp = omc_List_getMemberOnTrue(threadData, omc_mk_integer(_dim), _expl, boxvar_ComponentReference_subscriptExpOutOfBounds);
+
+          omc_ComponentReference_printSubscriptBoundsError(threadData, _exp, _inDimension, _inIndex, _inWholeCref, _inInfo);
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        case 2: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 3) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _outIsValid = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outIsValid;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_checkCrefSubscriptBounds(threadData_t *threadData, modelica_metatype _inSubscript, modelica_metatype _inDimension, modelica_metatype _inIndex, modelica_metatype _inWholeCref, modelica_metatype _inInfo)
+{
+  modelica_integer tmp1;
+  modelica_boolean _outIsValid;
+  modelica_metatype out_outIsValid;
+  tmp1 = omc_unbox_integer(_inIndex);
+  _outIsValid = omc_ComponentReference_checkCrefSubscriptBounds(threadData, _inSubscript, _inDimension, tmp1, _inWholeCref, _inInfo);
+  out_outIsValid = omc_mk_icon(_outIsValid);
+  return out_outIsValid;
+}
+
+PROTECTED_FUNCTION_STATIC void omc_ComponentReference_checkCrefSubscriptsBounds4(threadData_t *threadData, modelica_metatype _inSubscripts, modelica_metatype _inDimensions, modelica_integer _inIndex, modelica_metatype _inWholeCref, modelica_metatype _inInfo)
+{
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  { /* match expression */
+    modelica_metatype tmp3_1;modelica_metatype tmp3_2;
+    tmp3_1 = _inSubscripts;
+    tmp3_2 = _inDimensions;
+    {
+      modelica_metatype _sub = NULL;
+      modelica_metatype _rest_subs = NULL;
+      modelica_metatype _dim = NULL;
+      modelica_metatype _rest_dims = NULL;
+      volatile mmc_switch_type tmp3;
+      int tmp4;
+      // _sub has no default value.
+      // _rest_subs has no default value.
+      // _dim has no default value.
+      // _rest_dims has no default value.
+      tmp3 = 0;
+      for (; tmp3 < 3; tmp3++) {
+        switch (MMC_SWITCH_CAST(tmp3)) {
+        case 0: {
+          modelica_metatype tmpMeta5;
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_boolean tmp9;
+          if (listEmpty(tmp3_1)) goto tmp2_end;
+          tmpMeta5 = MMC_CAR(tmp3_1);
+          tmpMeta6 = MMC_CDR(tmp3_1);
+          if (listEmpty(tmp3_2)) goto tmp2_end;
+          tmpMeta7 = MMC_CAR(tmp3_2);
+          tmpMeta8 = MMC_CDR(tmp3_2);
+          _sub = tmpMeta5;
+          _rest_subs = tmpMeta6;
+          _dim = tmpMeta7;
+          _rest_dims = tmpMeta8;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp9 = omc_ComponentReference_checkCrefSubscriptBounds(threadData, _sub, _dim, _inIndex, _inWholeCref, _inInfo);
+          if (1 /* true */ != tmp9) goto goto_1;
+
+          /* Tail recursive call */
+          _inSubscripts = _rest_subs;
+          _inDimensions = _rest_dims;
+          _inIndex = ((modelica_integer) 1) + _inIndex;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          ;
+          goto tmp2_done;
+        }
+        case 1: {
+          if (!listEmpty(tmp3_1)) goto tmp2_end;
+          
+          /* Pattern matching succeeded */
+          goto tmp2_done;
+        }
+        case 2: {
+          if (!listEmpty(tmp3_2)) goto tmp2_end;
+          
+          /* Pattern matching succeeded */
+          goto tmp2_done;
+        }
+        }
+        goto tmp2_end;
+        tmp2_end: ;
+      }
+      goto goto_1;
+      goto_1:;
+      OMC_THROW_INTERNAL();
+      goto tmp2_done;
+      tmp2_done:;
+    }
+  }
+  ;
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+PROTECTED_FUNCTION_STATIC void boxptr_ComponentReference_checkCrefSubscriptsBounds4(threadData_t *threadData, modelica_metatype _inSubscripts, modelica_metatype _inDimensions, modelica_metatype _inIndex, modelica_metatype _inWholeCref, modelica_metatype _inInfo)
+{
+  modelica_integer tmp1;
+  tmp1 = omc_unbox_integer(_inIndex);
+  omc_ComponentReference_checkCrefSubscriptsBounds4(threadData, _inSubscripts, _inDimensions, tmp1, _inWholeCref, _inInfo);
+  return;
+}
+
+PROTECTED_FUNCTION_STATIC void omc_ComponentReference_checkCrefSubscriptsBounds3(threadData_t *threadData, modelica_metatype _inCrefType, modelica_metatype _inSubscripts, modelica_metatype _inWholeCref, modelica_metatype _inInfo)
+{
+  modelica_metatype _dims = NULL;
+  modelica_metatype _subs = NULL;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _dims has no default value.
+  // _subs has no default value.
+  _dims = omc_TypesDump_getDimensions(threadData, _inCrefType);
+
+  _dims = listReverse(_dims);
+
+  _subs = listReverse(_inSubscripts);
+
+  omc_ComponentReference_checkCrefSubscriptsBounds4(threadData, _subs, _dims, ((modelica_integer) 1), _inWholeCref, _inInfo);
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+
+PROTECTED_FUNCTION_STATIC void omc_ComponentReference_checkCrefSubscriptsBounds2(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _inWholeCref, modelica_metatype _inInfo)
+{
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  { /* match expression */
+    modelica_metatype tmp3_1;
+    tmp3_1 = _inCref;
+    {
+      modelica_metatype _ty = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _rest_cr = NULL;
+      volatile mmc_switch_type tmp3;
+      int tmp4;
+      // _ty has no default value.
+      // _subs has no default value.
+      // _rest_cr has no default value.
+      tmp3 = 0;
+      for (; tmp3 < 2; tmp3++) {
+        switch (MMC_SWITCH_CAST(tmp3)) {
+        case 0: {
+          modelica_metatype tmpMeta5;
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp3_1,0,4) == 0) goto tmp2_end;
+          tmpMeta5 = OMC_BOX_FIELD(tmp3_1, 3);
+          tmpMeta6 = OMC_BOX_FIELD(tmp3_1, 4);
+          tmpMeta7 = OMC_BOX_FIELD(tmp3_1, 5);
+          _ty = tmpMeta5;
+          _subs = tmpMeta6;
+          _rest_cr = tmpMeta7;
+          /* Pattern matching succeeded */
+          omc_ComponentReference_checkCrefSubscriptsBounds3(threadData, _ty, _subs, _inWholeCref, _inInfo);
+
+          /* Tail recursive call */
+          _inCref = _rest_cr;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          ;
+          goto tmp2_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp3_1,1,3) == 0) goto tmp2_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp3_1, 3);
+          tmpMeta9 = OMC_BOX_FIELD(tmp3_1, 4);
+          _ty = tmpMeta8;
+          _subs = tmpMeta9;
+          /* Pattern matching succeeded */
+          omc_ComponentReference_checkCrefSubscriptsBounds3(threadData, _ty, _subs, _inWholeCref, _inInfo);
+          goto tmp2_done;
+        }
+        }
+        goto tmp2_end;
+        tmp2_end: ;
+      }
+      goto goto_1;
+      goto_1:;
+      OMC_THROW_INTERNAL();
+      goto tmp2_done;
+      tmp2_done:;
+    }
+  }
+  ;
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+
+DLLModelDirection
+void omc_ComponentReference_checkCrefSubscriptsBounds(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _inInfo)
+{
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  omc_ComponentReference_checkCrefSubscriptsBounds2(threadData, _inCref, _inCref, _inInfo);
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_integer omc_ComponentReference_identifierCount__tail(threadData_t *threadData, modelica_metatype _inCref, modelica_integer _inAccumCount)
+{
+  modelica_integer _outIdCount;
+  modelica_integer tmp1 = 0;
+  modelica_integer omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outIdCount has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 5);
+          _cr = tmpMeta6;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inCref = _cr;
+          _inAccumCount = ((modelica_integer) 1) + _inAccumCount;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = ((modelica_integer) 1) + _inAccumCount;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outIdCount = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outIdCount;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_identifierCount__tail(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _inAccumCount)
+{
+  modelica_integer tmp1;
+  modelica_integer _outIdCount;
+  modelica_metatype out_outIdCount;
+  tmp1 = omc_unbox_integer(_inAccumCount);
+  _outIdCount = omc_ComponentReference_identifierCount__tail(threadData, _inCref, tmp1);
+  out_outIdCount = omc_mk_icon(_outIdCount);
+  return out_outIdCount;
+}
+
+DLLModelDirection
+modelica_integer omc_ComponentReference_identifierCount(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_integer _outIdCount;
+  modelica_integer omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outIdCount has no default value.
+  _outIdCount = omc_ComponentReference_identifierCount__tail(threadData, _inCref, ((modelica_integer) 0));
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outIdCount;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_identifierCount(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_integer _outIdCount;
+  modelica_metatype out_outIdCount;
+  _outIdCount = omc_ComponentReference_identifierCount(threadData, _inCref);
+  out_outIdCount = omc_mk_icon(_outIdCount);
+  return out_outIdCount;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_implode__tail(threadData_t *threadData, modelica_metatype _inParts, modelica_metatype _inAccumCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inParts;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _ty = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _rest = NULL;
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _ty has no default value.
+      // _subs has no default value.
+      // _rest has no default value.
+      // _cr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = MMC_CAR(tmp4_1);
+          tmpMeta7 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,1,3) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta6, 2);
+          tmpMeta9 = OMC_BOX_FIELD(tmpMeta6, 3);
+          tmpMeta10 = OMC_BOX_FIELD(tmpMeta6, 4);
+          _id = tmpMeta8;
+          _ty = tmpMeta9;
+          _subs = tmpMeta10;
+          _rest = tmpMeta7;
+          /* Pattern matching succeeded */
+          tmpMeta11 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, _id, _ty, _subs, _inAccumCref);
+          _cr = tmpMeta11;
+          /* Tail recursive call */
+          _inParts = _rest;
+          _inAccumCref = _cr;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 1: {
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inAccumCref;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_implode__reverse(threadData_t *threadData, modelica_metatype _inParts)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype _first = NULL;
+  modelica_metatype _rest = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype tmpMeta3;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  // _first has no default value.
+  // _rest has no default value.
+  /* Pattern-matching assignment */
+  tmpMeta1 = _inParts;
+  if (listEmpty(tmpMeta1)) OMC_THROW_INTERNAL();
+  tmpMeta2 = MMC_CAR(tmpMeta1);
+  tmpMeta3 = MMC_CDR(tmpMeta1);
+  _first = tmpMeta2;
+  _rest = tmpMeta3;
+
+  _outCref = omc_ComponentReference_implode__tail(threadData, _rest, _first);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_implode(threadData_t *threadData, modelica_metatype _inParts)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  _outCref = omc_ComponentReference_implode__reverse(threadData, listReverse(_inParts));
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_explode__tail(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _inParts)
+{
+  modelica_metatype _outParts = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outParts has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_metatype _first_cr = NULL;
+      modelica_metatype _rest_cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _first_cr has no default value.
+      // _rest_cr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 5);
+          _rest_cr = tmpMeta6;
+          /* Pattern matching succeeded */
+          _first_cr = omc_ComponentReferenceBasics_crefFirstCref(threadData, _inCref);
+          tmpMeta7 = mmc_mk_cons(_first_cr, _inParts);
+          /* Tail recursive call */
+          _inCref = _rest_cr;
+          _inParts = tmpMeta7;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta8;
+          
+          /* Pattern matching succeeded */
+          tmpMeta8 = mmc_mk_cons(_inCref, _inParts);
+          tmpMeta1 = tmpMeta8;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outParts = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outParts;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_explode(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outParts = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outParts has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outParts = listReverseInPlace(omc_ComponentReference_explode__tail(threadData, _inCref, tmpMeta1));
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outParts;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_expandArrayCref1(threadData_t *threadData, modelica_metatype _inCr, modelica_metatype _inSubscripts, modelica_metatype _inAccumSubs, modelica_metatype _inAccumCrefs)
+{
+  modelica_metatype _outCrefs = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCrefs has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inSubscripts;
+    {
+      modelica_metatype _sub = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _rest_subs = NULL;
+      modelica_metatype _crefs = NULL;
+      modelica_metatype _cref = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _sub has no default value.
+      // _subs has no default value.
+      // _rest_subs has no default value.
+      // _crefs has no default value.
+      // _cref has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = MMC_CAR(tmp4_1);
+          tmpMeta7 = MMC_CDR(tmp4_1);
+          if (listEmpty(tmpMeta6)) goto tmp3_end;
+          tmpMeta8 = MMC_CAR(tmpMeta6);
+          tmpMeta9 = MMC_CDR(tmpMeta6);
+          _sub = tmpMeta8;
+          _subs = tmpMeta9;
+          _rest_subs = tmpMeta7;
+          /* Pattern matching succeeded */
+          tmpMeta10 = mmc_mk_cons(_subs, _rest_subs);
+          _crefs = omc_ComponentReference_expandArrayCref1(threadData, _inCr, tmpMeta10, _inAccumSubs, _inAccumCrefs);
+          tmpMeta11 = mmc_mk_cons(_sub, _inAccumSubs);
+          /* Tail recursive call */
+          _inSubscripts = _rest_subs;
+          _inAccumSubs = tmpMeta11;
+          _inAccumCrefs = _crefs;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta12 = MMC_CAR(tmp4_1);
+          tmpMeta13 = MMC_CDR(tmp4_1);
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inAccumCrefs;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta14;
+          
+          /* Pattern matching succeeded */
+          _cref = omc_ComponentReference_crefSetLastSubs(threadData, _inCr, _inAccumSubs);
+          tmpMeta14 = mmc_mk_cons(_cref, _inAccumCrefs);
+          tmpMeta1 = tmpMeta14;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCrefs = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCrefs;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_expandArrayCref(threadData_t *threadData, modelica_metatype _inCr, modelica_metatype _inDims)
+{
+  modelica_metatype _outCrefs = NULL;
+  modelica_metatype _lasttype = NULL;
+  modelica_metatype _tmpcref = NULL;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCrefs has no default value.
+  // _lasttype has no default value.
+  // _tmpcref has no default value.
+  _lasttype = omc_ComponentReference_crefLastType(threadData, _inCr);
+
+  _lasttype = omc_Types_liftTypeWithDims(threadData, _lasttype, _inDims);
+
+  _tmpcref = omc_ComponentReference_crefSetLastType(threadData, _inCr, _lasttype);
+
+  _outCrefs = omc_ComponentReference_expandCref(threadData, _tmpcref, 0 /* false */);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCrefs;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_replaceLast(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _inNewLast)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_string _ident = NULL;
+      modelica_metatype _ty = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _cref = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _ident has no default value.
+      // _ty has no default value.
+      // _subs has no default value.
+      // _cref has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 5);
+          _ident = tmpMeta6;
+          _ty = tmpMeta7;
+          _subs = tmpMeta8;
+          _cref = tmpMeta9;
+          /* Pattern matching succeeded */
+          _cref = omc_ComponentReference_replaceLast(threadData, _cref, _inNewLast);
+          tmpMeta10 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, _ident, _ty, _subs, _cref);
+          tmpMeta1 = tmpMeta10;
+          goto tmp3_done;
+        }
+        case 1: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inNewLast;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_makeCrefsFromSubScriptExp(threadData_t *threadData, modelica_metatype _inExp)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inExp;
+    {
+      modelica_metatype _op = NULL;
+      modelica_metatype _cr1 = NULL;
+      modelica_metatype _cr2 = NULL;
+      modelica_string _str = NULL;
+      modelica_metatype _e1 = NULL;
+      modelica_metatype _e2 = NULL;
+      modelica_metatype _enum_lit = NULL;
+      int tmp4;
+      // _op has no default value.
+      // _cr1 has no default value.
+      // _cr2 has no default value.
+      // _str has no default value.
+      // _e1 has no default value.
+      // _e2 has no default value.
+      // _enum_lit has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 3: {
+          modelica_metatype tmpMeta5;
+          modelica_metatype tmpMeta6;
+          
+          /* Pattern matching succeeded */
+          omc_string_store(&(_str), omc_ExpressionBasics_printExpStr(threadData, _inExp));
+          tmpMeta5 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta6 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _str, _OMC_LIT1, tmpMeta5);
+          tmpMeta1 = tmpMeta6;
+          goto tmp3_done;
+        }
+        case 9: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_Expression_expCref(threadData, _inExp);
+          goto tmp3_done;
+        }
+        case 10: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,7,3) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 4);
+          _e1 = tmpMeta7;
+          _op = tmpMeta8;
+          _e2 = tmpMeta9;
+          /* Pattern matching succeeded */
+          omc_string_store(&(_str), omc_ExpressionDump_binopSymbol(threadData, _op));
+
+          _cr1 = omc_ComponentReference_makeCrefsFromSubScriptExp(threadData, _e1);
+
+          _cr2 = omc_ComponentReference_makeCrefsFromSubScriptExp(threadData, _e2);
+
+          _outCref = omc_ComponentReference_prependStringCref(threadData, _str, _cr1);
+          tmpMeta1 = omc_ComponentReference_joinCrefs(threadData, _outCref, _cr2);
+          goto tmp3_done;
+        }
+        case 8: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,5,2) == 0) goto tmp3_end;
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 2);
+          
+          _enum_lit = tmpMeta10;
+          /* Pattern matching succeeded */
+          omc_string_store(&(_str), omc_System_stringReplace(threadData, omc_AbsynUtil_pathString(threadData, _enum_lit, _OMC_LIT11, 1 /* true */, 0 /* false */), _OMC_LIT11, _OMC_LIT19));
+          tmpMeta11 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta12 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _str, _OMC_LIT1, tmpMeta11);
+          tmpMeta1 = tmpMeta12;
+          goto tmp3_done;
+        }
+        default:
+        tmp3_default: OMC_LABEL_UNUSED; {
+          modelica_string tmp13;
+          modelica_string tmp14;
+          
+          /* Pattern matching succeeded */
+          omc_string_store(&(_str), omc_ExpressionDump_dumpExpStr(threadData, _inExp, ((modelica_integer) 0)));
+
+          tmp13 = stringAppend(_OMC_LIT20,_str);
+          tmp14 = stringAppend(tmp13,_OMC_LIT21);
+          omc_Error_addInternalError(threadData, tmp14, _OMC_LIT23);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_makeCrefsFromSubScriptLst(threadData_t *threadData, modelica_metatype _inSubscriptLst, modelica_metatype _inPreCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype tmpMeta10;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  _outCref = _inPreCref;
+  {
+    modelica_metatype _subScript;
+    for (tmpMeta1 = _inSubscriptLst; !listEmpty(tmpMeta1); tmpMeta1=MMC_CDR(tmpMeta1))
+    {
+      _subScript = MMC_CAR(tmpMeta1);
+      { /* match expression */
+        modelica_metatype tmp5_1;
+        tmp5_1 = _subScript;
+        {
+          modelica_metatype _cr = NULL;
+          modelica_metatype _e = NULL;
+          modelica_string _str = NULL;
+          volatile mmc_switch_type tmp5;
+          int tmp6;
+          // _cr has no default value.
+          // _e has no default value.
+          // _str has no default value.
+          tmp5 = 0;
+          for (; tmp5 < 2; tmp5++) {
+            switch (MMC_SWITCH_CAST(tmp5)) {
+            case 0: {
+              modelica_metatype tmpMeta7;
+              if (mmc__uniontype__metarecord__typedef__equal(tmp5_1,2,1) == 0) goto tmp4_end;
+              tmpMeta7 = OMC_BOX_FIELD(tmp5_1, 2);
+              _e = tmpMeta7;
+              /* Pattern matching succeeded */
+              _cr = omc_ComponentReference_makeCrefsFromSubScriptExp(threadData, _e);
+              tmpMeta2 = omc_ComponentReference_joinCrefs(threadData, _outCref, _cr);
+              goto tmp4_done;
+            }
+            case 1: {
+              modelica_string tmp8;
+              modelica_string tmp9;
+              
+              /* Pattern matching succeeded */
+              omc_string_store(&(_str), omc_ExpressionBasics_printSubscriptStr(threadData, _subScript));
+
+              tmp8 = stringAppend(_OMC_LIT24,_str);
+              tmp9 = stringAppend(tmp8,_OMC_LIT21);
+              omc_Error_addInternalError(threadData, tmp9, _OMC_LIT25);
+              goto goto_3;
+              goto tmp4_done;
+            }
+            }
+            goto tmp4_end;
+            tmp4_end: ;
+          }
+          goto goto_3;
+          goto_3:;
+          OMC_THROW_INTERNAL();
+          goto tmp4_done;
+          tmp4_done:;
+        }
+      }
+      _outCref = tmpMeta2;
+    }
+  }
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_replaceSubsWithString(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_string _ident = NULL;
+      modelica_metatype _identType = NULL;
+      modelica_metatype _subscriptLst = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _cr1 = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _ident has no default value.
+      // _identType has no default value.
+      // _subscriptLst has no default value.
+      // _cr has no default value.
+      // _cr1 has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 5; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta8)) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 5);
+          _ident = tmpMeta6;
+          _identType = tmpMeta7;
+          _cr = tmpMeta9;
+          /* Pattern matching succeeded */
+          _cr1 = omc_ComponentReference_replaceSubsWithString(threadData, _cr);
+          tmpMeta10 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta11 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, _ident, _identType, tmpMeta10, _cr1);
+          tmpMeta1 = tmpMeta11;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta15 = OMC_BOX_FIELD(tmp4_1, 5);
+          _ident = tmpMeta12;
+          _identType = tmpMeta13;
+          _subscriptLst = tmpMeta14;
+          _cr = tmpMeta15;
+          /* Pattern matching succeeded */
+          _identType = omc_Expression_unliftArrayTypeWithSubs(threadData, _subscriptLst, _identType);
+
+          _cr1 = omc_ComponentReference_replaceSubsWithString(threadData, _cr);
+
+          tmpMeta16 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta17 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _ident, _identType, tmpMeta16);
+          _cr = omc_ComponentReference_makeCrefsFromSubScriptLst(threadData, _subscriptLst, tmpMeta17);
+          tmpMeta1 = omc_ComponentReference_joinCrefs(threadData, _cr, _cr1);
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta18;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta18 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta18)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inCref;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta19;
+          modelica_metatype tmpMeta20;
+          modelica_metatype tmpMeta21;
+          modelica_metatype tmpMeta22;
+          modelica_metatype tmpMeta23;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta19 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta20 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta21 = OMC_BOX_FIELD(tmp4_1, 4);
+          _ident = tmpMeta19;
+          _identType = tmpMeta20;
+          _subscriptLst = tmpMeta21;
+          /* Pattern matching succeeded */
+          _identType = omc_Expression_unliftArrayTypeWithSubs(threadData, _subscriptLst, _identType);
+          tmpMeta22 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta23 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _ident, _identType, tmpMeta22);
+          tmpMeta1 = omc_ComponentReference_makeCrefsFromSubScriptLst(threadData, _subscriptLst, tmpMeta23);
+          goto tmp3_done;
+        }
+        case 4: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,3,0) == 0) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inCref;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_expandCref2(threadData_t *threadData, modelica_string _inId, modelica_metatype _inType, modelica_metatype _inSubscripts, modelica_metatype _inDimensions)
+{
+  modelica_metatype _outCrefs = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype _subslst = NULL;
+  modelica_metatype tmpMeta2;
+  modelica_metatype tmpMeta3;
+  modelica_metatype tmpMeta4;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outCrefs = tmpMeta1;
+  // _subslst has no default value.
+  _subslst = omc_List_threadMap(threadData, _inSubscripts, _inDimensions, boxvar_Expression_expandSubscript);
+
+  _subslst = omc_List_combination(threadData, _subslst);
+
+  {
+    modelica_metatype _subs;
+    for (tmpMeta2 = _subslst; !listEmpty(tmpMeta2); tmpMeta2=MMC_CDR(tmpMeta2))
+    {
+      _subs = MMC_CAR(tmpMeta2);
+      tmpMeta3 = mmc_mk_cons(omc_ComponentReferenceBasics_makeCrefIdent(threadData, _inId, _inType, _subs), _outCrefs);
+      _outCrefs = tmpMeta3;
+    }
+  }
+
+  _outCrefs = listReverse(_outCrefs);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCrefs;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_expandCrefQual(threadData_t *threadData, modelica_metatype _inHeadCrefs, modelica_metatype _inRestCrefs)
+{
+  modelica_metatype _outCrefs = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype _crefs = NULL;
+  modelica_metatype tmpMeta2;
+  modelica_metatype tmpMeta3;
+  modelica_metatype tmpMeta7;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outCrefs = tmpMeta1;
+  // _crefs has no default value.
+  {
+    modelica_metatype _cref;
+    for (tmpMeta2 = _inHeadCrefs; !listEmpty(tmpMeta2); tmpMeta2=MMC_CDR(tmpMeta2))
+    {
+      _cref = MMC_CAR(tmpMeta2);
+      {
+        modelica_metatype __omcQ_24tmpVar3;
+        modelica_metatype* tmp4;
+        modelica_metatype tmpMeta5;
+        modelica_metatype __omcQ_24tmpVar2;
+        modelica_integer tmp6;
+        modelica_metatype _rest_cref_loopVar = 0;
+        modelica_metatype _rest_cref;
+        _rest_cref_loopVar = _inRestCrefs;
+        tmpMeta5 = MMC_REFSTRUCTLIT(mmc_nil);
+        __omcQ_24tmpVar3 = tmpMeta5; /* defaultValue */
+        tmp4 = &__omcQ_24tmpVar3;
+        while(1) {
+          tmp6 = 1;
+          if (!listEmpty(_rest_cref_loopVar)) {
+            _rest_cref = MMC_CAR(_rest_cref_loopVar);
+            _rest_cref_loopVar = MMC_CDR(_rest_cref_loopVar);
+            tmp6--;
+          }
+          if (tmp6 == 0) {
+            __omcQ_24tmpVar2 = omc_ComponentReference_joinCrefs(threadData, _cref, _rest_cref);
+            *tmp4 = mmc_mk_cons(__omcQ_24tmpVar2,0);
+            tmp4 = &MMC_CDR(*tmp4);
+          } else if (tmp6 == 1) {
+            break;
+          } else {
+            OMC_THROW_INTERNAL();
+          }
+        }
+        *tmp4 = mmc_mk_nil();
+        tmpMeta3 = __omcQ_24tmpVar3;
+      }
+      _crefs = tmpMeta3;
+
+      _outCrefs = listAppend(_crefs, _outCrefs);
+    }
+  }
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCrefs;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_expandCrefLst(threadData_t *threadData, modelica_metatype _inCrefs, modelica_metatype _varLst, modelica_metatype _inCrefsAcc)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCrefs;
+    {
+      modelica_metatype _cr = NULL;
+      modelica_metatype _crefs = NULL;
+      modelica_metatype _rest = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cr has no default value.
+      // _crefs has no default value.
+      // _rest has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_List_flatten(threadData, _inCrefsAcc);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = MMC_CAR(tmp4_1);
+          tmpMeta7 = MMC_CDR(tmp4_1);
+          _cr = tmpMeta6;
+          _rest = tmpMeta7;
+          /* Pattern matching succeeded */
+          _crefs = omc_List_map(threadData, _varLst, boxvar_ComponentReference_creffromVar);
+
+          _crefs = omc_List_map1r(threadData, _crefs, boxvar_ComponentReference_joinCrefs, _cr);
+          tmpMeta8 = mmc_mk_cons(_crefs, _inCrefsAcc);
+          /* Tail recursive call */
+          _inCrefs = _rest;
+          _inCrefsAcc = tmpMeta8;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+static modelica_metatype closure0_ComponentReference_expandCref__impl(threadData_t *thData, modelica_metatype closure, modelica_metatype inCref)
+{
+  modelica_metatype expandRecord = OMC_BOX_FIELD(closure, 1);
+  return boxptr_ComponentReference_expandCref__impl(thData, inCref, expandRecord);
+}
+DLLModelDirection
+modelica_metatype omc_ComponentReference_expandCref__impl(threadData_t *threadData, modelica_metatype _inCref, modelica_boolean _expandRecord)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* matchcontinue expression */
+    volatile modelica_metatype tmp4_1;volatile modelica_boolean tmp4_2;
+    tmp4_1 = _inCref;
+    tmp4_2 = _expandRecord;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _ty = NULL;
+      modelica_metatype _basety = NULL;
+      modelica_metatype _correctTy = NULL;
+      modelica_metatype _dims = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _cref = NULL;
+      modelica_metatype _crefs = NULL;
+      modelica_metatype _crefs2 = NULL;
+      modelica_metatype _varLst = NULL;
+      modelica_integer _missing_subs;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _ty has no default value.
+      // _basety has no default value.
+      // _correctTy has no default value.
+      // _dims has no default value.
+      // _subs has no default value.
+      // _cref has no default value.
+      // _crefs has no default value.
+      // _crefs2 has no default value.
+      // _varLst has no default value.
+      // _missing_subs has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 8; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (1 /* true */ != tmp4_2) goto tmp3_end;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,9,4) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,3,1) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta6, 3);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta9)) goto tmp3_end;
+          _varLst = tmpMeta8;
+          tmp4 += 6; /* Pattern matching succeeded; we may skip some cases if we fail */
+          _crefs = omc_List_map(threadData, _varLst, boxvar_ComponentReference_creffromVar);
+
+          _crefs = omc_List_map1r(threadData, _crefs, boxvar_ComponentReference_joinCrefs, _inCref);
+          tmpMeta10 = omc_mk_box1(0, omc_mk_boolean(1 /* true */));
+          tmpMeta1 = omc_List_mapFlat(threadData, _crefs, (modelica_fnptr) omc_mk_box2(0,closure0_ComponentReference_expandCref__impl,tmpMeta10));
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          if (1 /* true */ != tmp4_2) goto tmp3_end;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta12,6,2) == 0) goto tmp3_end;
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta13)) goto tmp3_end;
+          _id = tmpMeta11;
+          _ty = tmpMeta12;
+          /* Pattern matching succeeded */
+          /* Pattern-matching tuple assignment */
+          tmpMeta15 = omc_TypesDump_flattenArrayType(threadData, _ty, &tmpMeta14);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta15,9,4) == 0) goto goto_2;
+          tmpMeta16 = OMC_BOX_FIELD(tmpMeta15, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta16,3,1) == 0) goto goto_2;
+          tmpMeta17 = OMC_BOX_FIELD(tmpMeta15, 3);
+          _basety = tmpMeta15;
+          _varLst = tmpMeta17;
+          _dims = tmpMeta14;
+
+          tmpMeta18 = omc_mk_box3(9, &DAE_Type_T__ARRAY__desc, _basety, _dims);
+          _correctTy = tmpMeta18;
+
+          _subs = omc_List_fill(threadData, _OMC_LIT26, listLength(_dims));
+
+          _crefs = omc_ComponentReference_expandCref2(threadData, _id, _correctTy, _subs, _dims);
+          tmpMeta19 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = omc_ComponentReference_expandCrefLst(threadData, _crefs, _varLst, tmpMeta19);
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta20;
+          modelica_metatype tmpMeta21;
+          modelica_metatype tmpMeta22;
+          modelica_metatype tmpMeta23;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta20 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta21 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta21,6,2) == 0) goto tmp3_end;
+          tmpMeta22 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta22)) goto tmp3_end;
+          
+          _id = tmpMeta20;
+          _ty = tmpMeta21;
+          /* Pattern matching succeeded */
+          _basety = omc_TypesDump_flattenArrayType(threadData, _ty ,&_dims);
+
+          tmpMeta23 = omc_mk_box3(9, &DAE_Type_T__ARRAY__desc, _basety, _dims);
+          _correctTy = tmpMeta23;
+
+          _subs = omc_List_fill(threadData, _OMC_LIT26, listLength(_dims));
+          tmpMeta1 = omc_ComponentReference_expandCref2(threadData, _id, _correctTy, _subs, _dims);
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta24;
+          modelica_metatype tmpMeta25;
+          modelica_metatype tmpMeta26;
+          modelica_metatype tmpMeta27;
+          modelica_metatype tmpMeta28;
+          modelica_metatype tmpMeta29;
+          modelica_metatype tmpMeta30;
+          modelica_metatype tmpMeta31;
+          modelica_metatype tmpMeta32;
+          if (1 /* true */ != tmp4_2) goto tmp3_end;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta24 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta25 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta25,6,2) == 0) goto tmp3_end;
+          tmpMeta26 = OMC_BOX_FIELD(tmp4_1, 4);
+          _id = tmpMeta24;
+          _ty = tmpMeta25;
+          _subs = tmpMeta26;
+          /* Pattern matching succeeded */
+          /* Pattern-matching tuple assignment */
+          tmpMeta28 = omc_TypesDump_flattenArrayType(threadData, _ty, &tmpMeta27);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta28,9,4) == 0) goto goto_2;
+          tmpMeta29 = OMC_BOX_FIELD(tmpMeta28, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta29,3,1) == 0) goto goto_2;
+          tmpMeta30 = OMC_BOX_FIELD(tmpMeta28, 3);
+          _basety = tmpMeta28;
+          _varLst = tmpMeta30;
+          _dims = tmpMeta27;
+
+          tmpMeta31 = omc_mk_box3(9, &DAE_Type_T__ARRAY__desc, _basety, _dims);
+          _correctTy = tmpMeta31;
+
+          _missing_subs = listLength(_dims) - listLength(_subs);
+
+          if((_missing_subs > ((modelica_integer) 0)))
+          {
+            _subs = listAppend(_subs, omc_List_fill(threadData, _OMC_LIT26, _missing_subs));
+          }
+
+          _crefs = omc_ComponentReference_expandCref2(threadData, _id, _correctTy, _subs, _dims);
+          tmpMeta32 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = omc_ComponentReference_expandCrefLst(threadData, _crefs, _varLst, tmpMeta32);
+          goto tmp3_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta33;
+          modelica_metatype tmpMeta34;
+          modelica_metatype tmpMeta35;
+          modelica_metatype tmpMeta36;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta33 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta34 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta34,6,2) == 0) goto tmp3_end;
+          tmpMeta35 = OMC_BOX_FIELD(tmp4_1, 4);
+          
+          _id = tmpMeta33;
+          _ty = tmpMeta34;
+          _subs = tmpMeta35;
+          tmp4 += 2; /* Pattern matching succeeded; we may skip some cases if we fail */
+          _basety = omc_TypesDump_flattenArrayType(threadData, _ty ,&_dims);
+
+          tmpMeta36 = omc_mk_box3(9, &DAE_Type_T__ARRAY__desc, _basety, _dims);
+          _correctTy = tmpMeta36;
+
+          _missing_subs = listLength(_dims) - listLength(_subs);
+
+          if((_missing_subs > ((modelica_integer) 0)))
+          {
+            _subs = listAppend(_subs, omc_List_fill(threadData, _OMC_LIT26, _missing_subs));
+          }
+          tmpMeta1 = omc_ComponentReference_expandCref2(threadData, _id, _correctTy, _subs, _dims);
+          goto tmp3_done;
+        }
+        case 5: {
+          modelica_metatype tmpMeta37;
+          modelica_metatype tmpMeta38;
+          modelica_metatype tmpMeta39;
+          modelica_metatype tmpMeta40;
+          modelica_metatype tmpMeta41;
+          modelica_metatype tmpMeta42;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta37 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta38 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta38,6,2) == 0) goto tmp3_end;
+          tmpMeta39 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta40 = OMC_BOX_FIELD(tmp4_1, 5);
+          
+          _id = tmpMeta37;
+          _ty = tmpMeta38;
+          _subs = tmpMeta39;
+          _cref = tmpMeta40;
+          /* Pattern matching succeeded */
+          _crefs = omc_ComponentReference_expandCref__impl(threadData, _cref, _expandRecord);
+
+          _basety = omc_TypesDump_flattenArrayType(threadData, _ty ,&_dims);
+
+          tmpMeta41 = omc_mk_box3(9, &DAE_Type_T__ARRAY__desc, _basety, _dims);
+          _correctTy = tmpMeta41;
+
+          tmpMeta42 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _id, _correctTy, _subs);
+          _cref = tmpMeta42;
+
+          _crefs2 = omc_ComponentReference_expandCref__impl(threadData, _cref, 0 /* false */);
+
+          _crefs2 = listReverse(_crefs2);
+          tmpMeta1 = omc_ComponentReference_expandCrefQual(threadData, _crefs2, _crefs);
+          goto tmp3_done;
+        }
+        case 6: {
+          modelica_metatype tmpMeta43;
+          modelica_metatype tmpMeta44;
+          modelica_metatype tmpMeta45;
+          modelica_metatype tmpMeta46;
+          modelica_metatype tmpMeta47;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta43 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta44 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta45 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta46 = OMC_BOX_FIELD(tmp4_1, 5);
+          
+          _id = tmpMeta43;
+          _ty = tmpMeta44;
+          _subs = tmpMeta45;
+          _cref = tmpMeta46;
+          /* Pattern matching succeeded */
+          _crefs = omc_ComponentReference_expandCref__impl(threadData, _cref, _expandRecord);
+          {
+            modelica_metatype __omcQ_24tmpVar5;
+            modelica_metatype* tmp48;
+            modelica_metatype tmpMeta49;
+            modelica_metatype __omcQ_24tmpVar4;
+            modelica_integer tmp50;
+            modelica_metatype _c_loopVar = 0;
+            modelica_metatype _c;
+            _c_loopVar = _crefs;
+            tmpMeta49 = MMC_REFSTRUCTLIT(mmc_nil);
+            __omcQ_24tmpVar5 = tmpMeta49; /* defaultValue */
+            tmp48 = &__omcQ_24tmpVar5;
+            while(1) {
+              tmp50 = 1;
+              if (!listEmpty(_c_loopVar)) {
+                _c = MMC_CAR(_c_loopVar);
+                _c_loopVar = MMC_CDR(_c_loopVar);
+                tmp50--;
+              }
+              if (tmp50 == 0) {
+                __omcQ_24tmpVar4 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _ty, _subs, _c);
+                *tmp48 = mmc_mk_cons(__omcQ_24tmpVar4,0);
+                tmp48 = &MMC_CDR(*tmp48);
+              } else if (tmp50 == 1) {
+                break;
+              } else {
+                goto goto_2;
+              }
+            }
+            *tmp48 = mmc_mk_nil();
+            tmpMeta47 = __omcQ_24tmpVar5;
+          }
+          tmpMeta1 = tmpMeta47;
+          goto tmp3_done;
+        }
+        case 7: {
+          modelica_metatype tmpMeta51;
+          
+          /* Pattern matching succeeded */
+          tmpMeta51 = mmc_mk_cons(_inCref, MMC_REFSTRUCTLIT(mmc_nil));
+          tmpMeta1 = tmpMeta51;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 8) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_expandCref__impl(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _expandRecord)
+{
+  modelica_integer tmp1;
+  modelica_metatype _outCref = NULL;
+  tmp1 = omc_unbox_integer(_expandRecord);
+  _outCref = omc_ComponentReference_expandCref__impl(threadData, _inCref, tmp1);
+  /* skip box _outCref; list<DAE.ComponentRef> */
+  return _outCref;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_expandCref(threadData_t *threadData, modelica_metatype _inCref, modelica_boolean _expandRecord)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_ComponentReference_expandCref__impl(threadData, _inCref, _expandRecord);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_boolean tmp6;
+          modelica_string tmp7;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp6 = omc_Flags_isSet(threadData, _OMC_LIT29);
+          if (1 /* true */ != tmp6) goto goto_2;
+
+          tmp7 = stringAppend(_OMC_LIT30,omc_ComponentReferenceBasics_printComponentRefStr(threadData, _inCref));
+          omc_Debug_traceln(threadData, tmp7);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_expandCref(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _expandRecord)
+{
+  modelica_integer tmp1;
+  modelica_metatype _outCref = NULL;
+  tmp1 = omc_unbox_integer(_expandRecord);
+  _outCref = omc_ComponentReference_expandCref(threadData, _inCref, tmp1);
+  /* skip box _outCref; list<DAE.ComponentRef> */
+  return _outCref;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_integer omc_ComponentReference_crefDepth1(threadData_t *threadData, modelica_metatype _inCref, modelica_integer _iDepth)
+{
+  modelica_integer _depth;
+  modelica_integer tmp1 = 0;
+  modelica_integer omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _depth has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_metatype _n = NULL;
+      int tmp4;
+      // _n has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 6: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = _iDepth;
+          goto tmp3_done;
+        }
+        case 4: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = ((modelica_integer) 1) + _iDepth;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta5;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta5 = OMC_BOX_FIELD(tmp4_1, 5);
+          _n = tmpMeta5;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inCref = _n;
+          _iDepth = ((modelica_integer) 1) + _iDepth;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _depth = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _depth;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_crefDepth1(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _iDepth)
+{
+  modelica_integer tmp1;
+  modelica_integer _depth;
+  modelica_metatype out_depth;
+  tmp1 = omc_unbox_integer(_iDepth);
+  _depth = omc_ComponentReference_crefDepth1(threadData, _inCref, tmp1);
+  out_depth = omc_mk_icon(_depth);
+  return out_depth;
+}
+
+DLLModelDirection
+modelica_integer omc_ComponentReference_crefDepth(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_integer _depth;
+  modelica_integer tmp1 = 0;
+  modelica_integer omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _depth has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_metatype _n = NULL;
+      int tmp4;
+      // _n has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 6: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = ((modelica_integer) 0);
+          goto tmp3_done;
+        }
+        case 4: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = ((modelica_integer) 1);
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta5;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta5 = OMC_BOX_FIELD(tmp4_1, 5);
+          _n = tmpMeta5;
+          /* Pattern matching succeeded */
+          tmp1 = omc_ComponentReference_crefDepth1(threadData, _n, ((modelica_integer) 1));
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _depth = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _depth;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_crefDepth(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_integer _depth;
+  modelica_metatype out_depth;
+  _depth = omc_ComponentReference_crefDepth(threadData, _inCref);
+  out_depth = omc_mk_icon(_depth);
+  return out_depth;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_toStringList__tail(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _inAccumStrings)
+{
+  modelica_metatype _outStringList = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outStringList has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _cref = NULL;
+      int tmp4;
+      // _id has no default value.
+      // _cref has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 3: {
+          modelica_metatype tmpMeta5;
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta5 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta5;
+          _cref = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta7 = mmc_mk_cons(_id, _inAccumStrings);
+          /* Tail recursive call */
+          _inCref = _cref;
+          _inAccumStrings = tmpMeta7;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 2);
+          
+          _id = tmpMeta8;
+          /* Pattern matching succeeded */
+          tmpMeta9 = mmc_mk_cons(_id, _inAccumStrings);
+          tmpMeta1 = tmpMeta9;
+          goto tmp3_done;
+        }
+        default:
+        tmp3_default: OMC_LABEL_UNUSED; {
+          modelica_metatype tmpMeta10;
+          
+          /* Pattern matching succeeded */
+          tmpMeta10 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = tmpMeta10;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outStringList = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outStringList;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_toStringList(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outStringList = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outStringList has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outStringList = listReverseInPlace(omc_ComponentReference_toStringList__tail(threadData, _inCref, tmpMeta1));
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outStringList;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_splitCrefFirst(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype *out_outCrefRest)
+{
+  modelica_metatype _outCrefFirst = NULL;
+  modelica_metatype _outCrefRest = NULL;
+  modelica_string _id = NULL;
+  modelica_metatype _ty = NULL;
+  modelica_metatype _subs = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype tmpMeta3;
+  modelica_metatype tmpMeta4;
+  modelica_metatype tmpMeta5;
+  modelica_metatype tmpMeta6;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCrefFirst has no default value.
+  // _outCrefRest has no default value.
+  // _id has no default value.
+  // _ty has no default value.
+  // _subs has no default value.
+  /* Pattern-matching assignment */
+  tmpMeta1 = _inCref;
+  if (mmc__uniontype__metarecord__typedef__equal(tmpMeta1,0,4) == 0) OMC_THROW_INTERNAL();
+  tmpMeta2 = OMC_BOX_FIELD(tmpMeta1, 2);
+  tmpMeta3 = OMC_BOX_FIELD(tmpMeta1, 3);
+  tmpMeta4 = OMC_BOX_FIELD(tmpMeta1, 4);
+  tmpMeta5 = OMC_BOX_FIELD(tmpMeta1, 5);
+  _id = tmpMeta2;
+  _ty = tmpMeta3;
+  _subs = tmpMeta4;
+  _outCrefRest = tmpMeta5;
+
+  tmpMeta6 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _id, _ty, _subs);
+  _outCrefFirst = tmpMeta6;
+  _return: OMC_LABEL_UNUSED
+  if (out_outCrefRest) { *out_outCrefRest = _outCrefRest; }
+  omc_ret_ = _outCrefFirst;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_firstNCrefs(threadData_t *threadData, modelica_metatype _inCref, modelica_integer _nIn)
+{
+  modelica_metatype _outFirstCrefs = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outFirstCrefs has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_integer tmp4_2;
+    tmp4_1 = _inCref;
+    tmp4_2 = _nIn;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _ty = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _prefix = NULL;
+      modelica_metatype _last = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _ty has no default value.
+      // _subs has no default value.
+      // _prefix has no default value.
+      // _last has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 5; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (0 != tmp4_2) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inCref;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (1 != tmp4_2) goto tmp3_end;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          
+          _id = tmpMeta6;
+          _ty = tmpMeta7;
+          _subs = tmpMeta8;
+          /* Pattern matching succeeded */
+          tmpMeta9 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _id, _ty, _subs);
+          tmpMeta1 = tmpMeta9;
+          goto tmp3_done;
+        }
+        case 2: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inCref;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 5);
+          
+          _id = tmpMeta10;
+          _ty = tmpMeta11;
+          _subs = tmpMeta12;
+          _last = tmpMeta13;
+          /* Pattern matching succeeded */
+          _prefix = omc_ComponentReference_firstNCrefs(threadData, _last, ((modelica_integer) -1) + _nIn);
+          tmpMeta14 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, _id, _ty, _subs, _prefix);
+          tmpMeta1 = tmpMeta14;
+          goto tmp3_done;
+        }
+        case 4: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inCref;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outFirstCrefs = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outFirstCrefs;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_firstNCrefs(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _nIn)
+{
+  modelica_integer tmp1;
+  modelica_metatype _outFirstCrefs = NULL;
+  tmp1 = omc_unbox_integer(_nIn);
+  _outFirstCrefs = omc_ComponentReference_firstNCrefs(threadData, _inCref, tmp1);
+  /* skip box _outFirstCrefs; DAE.ComponentRef */
+  return _outFirstCrefs;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_splitCrefLast(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype *out_outLastCref)
+{
+  modelica_metatype _outPrefixCref = NULL;
+  modelica_metatype _outLastCref = NULL;
+  modelica_metatype omc_ret_;
+  modelica_metatype tmpMeta[2] __attribute__((unused)) = {0};
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outPrefixCref has no default value.
+  // _outLastCref has no default value.
+  
+  
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _ty = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _prefix = NULL;
+      modelica_metatype _last = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _ty has no default value.
+      // _subs has no default value.
+      // _prefix has no default value.
+      // _last has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 5);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta9,1,3) == 0) goto tmp3_end;
+          
+          _id = tmpMeta6;
+          _ty = tmpMeta7;
+          _subs = tmpMeta8;
+          _last = tmpMeta9;
+          /* Pattern matching succeeded */
+          tmpMeta10 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _id, _ty, _subs);
+          tmpMeta[0+0] = tmpMeta10;
+          tmpMeta[0+1] = _last;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta11;
+          _ty = tmpMeta12;
+          _subs = tmpMeta13;
+          _last = tmpMeta14;
+          /* Pattern matching succeeded */
+          _prefix = omc_ComponentReference_splitCrefLast(threadData, _last ,&_last);
+          tmpMeta15 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, _id, _ty, _subs, _prefix);
+          tmpMeta[0+0] = tmpMeta15;
+          tmpMeta[0+1] = _last;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outPrefixCref = tmpMeta[0+0];
+  _outLastCref = tmpMeta[0+1];
+  _return: OMC_LABEL_UNUSED
+  if (out_outLastCref) { *out_outLastCref = _outLastCref; }
+  omc_ret_ = _outPrefixCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_replaceWholeDimSubscript2(threadData_t *threadData, modelica_metatype _isubs, modelica_integer _index)
+{
+  modelica_metatype _osubs = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _osubs has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _isubs;
+    {
+      modelica_metatype _sub = NULL;
+      modelica_metatype _subs = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _sub has no default value.
+      // _subs has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = MMC_CAR(tmp4_1);
+          tmpMeta7 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,0,0) == 0) goto tmp3_end;
+          _subs = tmpMeta7;
+          /* Pattern matching succeeded */
+          tmpMeta8 = omc_mk_box2(3, &DAE_Exp_ICONST__desc, omc_mk_integer(_index));
+          tmpMeta9 = omc_mk_box2(5, &DAE_Subscript_INDEX__desc, tmpMeta8);
+          _sub = tmpMeta9;
+          tmpMeta10 = mmc_mk_cons(_sub, _subs);
+          tmpMeta1 = tmpMeta10;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta11 = MMC_CAR(tmp4_1);
+          tmpMeta12 = MMC_CDR(tmp4_1);
+          _sub = tmpMeta11;
+          _subs = tmpMeta12;
+          /* Pattern matching succeeded */
+          _subs = omc_ComponentReference_replaceWholeDimSubscript2(threadData, _subs, _index);
+          tmpMeta13 = mmc_mk_cons(_sub, _subs);
+          tmpMeta1 = tmpMeta13;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _osubs = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _osubs;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_replaceWholeDimSubscript2(threadData_t *threadData, modelica_metatype _isubs, modelica_metatype _index)
+{
+  modelica_integer tmp1;
+  modelica_metatype _osubs = NULL;
+  tmp1 = omc_unbox_integer(_index);
+  _osubs = omc_ComponentReference_replaceWholeDimSubscript2(threadData, _isubs, tmp1);
+  /* skip box _osubs; list<DAE.Subscript> */
+  return _osubs;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_replaceWholeDimSubscript(threadData_t *threadData, modelica_metatype _icr, modelica_integer _index)
+{
+  modelica_metatype _ocr = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _ocr has no default value.
+  { /* matchcontinue expression */
+    volatile modelica_metatype tmp4_1;
+    tmp4_1 = _icr;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _et = NULL;
+      modelica_metatype _ss = NULL;
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _et has no default value.
+      // _ss has no default value.
+      // _cr has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta6;
+          _et = tmpMeta7;
+          _ss = tmpMeta8;
+          _cr = tmpMeta9;
+          /* Pattern matching succeeded */
+          _ss = omc_ComponentReference_replaceWholeDimSubscript2(threadData, _ss, _index);
+          tmpMeta10 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, _id, _et, _ss, _cr);
+          tmpMeta1 = tmpMeta10;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta11;
+          _et = tmpMeta12;
+          _ss = tmpMeta13;
+          _cr = tmpMeta14;
+          tmp4 += 1; /* Pattern matching succeeded; we may skip some cases if we fail */
+          _cr = omc_ComponentReference_replaceWholeDimSubscript(threadData, _cr, _index);
+          tmpMeta15 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, _id, _et, _ss, _cr);
+          tmpMeta1 = tmpMeta15;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta16 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta17 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta18 = OMC_BOX_FIELD(tmp4_1, 4);
+          _id = tmpMeta16;
+          _et = tmpMeta17;
+          _ss = tmpMeta18;
+          /* Pattern matching succeeded */
+          _ss = omc_ComponentReference_replaceWholeDimSubscript2(threadData, _ss, _index);
+          tmpMeta19 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _id, _et, _ss);
+          tmpMeta1 = tmpMeta19;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 3) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _ocr = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _ocr;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_replaceWholeDimSubscript(threadData_t *threadData, modelica_metatype _icr, modelica_metatype _index)
+{
+  modelica_integer tmp1;
+  modelica_metatype _ocr = NULL;
+  tmp1 = omc_unbox_integer(_index);
+  _ocr = omc_ComponentReference_replaceWholeDimSubscript(threadData, _icr, tmp1);
+  /* skip box _ocr; DAE.ComponentRef */
+  return _ocr;
+}
+
+DLLModelDirection
+void omc_ComponentReference_printComponentRefList(threadData_t *threadData, modelica_metatype _crs)
+{
+  modelica_string _buffer = NULL;
+  modelica_string tmp1;
+  modelica_string tmp2;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _buffer has no default value.
+  tmp1 = stringAppend(_OMC_LIT31,stringDelimitList(omc_List_map(threadData, _crs, boxvar_ComponentReferenceBasics_printComponentRefStr), _OMC_LIT32));
+  tmp2 = stringAppend(tmp1,_OMC_LIT33);
+  omc_string_store(&(_buffer), tmp2);
+
+  fputs(omc_string_data(_buffer),stdout);
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+
+PROTECTED_FUNCTION_STATIC void omc_ComponentReference_printComponentRef2(threadData_t *threadData, modelica_string _inString, modelica_metatype _inSubscriptLst)
+{
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  { /* matchcontinue expression */
+    volatile modelica_string tmp3_1;volatile modelica_metatype tmp3_2;
+    tmp3_1 = _inString;
+    tmp3_2 = _inSubscriptLst;
+    {
+      modelica_string _s = NULL;
+      modelica_metatype _l = NULL;
+      volatile mmc_switch_type tmp3;
+      int tmp4;
+      // _s has no default value.
+      // _l has no default value.
+      tmp3 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp2_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp3 < 2; tmp3++) {
+        switch (MMC_SWITCH_CAST(tmp3)) {
+        case 0: {
+          if (!listEmpty(tmp3_2)) goto tmp2_end;
+          
+          _s = tmp3_1;
+          /* Pattern matching succeeded */
+          omc_Print_printBuf(threadData, _s);
+          goto tmp2_done;
+        }
+        case 1: {
+          
+          _s = tmp3_1;
+          _l = tmp3_2;
+          /* Pattern matching succeeded */
+          if(omc_Config_modelicaOutput(threadData))
+          {
+            omc_Print_printBuf(threadData, _s);
+
+            omc_Print_printBuf(threadData, _OMC_LIT34);
+
+            omc_ExpressionDump_printList(threadData, _l, boxvar_ExpressionDump_printSubscript, _OMC_LIT4);
+
+            omc_Print_printBuf(threadData, _OMC_LIT35);
+          }
+          else
+          {
+            omc_Print_printBuf(threadData, _s);
+
+            omc_Print_printBuf(threadData, _OMC_LIT3);
+
+            omc_ExpressionDump_printList(threadData, _l, boxvar_ExpressionDump_printSubscript, _OMC_LIT4);
+
+            omc_Print_printBuf(threadData, _OMC_LIT7);
+          }
+          goto tmp2_done;
+        }
+        }
+        goto tmp2_end;
+        tmp2_end: ;
+      }
+      goto goto_1;
+      tmp2_done:
+      (void)tmp3;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp2_done2;
+      goto_1:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp3 < 2) {
+        goto tmp2_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp2_done2:;
+    }
+  }
+  ;
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+
+DLLModelDirection
+void omc_ComponentReference_printComponentRef(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  { /* match expression */
+    modelica_metatype tmp3_1;
+    tmp3_1 = _inComponentRef;
+    {
+      modelica_string _s = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _cr = NULL;
+      int tmp3;
+      // _s has no default value.
+      // _subs has no default value.
+      // _cr has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp3_1))) {
+        case 6: {
+          
+          /* Pattern matching succeeded */
+          omc_Print_printBuf(threadData, _OMC_LIT36);
+          goto tmp2_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta4;
+          modelica_metatype tmpMeta5;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp3_1,1,3) == 0) goto tmp2_end;
+          tmpMeta4 = OMC_BOX_FIELD(tmp3_1, 2);
+          tmpMeta5 = OMC_BOX_FIELD(tmp3_1, 4);
+          _s = tmpMeta4;
+          _subs = tmpMeta5;
+          /* Pattern matching succeeded */
+          omc_ComponentReference_printComponentRef2(threadData, _s, _subs);
+          goto tmp2_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp3_1,0,4) == 0) goto tmp2_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp3_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp3_1, 4);
+          tmpMeta8 = OMC_BOX_FIELD(tmp3_1, 5);
+          _s = tmpMeta6;
+          _subs = tmpMeta7;
+          _cr = tmpMeta8;
+          /* Pattern matching succeeded */
+          if(omc_Config_modelicaOutput(threadData))
+          {
+            omc_ComponentReference_printComponentRef2(threadData, _s, _subs);
+
+            omc_Print_printBuf(threadData, _OMC_LIT37);
+
+            omc_ComponentReference_printComponentRef(threadData, _cr);
+          }
+          else
+          {
+            omc_ComponentReference_printComponentRef2(threadData, _s, _subs);
+
+            omc_Print_printBuf(threadData, _OMC_LIT11);
+
+            omc_ComponentReference_printComponentRef(threadData, _cr);
+          }
+          goto tmp2_done;
+        }
+        }
+        goto tmp2_end;
+        tmp2_end: ;
+      }
+      goto goto_1;
+      goto_1:;
+      OMC_THROW_INTERNAL();
+      goto tmp2_done;
+      tmp2_done:;
+    }
+  }
+  ;
+  _return: OMC_LABEL_UNUSED
+  return;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_stringifyComponentRef(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype _subs = NULL;
+  modelica_metatype _cr_1 = NULL;
+  modelica_string _crs = NULL;
+  modelica_metatype _ty = NULL;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  // _subs has no default value.
+  // _cr_1 has no default value.
+  // _crs has no default value.
+  // _ty has no default value.
+  _subs = omc_ComponentReference_crefLastSubs(threadData, _cr);
+
+  _cr_1 = omc_ComponentReferenceBasics_crefStripLastSubs(threadData, _cr);
+
+  omc_string_store(&(_crs), omc_ComponentReferenceBasics_printComponentRefStr(threadData, _cr_1));
+
+  _ty = omc_ComponentReference_crefLastType(threadData, _cr);
+
+  _outComponentRef = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _crs, _ty, _subs);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefStripLastSubsStringified(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  { /* matchcontinue expression */
+    volatile modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_metatype _lst = NULL;
+      modelica_metatype _lst_1 = NULL;
+      modelica_string _id_1 = NULL;
+      modelica_string _id = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _t2 = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _lst has no default value.
+      // _lst_1 has no default value.
+      // _id_1 has no default value.
+      // _id has no default value.
+      // _cr has no default value.
+      // _t2 has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta8)) goto tmp3_end;
+          _id = tmpMeta6;
+          _t2 = tmpMeta7;
+          /* Pattern matching succeeded */
+          _lst = omc_Util_stringSplitAtChar(threadData, _id, _OMC_LIT3);
+
+          _lst_1 = omc_List_stripLast(threadData, _lst);
+
+          omc_string_store(&(_id_1), stringDelimitList(_lst_1, _OMC_LIT3));
+          tmpMeta9 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _id_1, _t2, tmpMeta9);
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          _cr = tmp4_1;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _cr;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 2) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefStripFirstIdent(threadData_t *threadData, modelica_metatype _inCr)
+{
+  modelica_metatype _outCr = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCr has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCr;
+    {
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 1; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 5);
+          _cr = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _cr;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCr = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCr;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefStripIterSub(threadData_t *threadData, modelica_metatype _inComponentRef, modelica_string _iter)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_string _ident = NULL;
+  modelica_string _index = NULL;
+  modelica_metatype _ty = NULL;
+  modelica_metatype _subs = NULL;
+  modelica_metatype _cref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  // _ident has no default value.
+  // _index has no default value.
+  // _ty has no default value.
+  // _subs has no default value.
+  // _cref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 4; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_boolean tmp15;
+          modelica_metatype tmpMeta16;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (listEmpty(tmpMeta8)) goto tmp3_end;
+          tmpMeta9 = MMC_CAR(tmpMeta8);
+          tmpMeta10 = MMC_CDR(tmpMeta8);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta9,2,1) == 0) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmpMeta9, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta11,6,2) == 0) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmpMeta11, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta12,1,3) == 0) goto tmp3_end;
+          tmpMeta13 = OMC_BOX_FIELD(tmpMeta12, 2);
+          if (!listEmpty(tmpMeta10)) goto tmp3_end;
+          _ident = tmpMeta6;
+          _ty = tmpMeta7;
+          _subs = tmpMeta8;
+          _index = tmpMeta13;
+          /* Pattern matching succeeded */
+          tmp15 = (modelica_boolean)((stringEqual(_OMC_LIT38, _iter)) || (stringEqual(_index, _iter)));
+          if(tmp15)
+          {
+            tmpMeta14 = MMC_REFSTRUCTLIT(mmc_nil);
+            tmpMeta16 = tmpMeta14;
+          }
+          else
+          {
+            tmpMeta16 = _subs;
+          }
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _ident, _ty, tmpMeta16);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          modelica_metatype tmpMeta20;
+          modelica_metatype tmpMeta21;
+          modelica_metatype tmpMeta22;
+          modelica_metatype tmpMeta23;
+          modelica_metatype tmpMeta24;
+          modelica_metatype tmpMeta25;
+          modelica_metatype tmpMeta26;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta17 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta18 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta19 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (listEmpty(tmpMeta19)) goto tmp3_end;
+          tmpMeta20 = MMC_CAR(tmpMeta19);
+          tmpMeta21 = MMC_CDR(tmpMeta19);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta20,2,1) == 0) goto tmp3_end;
+          tmpMeta22 = OMC_BOX_FIELD(tmpMeta20, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta22,6,2) == 0) goto tmp3_end;
+          tmpMeta23 = OMC_BOX_FIELD(tmpMeta22, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta23,1,3) == 0) goto tmp3_end;
+          tmpMeta24 = OMC_BOX_FIELD(tmpMeta23, 2);
+          if (!listEmpty(tmpMeta21)) goto tmp3_end;
+          tmpMeta25 = OMC_BOX_FIELD(tmp4_1, 5);
+          _ident = tmpMeta17;
+          _ty = tmpMeta18;
+          _subs = tmpMeta19;
+          _index = tmpMeta24;
+          _cref = tmpMeta25;
+          /* Pattern matching succeeded */
+          if(((stringEqual(_OMC_LIT38, _iter)) || (stringEqual(_index, _iter))))
+          {
+            tmpMeta26 = MMC_REFSTRUCTLIT(mmc_nil);
+            _subs = tmpMeta26;
+          }
+          else
+          {
+            _cref = omc_ComponentReference_crefStripIterSub(threadData, _cref, _iter);
+          }
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _ident, _ty, _subs, _cref);
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta27;
+          modelica_metatype tmpMeta28;
+          modelica_metatype tmpMeta29;
+          modelica_metatype tmpMeta30;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta27 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta28 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta29 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta30 = OMC_BOX_FIELD(tmp4_1, 5);
+          _ident = tmpMeta27;
+          _ty = tmpMeta28;
+          _subs = tmpMeta29;
+          _cref = tmpMeta30;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _ident, _ty, _subs, omc_ComponentReference_crefStripIterSub(threadData, _cref, _iter));
+          goto tmp3_done;
+        }
+        case 3: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inComponentRef;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefStripLastIdent(threadData_t *threadData, modelica_metatype _inCr)
+{
+  modelica_metatype _outCr = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCr has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCr;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _cr1 = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _t2 = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _subs has no default value.
+      // _cr1 has no default value.
+      // _cr has no default value.
+      // _t2 has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 5);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta9,1,3) == 0) goto tmp3_end;
+          
+          _id = tmpMeta6;
+          _t2 = tmpMeta7;
+          _subs = tmpMeta8;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _id, _t2, _subs);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta10;
+          _t2 = tmpMeta11;
+          _subs = tmpMeta12;
+          _cr = tmpMeta13;
+          /* Pattern matching succeeded */
+          _cr1 = omc_ComponentReference_crefStripLastIdent(threadData, _cr);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _t2, _subs, _cr1);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCr = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCr;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefStripPrefix(threadData_t *threadData, modelica_metatype _cref, modelica_metatype _prefix)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_metatype tmp4_2;
+    tmp4_1 = _cref;
+    tmp4_2 = _prefix;
+    {
+      modelica_metatype _subs1 = NULL;
+      modelica_metatype _subs2 = NULL;
+      modelica_metatype _cr1 = NULL;
+      modelica_metatype _cr2 = NULL;
+      modelica_string _id1 = NULL;
+      modelica_string _id2 = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _subs1 has no default value.
+      // _subs2 has no default value.
+      // _cr1 has no default value.
+      // _cr2 has no default value.
+      // _id1 has no default value.
+      // _id2 has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_boolean tmp11;
+          modelica_boolean tmp12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 5);
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,1,3) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_2, 2);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_2, 4);
+          _id1 = tmpMeta6;
+          _subs1 = tmpMeta7;
+          _cr1 = tmpMeta8;
+          _id2 = tmpMeta9;
+          _subs2 = tmpMeta10;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp11 = (stringEqual(_id1, _id2));
+          if (1 /* true */ != tmp11) goto goto_2;
+
+          /* Pattern-matching assignment */
+          tmp12 = omc_ExpressionBasics_subscriptEqual(threadData, _subs1, _subs2);
+          if (1 /* true */ != tmp12) goto goto_2;
+          tmpMeta1 = _cr1;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_boolean tmp19;
+          modelica_boolean tmp20;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta15 = OMC_BOX_FIELD(tmp4_1, 5);
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,0,4) == 0) goto tmp3_end;
+          tmpMeta16 = OMC_BOX_FIELD(tmp4_2, 2);
+          tmpMeta17 = OMC_BOX_FIELD(tmp4_2, 4);
+          tmpMeta18 = OMC_BOX_FIELD(tmp4_2, 5);
+          _id1 = tmpMeta13;
+          _subs1 = tmpMeta14;
+          _cr1 = tmpMeta15;
+          _id2 = tmpMeta16;
+          _subs2 = tmpMeta17;
+          _cr2 = tmpMeta18;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp19 = (stringEqual(_id1, _id2));
+          if (1 /* true */ != tmp19) goto goto_2;
+
+          /* Pattern-matching assignment */
+          tmp20 = omc_ExpressionBasics_subscriptEqual(threadData, _subs1, _subs2);
+          if (1 /* true */ != tmp20) goto goto_2;
+          /* Tail recursive call */
+          _cref = _cr1;
+          _prefix = _cr2;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_ComponentReference_crefStripSubsExceptModelSubs_is__model__array(threadData_t *threadData, modelica_metatype _ty)
+{
+  modelica_boolean _res;
+  modelica_metatype _state = NULL;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _res has no default value.
+  // _state has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _ty;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_boolean tmp8 = 0;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,6,2) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,9,4) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 2);
+          
+          _state = tmpMeta7;
+          /* Pattern matching succeeded */
+          { /* match expression */
+            modelica_metatype tmp11_1;
+            tmp11_1 = _state;
+            {
+              int tmp11;
+              {
+                switch (MMC_SWITCH_CAST(valueConstructor(tmp11_1))) {
+                case 5: {
+                  
+                  /* Pattern matching succeeded */
+                  tmp8 = 1 /* true */;
+                  goto tmp10_done;
+                }
+                case 7: {
+                  
+                  /* Pattern matching succeeded */
+                  tmp8 = 1 /* true */;
+                  goto tmp10_done;
+                }
+                default:
+                tmp10_default: OMC_LABEL_UNUSED; {
+                  
+                  /* Pattern matching succeeded */
+                  tmp8 = 0 /* false */;
+                  goto tmp10_done;
+                }
+                }
+                goto tmp10_end;
+                tmp10_end: ;
+              }
+              goto goto_9;
+              goto_9:;
+              goto goto_2;
+              goto tmp10_done;
+              tmp10_done:;
+            }
+          }tmp1 = tmp8;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _res = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _res;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_crefStripSubsExceptModelSubs_is__model__array(threadData_t *threadData, modelica_metatype _ty)
+{
+  modelica_boolean _res;
+  modelica_metatype out_res;
+  _res = omc_ComponentReference_crefStripSubsExceptModelSubs_is__model__array(threadData, _ty);
+  out_res = omc_mk_icon(_res);
+  return out_res;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefStripSubsExceptModelSubs(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _cref = NULL;
+      modelica_metatype _ty = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _cr has no default value.
+      // _cref has no default value.
+      // _ty has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 5; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          /* Check guard condition after assignments */
+          if (!omc_ComponentReference_crefStripSubsExceptModelSubs_is__model__array(threadData, (OMC_BOX_FIELD(_inCref, 3)))) goto tmp3_end;
+          tmpMeta1 = _inCref;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 5);
+          _cref = tmp4_1;
+          _cr = tmpMeta6;
+          /* Pattern matching succeeded */
+          /* Check guard condition after assignments */
+          if (!omc_ComponentReference_crefStripSubsExceptModelSubs_is__model__array(threadData, (OMC_BOX_FIELD(_inCref, 3)))) goto tmp3_end;
+          _outCref = omc_ComponentReference_crefStripSubsExceptModelSubs(threadData, _cr);
+
+          tmpMeta7 = MMC_TAGPTR(mmc_alloc_words(6));
+          memcpy(MMC_UNTAGPTR(tmpMeta7), MMC_UNTAGPTR(_cref), 6*sizeof(modelica_metatype));
+          ((modelica_metatype*)MMC_UNTAGPTR(tmpMeta7))[5] = _outCref;
+          _cref = tmpMeta7;
+          tmpMeta1 = _cref;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 3);
+          
+          _id = tmpMeta8;
+          _ty = tmpMeta9;
+          /* Pattern matching succeeded */
+          tmpMeta10 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _id, _ty, tmpMeta10);
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta11;
+          _ty = tmpMeta12;
+          _cr = tmpMeta13;
+          /* Pattern matching succeeded */
+          _outCref = omc_ComponentReference_crefStripSubsExceptModelSubs(threadData, _cr);
+          tmpMeta14 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _ty, tmpMeta14, _outCref);
+          goto tmp3_done;
+        }
+        case 4: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inCref;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefRenameSeedRoot(threadData_t *threadData, modelica_metatype _inCref, modelica_string _newJacName)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_string tmp6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp6 = stringAppend(_OMC_LIT39,_newJacName);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, tmp6, (OMC_BOX_FIELD(_inCref, 3)), (OMC_BOX_FIELD(_inCref, 4)));
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_string tmp7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp7 = stringAppend(_OMC_LIT39,_newJacName);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, tmp7, (OMC_BOX_FIELD(_inCref, 3)), (OMC_BOX_FIELD(_inCref, 4)), (OMC_BOX_FIELD(_inCref, 5)));
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefStripSubs(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _ty = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _cr has no default value.
+      // _ty has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          
+          _id = tmpMeta6;
+          _ty = tmpMeta7;
+          /* Pattern matching succeeded */
+          tmpMeta8 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _id, _ty, tmpMeta8);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta9;
+          _ty = tmpMeta10;
+          _cr = tmpMeta11;
+          /* Pattern matching succeeded */
+          _outCref = omc_ComponentReference_crefStripSubs(threadData, _cr);
+          tmpMeta12 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _ty, tmpMeta12, _outCref);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_removeSliceSubs(threadData_t *threadData, modelica_metatype _subs)
+{
+  modelica_metatype _osubs = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype tmpMeta3;
+  modelica_metatype tmpMeta9;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _osubs = tmpMeta1;
+  {
+    modelica_metatype _s;
+    for (tmpMeta2 = _subs; !listEmpty(tmpMeta2); tmpMeta2=MMC_CDR(tmpMeta2))
+    {
+      _s = MMC_CAR(tmpMeta2);
+      { /* match expression */
+        modelica_metatype tmp6_1;
+        tmp6_1 = _s;
+        {
+          volatile mmc_switch_type tmp6;
+          int tmp7;
+          tmp6 = 0;
+          for (; tmp6 < 2; tmp6++) {
+            switch (MMC_SWITCH_CAST(tmp6)) {
+            case 0: {
+              if (mmc__uniontype__metarecord__typedef__equal(tmp6_1,1,1) == 0) goto tmp5_end;
+              
+              /* Pattern matching succeeded */
+              tmpMeta3 = _osubs;
+              goto tmp5_done;
+            }
+            case 1: {
+              modelica_metatype tmpMeta8;
+              
+              /* Pattern matching succeeded */
+              tmpMeta8 = mmc_mk_cons(_s, _osubs);
+              tmpMeta3 = tmpMeta8;
+              goto tmp5_done;
+            }
+            }
+            goto tmp5_end;
+            tmp5_end: ;
+          }
+          goto goto_4;
+          goto_4:;
+          OMC_THROW_INTERNAL();
+          goto tmp5_done;
+          tmp5_done:;
+        }
+      }
+      _osubs = tmpMeta3;
+    }
+  }
+
+  _osubs = listReverseInPlace(_osubs);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _osubs;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_stripArrayCref(threadData_t *threadData, modelica_metatype _crefIn, modelica_integer *out_idxOut, modelica_metatype *out_crefTail)
+{
+  modelica_metatype _crefHead = NULL;
+  modelica_integer _idxOut;
+  modelica_metatype _crefTail = NULL;
+  modelica_integer tmp1_c1 __attribute__((unused)) = 0;
+  modelica_metatype omc_ret_;
+  modelica_metatype tmpMeta[3] __attribute__((unused)) = {0};
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _crefHead has no default value.
+  // _idxOut has no default value.
+  // _crefTail has no default value.
+  
+  
+  
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _crefIn;
+    {
+      modelica_integer _idx;
+      modelica_string _id = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _outCref = NULL;
+      modelica_metatype _ty = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _idx has no default value.
+      // _id has no default value.
+      // _cr has no default value.
+      // _outCref has no default value.
+      // _ty has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_integer tmp13;
+          modelica_metatype tmpMeta14;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (listEmpty(tmpMeta8)) goto tmp3_end;
+          tmpMeta9 = MMC_CAR(tmpMeta8);
+          tmpMeta10 = MMC_CDR(tmpMeta8);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta9,2,1) == 0) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmpMeta9, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta11,0,1) == 0) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmpMeta11, 2);
+          tmp13 = omc_unbox_integer(tmpMeta12);
+          if (!listEmpty(tmpMeta10)) goto tmp3_end;
+          _id = tmpMeta6;
+          _ty = tmpMeta7;
+          _idx = tmp13  /* pattern as ty=Integer */;
+          /* Pattern matching succeeded */
+          tmpMeta14 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta[0+0] = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _id, _ty, tmpMeta14);
+          tmp1_c1 = _idx;
+          tmpMeta[0+2] = mmc_mk_none();
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          modelica_metatype tmpMeta20;
+          modelica_metatype tmpMeta21;
+          modelica_integer tmp22;
+          modelica_metatype tmpMeta23;
+          modelica_metatype tmpMeta24;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta15 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta16 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta17 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (listEmpty(tmpMeta17)) goto tmp3_end;
+          tmpMeta18 = MMC_CAR(tmpMeta17);
+          tmpMeta19 = MMC_CDR(tmpMeta17);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta18,2,1) == 0) goto tmp3_end;
+          tmpMeta20 = OMC_BOX_FIELD(tmpMeta18, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta20,0,1) == 0) goto tmp3_end;
+          tmpMeta21 = OMC_BOX_FIELD(tmpMeta20, 2);
+          tmp22 = omc_unbox_integer(tmpMeta21);
+          if (!listEmpty(tmpMeta19)) goto tmp3_end;
+          tmpMeta23 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta15;
+          _ty = tmpMeta16;
+          _idx = tmp22  /* pattern as ty=Integer */;
+          _cr = tmpMeta23;
+          /* Pattern matching succeeded */
+          tmpMeta24 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta[0+0] = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _id, _ty, tmpMeta24);
+          tmp1_c1 = _idx;
+          tmpMeta[0+2] = mmc_mk_some(_cr);
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta25;
+          modelica_metatype tmpMeta26;
+          modelica_metatype tmpMeta27;
+          modelica_metatype tmpMeta28;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta25 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta26 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta27 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta25;
+          _ty = tmpMeta26;
+          _cr = tmpMeta27;
+          /* Pattern matching succeeded */
+          _outCref = omc_ComponentReference_stripCrefIdentSliceSubs(threadData, _cr);
+          tmpMeta28 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta[0+0] = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _ty, tmpMeta28, _outCref);
+          tmp1_c1 = ((modelica_integer) -1);
+          tmpMeta[0+2] = mmc_mk_none();
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _crefHead = tmpMeta[0+0];
+  _idxOut = tmp1_c1;
+  _crefTail = tmpMeta[0+2];
+  _return: OMC_LABEL_UNUSED
+  if (out_idxOut) { *out_idxOut = _idxOut; }
+  if (out_crefTail) { *out_crefTail = _crefTail; }
+  omc_ret_ = _crefHead;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_stripArrayCref(threadData_t *threadData, modelica_metatype _crefIn, modelica_metatype *out_idxOut, modelica_metatype *out_crefTail)
+{
+  modelica_integer _idxOut;
+  modelica_metatype _crefHead = NULL;
+  _crefHead = omc_ComponentReference_stripArrayCref(threadData, _crefIn, &_idxOut, out_crefTail);
+  /* skip box _crefHead; DAE.ComponentRef */
+  if (out_idxOut) { *out_idxOut = omc_mk_icon(_idxOut); }
+  /* skip box _crefTail; Option<DAE.ComponentRef> */
+  return _crefHead;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_stripCrefIdentSliceSubs(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _ty = NULL;
+      modelica_metatype _subs = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _cr has no default value.
+      // _ty has no default value.
+      // _subs has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          _id = tmpMeta6;
+          _ty = tmpMeta7;
+          _subs = tmpMeta8;
+          /* Pattern matching succeeded */
+          _subs = omc_ComponentReference_removeSliceSubs(threadData, _subs);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _id, _ty, _subs);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta9;
+          _ty = tmpMeta10;
+          _subs = tmpMeta11;
+          _cr = tmpMeta12;
+          /* Pattern matching succeeded */
+          _outCref = omc_ComponentReference_stripCrefIdentSliceSubs(threadData, _cr);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _ty, _subs, _outCref);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_replaceSliceSub(threadData_t *threadData, modelica_metatype _inSubs, modelica_metatype _inSub)
+{
+  modelica_metatype _osubs = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _osubs has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inSubs;
+    {
+      modelica_metatype _subs = NULL;
+      modelica_metatype _sub = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _subs has no default value.
+      // _sub has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = MMC_CAR(tmp4_1);
+          tmpMeta7 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,1,1) == 0) goto tmp3_end;
+          
+          _subs = tmpMeta7;
+          /* Pattern matching succeeded */
+          tmpMeta1 = listAppend(_inSub, _subs);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta8 = MMC_CAR(tmp4_1);
+          tmpMeta9 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta8,0,0) == 0) goto tmp3_end;
+          _subs = tmpMeta9;
+          /* Pattern matching succeeded */
+          tmpMeta1 = listAppend(_inSub, _subs);
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta10 = MMC_CAR(tmp4_1);
+          tmpMeta11 = MMC_CDR(tmp4_1);
+          _sub = tmpMeta10;
+          _subs = tmpMeta11;
+          /* Pattern matching succeeded */
+          _subs = omc_ComponentReference_replaceSliceSub(threadData, _subs, _inSub);
+          tmpMeta12 = mmc_mk_cons(_sub, _subs);
+          tmpMeta1 = tmpMeta12;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _osubs = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _osubs;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_replaceCrefSliceSub(threadData_t *threadData, modelica_metatype _inCr, modelica_metatype _newSub)
+{
+  modelica_metatype _outCr = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCr has no default value.
+  { /* matchcontinue expression */
+    volatile modelica_metatype tmp4_1;
+    tmp4_1 = _inCr;
+    {
+      modelica_metatype _t2 = NULL;
+      modelica_metatype _identType = NULL;
+      modelica_metatype _child = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_string _name = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _t2 has no default value.
+      // _identType has no default value.
+      // _child has no default value.
+      // _subs has no default value.
+      // _name has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 7; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          _name = tmpMeta6;
+          _identType = tmpMeta7;
+          _subs = tmpMeta8;
+          /* Pattern matching succeeded */
+          _subs = omc_ComponentReference_replaceSliceSub(threadData, _subs, _newSub);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _name, _identType, _subs);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_boolean tmp11;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 4);
+          _t2 = tmpMeta9;
+          _subs = tmpMeta10;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp11 = (listLength(omc_Expression_arrayTypeDimensions(threadData, _t2)) >= ((modelica_integer) 1) + listLength(_subs));
+          if (1 /* true */ != tmp11) goto goto_2;
+          tmpMeta1 = omc_ComponentReference_subscriptCref(threadData, _inCr, _newSub);
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_boolean tmp14;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 4);
+          _t2 = tmpMeta12;
+          _subs = tmpMeta13;
+          tmp4 += 3; /* Pattern matching succeeded; we may skip some cases if we fail */
+          /* Pattern-matching assignment */
+          tmp14 = (listLength(omc_Expression_arrayTypeDimensions(threadData, _t2)) >= listLength(_subs) + listLength(_newSub));
+          if (0 /* false */ != tmp14) goto goto_2;
+
+          _child = omc_ComponentReference_subscriptCref(threadData, _inCr, _newSub);
+
+          if(omc_Flags_isSet(threadData, _OMC_LIT29))
+          {
+            omc_Debug_trace(threadData, _OMC_LIT40);
+          }
+          tmpMeta1 = _child;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta15 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta16 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta17 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta18 = OMC_BOX_FIELD(tmp4_1, 5);
+          _name = tmpMeta15;
+          _identType = tmpMeta16;
+          _subs = tmpMeta17;
+          _child = tmpMeta18;
+          /* Pattern matching succeeded */
+          _subs = omc_ComponentReference_replaceSliceSub(threadData, _subs, _newSub);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _name, _identType, _subs, _child);
+          goto tmp3_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta19;
+          modelica_metatype tmpMeta20;
+          modelica_metatype tmpMeta21;
+          modelica_metatype tmpMeta22;
+          modelica_boolean tmp23;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta19 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta20 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta21 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta22 = OMC_BOX_FIELD(tmp4_1, 5);
+          _name = tmpMeta19;
+          _identType = tmpMeta20;
+          _subs = tmpMeta21;
+          _child = tmpMeta22;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp23 = (listLength(omc_Expression_arrayTypeDimensions(threadData, _identType)) >= ((modelica_integer) 1) + listLength(_subs));
+          if (1 /* true */ != tmp23) goto goto_2;
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _name, _identType, listAppend(_subs, _newSub), _child);
+          goto tmp3_done;
+        }
+        case 5: {
+          modelica_metatype tmpMeta24;
+          modelica_metatype tmpMeta25;
+          modelica_metatype tmpMeta26;
+          modelica_metatype tmpMeta27;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta24 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta25 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta26 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta27 = OMC_BOX_FIELD(tmp4_1, 5);
+          _name = tmpMeta24;
+          _identType = tmpMeta25;
+          _subs = tmpMeta26;
+          _child = tmpMeta27;
+          /* Pattern matching succeeded */
+          _child = omc_ComponentReference_replaceCrefSliceSub(threadData, _child, _newSub);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _name, _identType, _subs, _child);
+          goto tmp3_done;
+        }
+        case 6: {
+          modelica_boolean tmp28;
+          
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp28 = omc_Flags_isSet(threadData, _OMC_LIT29);
+          if (1 /* true */ != tmp28) goto goto_2;
+
+          omc_Debug_trace(threadData, _OMC_LIT41);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 7) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _outCr = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCr;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefSetLastType(threadData_t *threadData, modelica_metatype _inRef, modelica_metatype _newType)
+{
+  modelica_metatype _outRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outRef has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inRef;
+    {
+      modelica_metatype _ty = NULL;
+      modelica_metatype _child = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_string _id = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _ty has no default value.
+      // _child has no default value.
+      // _subs has no default value.
+      // _id has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 4);
+          _id = tmpMeta6;
+          _subs = tmpMeta7;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _id, _newType, _subs);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta8;
+          _ty = tmpMeta9;
+          _subs = tmpMeta10;
+          _child = tmpMeta11;
+          /* Pattern matching succeeded */
+          _child = omc_ComponentReference_crefSetLastType(threadData, _child, _newType);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _ty, _subs, _child);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefSetType(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fcref, modelica_metatype _ty)
+{
+  modelica_metatype _cref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  _cref = __omcQ_24in_5Fcref;
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cref;
+    {
+      int tmp4;
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 4: {
+          modelica_metatype tmpMeta5;
+          
+          /* Pattern matching succeeded */
+          tmpMeta5 = MMC_TAGPTR(mmc_alloc_words(5));
+          memcpy(MMC_UNTAGPTR(tmpMeta5), MMC_UNTAGPTR(_cref), 5*sizeof(modelica_metatype));
+          ((modelica_metatype*)MMC_UNTAGPTR(tmpMeta5))[3] = _ty;
+          _cref = tmpMeta5;
+          tmpMeta1 = _cref;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta6;
+          
+          /* Pattern matching succeeded */
+          tmpMeta6 = MMC_TAGPTR(mmc_alloc_words(6));
+          memcpy(MMC_UNTAGPTR(tmpMeta6), MMC_UNTAGPTR(_cref), 6*sizeof(modelica_metatype));
+          ((modelica_metatype*)MMC_UNTAGPTR(tmpMeta6))[3] = _ty;
+          _cref = tmpMeta6;
+          tmpMeta1 = _cref;
+          goto tmp3_done;
+        }
+        default:
+        tmp3_default: OMC_LABEL_UNUSED; {
+          modelica_string tmp7;
+          
+          /* Pattern matching succeeded */
+          tmp7 = stringAppend(_OMC_LIT42,omc_ComponentReference_crefStr(threadData, _cref));
+          omc_Error_addInternalError(threadData, tmp7, _OMC_LIT43);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _cref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _cref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefApplySubs(threadData_t *threadData, modelica_metatype _inComponentRef, modelica_metatype _inSubs)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _tp = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _subs1 = NULL;
+      modelica_metatype _subs2 = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _dims = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _tp has no default value.
+      // _subs has no default value.
+      // _subs1 has no default value.
+      // _subs2 has no default value.
+      // _cr has no default value.
+      // _dims has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 4; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_string tmp10;
+          modelica_string tmp11;
+          modelica_string tmp12;
+          modelica_string tmp13;
+          modelica_string tmp14;
+          modelica_string tmp15;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,6,2) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmpMeta7, 3);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 4);
+          _id = tmpMeta6;
+          _tp = tmpMeta7;
+          _dims = tmpMeta8;
+          _subs = tmpMeta9;
+          /* Pattern matching succeeded */
+          if((listLength(_subs) + listLength(_inSubs) > listLength(_dims)))
+          {
+            tmp10 = stringAppend(_OMC_LIT44,omc_ExpressionBasics_printListStr(threadData, _inSubs, boxvar_ExpressionBasics_printSubscriptStr, _OMC_LIT4));
+            tmp11 = stringAppend(tmp10,_OMC_LIT45);
+            tmp12 = stringAppend(tmp11,omc_ComponentReferenceBasics_printComponentRefStr(threadData, _inComponentRef));
+            tmp13 = stringAppend(tmp12,_OMC_LIT46);
+            tmp14 = stringAppend(tmp13,intString(listLength(_dims)));
+            tmp15 = stringAppend(tmp14,_OMC_LIT47);
+            omc_Error_addInternalError(threadData, tmp15, _OMC_LIT48);
+
+            goto goto_2;
+          }
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _id, _tp, listAppend(_subs, _inSubs));
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          modelica_metatype tmpMeta20;
+          modelica_string tmp21;
+          modelica_string tmp22;
+          modelica_string tmp23;
+          modelica_string tmp24;
+          modelica_string tmp25;
+          modelica_string tmp26;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta16 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta17 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta17,6,2) == 0) goto tmp3_end;
+          tmpMeta18 = OMC_BOX_FIELD(tmpMeta17, 3);
+          tmpMeta19 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta20 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta16;
+          _tp = tmpMeta17;
+          _dims = tmpMeta18;
+          _subs = tmpMeta19;
+          _cr = tmpMeta20;
+          /* Pattern matching succeeded */
+          if((listLength(_inSubs) > listLength(_dims) - listLength(_subs)))
+          {
+            _subs1 = omc_List_split(threadData, _inSubs, listLength(_dims) - listLength(_subs) ,&_subs2);
+
+            _cr = omc_ComponentReference_crefApplySubs(threadData, _cr, _subs2);
+          }
+          else
+          {
+            _subs1 = _inSubs;
+          }
+
+          if((listLength(_subs) + listLength(_subs1) > listLength(_dims)))
+          {
+            tmp21 = stringAppend(_OMC_LIT44,omc_ExpressionBasics_printListStr(threadData, _inSubs, boxvar_ExpressionBasics_printSubscriptStr, _OMC_LIT4));
+            tmp22 = stringAppend(tmp21,_OMC_LIT49);
+            tmp23 = stringAppend(tmp22,omc_ComponentReferenceBasics_printComponentRefStr(threadData, _inComponentRef));
+            tmp24 = stringAppend(tmp23,_OMC_LIT46);
+            tmp25 = stringAppend(tmp24,intString(listLength(_dims)));
+            tmp26 = stringAppend(tmp25,_OMC_LIT47);
+            omc_Error_addInternalError(threadData, tmp26, _OMC_LIT50);
+
+            goto goto_2;
+          }
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _tp, listAppend(_subs, _subs1), _cr);
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta27;
+          modelica_metatype tmpMeta28;
+          modelica_metatype tmpMeta29;
+          modelica_metatype tmpMeta30;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta27 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta28 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta29 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta30 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta27;
+          _tp = tmpMeta28;
+          _subs = tmpMeta29;
+          _cr = tmpMeta30;
+          /* Pattern matching succeeded */
+          _cr = omc_ComponentReference_crefApplySubs(threadData, _cr, _inSubs);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _tp, _subs, _cr);
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_string tmp31;
+          modelica_string tmp32;
+          
+          /* Pattern matching succeeded */
+          tmp31 = stringAppend(_OMC_LIT51,omc_ComponentReferenceBasics_printComponentRefStr(threadData, _inComponentRef));
+          tmp32 = stringAppend(tmp31,_OMC_LIT21);
+          omc_Error_addInternalError(threadData, tmp32, _OMC_LIT52);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefSetLastSubs(threadData_t *threadData, modelica_metatype _inComponentRef, modelica_metatype _inSubs)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _tp = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _tp has no default value.
+      // _subs has no default value.
+      // _cr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          
+          _id = tmpMeta6;
+          _tp = tmpMeta7;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _id, _tp, _inSubs);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta8;
+          _tp = tmpMeta9;
+          _subs = tmpMeta10;
+          _cr = tmpMeta11;
+          /* Pattern matching succeeded */
+          _cr = omc_ComponentReference_crefSetLastSubs(threadData, _cr, _inSubs);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _tp, _subs, _cr);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_subscriptCrefWithInt(threadData_t *threadData, modelica_metatype _inComponentRef, modelica_integer _inSubscript)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_metatype _subs = NULL;
+      modelica_metatype _new_sub = NULL;
+      modelica_string _id = NULL;
+      modelica_metatype _rest_cref = NULL;
+      modelica_metatype _ty = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _subs has no default value.
+      // _new_sub has no default value.
+      // _id has no default value.
+      // _rest_cref has no default value.
+      // _ty has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          _id = tmpMeta6;
+          _ty = tmpMeta7;
+          _subs = tmpMeta8;
+          /* Pattern matching succeeded */
+          tmpMeta9 = omc_mk_box2(3, &DAE_Exp_ICONST__desc, omc_mk_integer(_inSubscript));
+          tmpMeta10 = omc_mk_box2(5, &DAE_Subscript_INDEX__desc, tmpMeta9);
+          _new_sub = tmpMeta10;
+
+          _subs = omc_List_appendElt(threadData, _new_sub, _subs);
+
+          _ty = omc_Expression_unliftArray(threadData, _ty);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _id, _ty, _subs);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta11;
+          _ty = tmpMeta12;
+          _subs = tmpMeta13;
+          _rest_cref = tmpMeta14;
+          /* Pattern matching succeeded */
+          _rest_cref = omc_ComponentReference_subscriptCrefWithInt(threadData, _rest_cref, _inSubscript);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _ty, _subs, _rest_cref);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_subscriptCrefWithInt(threadData_t *threadData, modelica_metatype _inComponentRef, modelica_metatype _inSubscript)
+{
+  modelica_integer tmp1;
+  modelica_metatype _outComponentRef = NULL;
+  tmp1 = omc_unbox_integer(_inSubscript);
+  _outComponentRef = omc_ComponentReference_subscriptCrefWithInt(threadData, _inComponentRef, tmp1);
+  /* skip box _outComponentRef; DAE.ComponentRef */
+  return _outComponentRef;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_subscriptCref(threadData_t *threadData, modelica_metatype _inComponentRef, modelica_metatype _inSubscriptLst)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_metatype tmp4_2;
+    tmp4_1 = _inComponentRef;
+    tmp4_2 = _inSubscriptLst;
+    {
+      modelica_metatype _newsub_1 = NULL;
+      modelica_metatype _sub = NULL;
+      modelica_metatype _newsub = NULL;
+      modelica_string _id = NULL;
+      modelica_metatype _cref_1 = NULL;
+      modelica_metatype _cref = NULL;
+      modelica_metatype _t2 = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _newsub_1 has no default value.
+      // _sub has no default value.
+      // _newsub has no default value.
+      // _id has no default value.
+      // _cref_1 has no default value.
+      // _cref has no default value.
+      // _t2 has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          
+          _id = tmpMeta6;
+          _t2 = tmpMeta7;
+          _sub = tmpMeta8;
+          _newsub = tmp4_2;
+          /* Pattern matching succeeded */
+          _newsub_1 = listAppend(_sub, _newsub);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _id, _t2, _newsub_1);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 5);
+          
+          _id = tmpMeta9;
+          _t2 = tmpMeta10;
+          _sub = tmpMeta11;
+          _cref = tmpMeta12;
+          _newsub = tmp4_2;
+          /* Pattern matching succeeded */
+          _cref_1 = omc_ComponentReference_subscriptCref(threadData, _cref, _newsub);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _t2, _sub, _cref_1);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_joinCrefsExp(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype __omcQ_24in_5Fcref, modelica_metatype *out_cref)
+{
+  modelica_metatype _exp = NULL;
+  modelica_metatype _cref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  _exp = __omcQ_24in_5Fexp;
+  _cref = __omcQ_24in_5Fcref;
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _exp;
+    {
+      modelica_metatype _cr = NULL;
+      modelica_metatype _tp = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cr has no default value.
+      // _tp has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,6,2) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          _cr = tmpMeta6;
+          _tp = tmpMeta7;
+          /* Pattern matching succeeded */
+          _cr = omc_ComponentReference_joinCrefs(threadData, _cref, _cr);
+          tmpMeta8 = omc_mk_box3(9, &DAE_Exp_CREF__desc, _cr, _tp);
+          tmpMeta1 = tmpMeta8;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _exp;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _exp = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  if (out_cref) { *out_cref = _cref; }
+  omc_ret_ = _exp;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_joinCrefsR(threadData_t *threadData, modelica_metatype _inComponentRef2, modelica_metatype _inComponentRef1)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_metatype tmp4_2;
+    tmp4_1 = _inComponentRef2;
+    tmp4_2 = _inComponentRef1;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _sub = NULL;
+      modelica_metatype _cr2 = NULL;
+      modelica_metatype _cr_1 = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _t2 = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _sub has no default value.
+      // _cr2 has no default value.
+      // _cr_1 has no default value.
+      // _cr has no default value.
+      // _t2 has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_2, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_2, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_2, 4);
+          
+          _id = tmpMeta6;
+          _t2 = tmpMeta7;
+          _sub = tmpMeta8;
+          _cr2 = tmp4_1;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _t2, _sub, _cr2);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,0,4) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_2, 2);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_2, 3);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_2, 4);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_2, 5);
+          
+          _id = tmpMeta9;
+          _t2 = tmpMeta10;
+          _sub = tmpMeta11;
+          _cr = tmpMeta12;
+          _cr2 = tmp4_1;
+          /* Pattern matching succeeded */
+          _cr_1 = omc_ComponentReference_joinCrefs(threadData, _cr, _cr2);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _t2, _sub, _cr_1);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_joinCrefs(threadData_t *threadData, modelica_metatype _inComponentRef1, modelica_metatype _inComponentRef2)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_metatype tmp4_2;
+    tmp4_1 = _inComponentRef1;
+    tmp4_2 = _inComponentRef2;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _sub = NULL;
+      modelica_metatype _cr2 = NULL;
+      modelica_metatype _cr_1 = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _t2 = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _sub has no default value.
+      // _cr2 has no default value.
+      // _cr_1 has no default value.
+      // _cr has no default value.
+      // _t2 has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          
+          _id = tmpMeta6;
+          _t2 = tmpMeta7;
+          _sub = tmpMeta8;
+          _cr2 = tmp4_2;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _t2, _sub, _cr2);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 5);
+          
+          _id = tmpMeta9;
+          _t2 = tmpMeta10;
+          _sub = tmpMeta11;
+          _cr = tmpMeta12;
+          _cr2 = tmp4_2;
+          /* Pattern matching succeeded */
+          _cr_1 = omc_ComponentReference_joinCrefs(threadData, _cr, _cr2);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id, _t2, _sub, _cr_1);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_appendStringLastIdent(threadData_t *threadData, modelica_string _inString, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _ty = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _subs has no default value.
+      // _cr has no default value.
+      // _ty has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta6;
+          _ty = tmpMeta7;
+          _subs = tmpMeta8;
+          _cr = tmpMeta9;
+          /* Pattern matching succeeded */
+          _cr = omc_ComponentReference_appendStringLastIdent(threadData, _inString, _cr);
+          tmpMeta10 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, _id, _ty, _subs, _cr);
+          tmpMeta1 = tmpMeta10;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_string tmp14;
+          modelica_metatype tmpMeta15;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 4);
+          _id = tmpMeta11;
+          _ty = tmpMeta12;
+          _subs = tmpMeta13;
+          /* Pattern matching succeeded */
+          tmp14 = stringAppend(_id,_inString);
+          omc_string_store(&(_id), tmp14);
+          tmpMeta15 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _id, _ty, _subs);
+          tmpMeta1 = tmpMeta15;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_appendStringFirstIdent(threadData_t *threadData, modelica_string _inString, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_string _id = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _ty = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _id has no default value.
+      // _subs has no default value.
+      // _cr has no default value.
+      // _ty has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_string tmp10;
+          modelica_metatype tmpMeta11;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta6;
+          _ty = tmpMeta7;
+          _subs = tmpMeta8;
+          _cr = tmpMeta9;
+          /* Pattern matching succeeded */
+          tmp10 = stringAppend(_id,_inString);
+          omc_string_store(&(_id), tmp10);
+          tmpMeta11 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, _id, _ty, _subs, _cr);
+          tmpMeta1 = tmpMeta11;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_string tmp15;
+          modelica_metatype tmpMeta16;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_1, 4);
+          _id = tmpMeta12;
+          _ty = tmpMeta13;
+          _subs = tmpMeta14;
+          /* Pattern matching succeeded */
+          tmp15 = stringAppend(_id,_inString);
+          omc_string_store(&(_id), tmp15);
+          tmpMeta16 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _id, _ty, _subs);
+          tmpMeta1 = tmpMeta16;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_appendStringCref(threadData_t *threadData, modelica_string _str, modelica_metatype _cr)
+{
+  modelica_metatype _ocr = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _ocr has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  tmpMeta2 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _str, _OMC_LIT1, tmpMeta1);
+  _ocr = omc_ComponentReference_joinCrefs(threadData, _cr, tmpMeta2);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _ocr;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_prependStringCref(threadData_t *threadData, modelica_string _inString, modelica_metatype _inComponentRef)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  { /* match expression */
+    modelica_string tmp4_1;modelica_metatype tmp4_2;
+    tmp4_1 = _inString;
+    tmp4_2 = _inComponentRef;
+    {
+      modelica_string _i_1 = NULL;
+      modelica_string _p = NULL;
+      modelica_string _i = NULL;
+      modelica_metatype _s = NULL;
+      modelica_metatype _c = NULL;
+      modelica_metatype _t2 = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _i_1 has no default value.
+      // _p has no default value.
+      // _i has no default value.
+      // _s has no default value.
+      // _c has no default value.
+      // _t2 has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_string tmp10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_2, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_2, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_2, 4);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_2, 5);
+          
+          _i = tmpMeta6;
+          _t2 = tmpMeta7;
+          _s = tmpMeta8;
+          _c = tmpMeta9;
+          _p = tmp4_1;
+          /* Pattern matching succeeded */
+          tmp10 = stringAppend(_p,_i);
+          omc_string_store(&(_i_1), tmp10);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _i_1, _t2, _s, _c);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_string tmp14;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,1,3) == 0) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_2, 2);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_2, 3);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_2, 4);
+          
+          _i = tmpMeta11;
+          _t2 = tmpMeta12;
+          _s = tmpMeta13;
+          _p = tmp4_1;
+          /* Pattern matching succeeded */
+          tmp14 = stringAppend(_p,_i);
+          omc_string_store(&(_i_1), tmp14);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _i_1, _t2, _s);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_prefixWithPath(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _inPath)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inPath;
+    {
+      modelica_string _name = NULL;
+      modelica_metatype _rest_path = NULL;
+      modelica_metatype _cref = NULL;
+      int tmp4;
+      // _name has no default value.
+      // _rest_path has no default value.
+      // _cref has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 4: {
+          modelica_metatype tmpMeta5;
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,1) == 0) goto tmp3_end;
+          tmpMeta5 = OMC_BOX_FIELD(tmp4_1, 2);
+          _name = tmpMeta5;
+          /* Pattern matching succeeded */
+          tmpMeta6 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta7 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, _name, _OMC_LIT1, tmpMeta6, _inCref);
+          tmpMeta1 = tmpMeta7;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,2) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 3);
+          _name = tmpMeta8;
+          _rest_path = tmpMeta9;
+          /* Pattern matching succeeded */
+          _cref = omc_ComponentReference_prefixWithPath(threadData, _inCref, _rest_path);
+          tmpMeta10 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta11 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, _name, _OMC_LIT1, tmpMeta10, _cref);
+          tmpMeta1 = tmpMeta11;
+          goto tmp3_done;
+        }
+        case 5: {
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,1) == 0) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 2);
+          _rest_path = tmpMeta12;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inPath = _rest_path;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefPrefixStringList(threadData_t *threadData, modelica_metatype _inStrings, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;modelica_metatype tmp4_2;
+    tmp4_1 = _inStrings;
+    tmp4_2 = _inCref;
+    {
+      modelica_string _str = NULL;
+      modelica_metatype _rest_str = NULL;
+      modelica_metatype _cref = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _str has no default value.
+      // _rest_str has no default value.
+      // _cref has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = MMC_CAR(tmp4_1);
+          tmpMeta7 = MMC_CDR(tmp4_1);
+          
+          _str = tmpMeta6;
+          _rest_str = tmpMeta7;
+          _cref = tmp4_2;
+          /* Pattern matching succeeded */
+          _cref = omc_ComponentReference_crefPrefixStringList(threadData, _rest_str, _cref);
+          tmpMeta1 = omc_ComponentReference_crefPrefixString(threadData, _str, _cref);
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inCref;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefPrefixString(threadData_t *threadData, modelica_string _inString, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outCref = omc_ComponentReferenceBasics_makeCrefQual(threadData, _inString, _OMC_LIT1, tmpMeta1, _inCref);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefPrefixStart(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outCref = omc_ComponentReferenceBasics_makeCrefQual(threadData, _OMC_LIT53, _OMC_LIT1, tmpMeta1, _inCref);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefRemovePrePrefix(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fcref)
+{
+  modelica_metatype _cref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  _cref = __omcQ_24in_5Fcref;
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cref;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (4 != omc_string_len(tmpMeta6) || strcmp(omc_string_data(_OMC_LIT54), omc_string_data(tmpMeta6)) != 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = (OMC_BOX_FIELD(_cref, 5));
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (6 != omc_string_len(tmpMeta7) || strcmp(omc_string_data(_OMC_LIT53), omc_string_data(tmpMeta7)) != 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = (OMC_BOX_FIELD(_cref, 5));
+          goto tmp3_done;
+        }
+        case 2: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _cref;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _cref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _cref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefPrefixAux(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outCref = omc_ComponentReferenceBasics_makeCrefQual(threadData, _OMC_LIT55, _OMC_LIT56, tmpMeta1, _inCref);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefPrefixPrevious(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outCref = omc_ComponentReferenceBasics_makeCrefQual(threadData, _OMC_LIT13, _OMC_LIT1, tmpMeta1, _inCref);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_getConcealedCref(threadData_t *threadData)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_string _ident = NULL;
+  modelica_string tmp1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  // _ident has no default value.
+  tmp1 = stringAppend(_OMC_LIT57,intString(((modelica_integer) 1) + omc_System_tmpTick(threadData)));
+  omc_string_store(&(_ident), tmp1);
+
+  tmpMeta2 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outCref = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _ident, _OMC_LIT1, tmpMeta2);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefPrefixPre(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outCref = omc_ComponentReferenceBasics_makeCrefQual(threadData, _OMC_LIT54, _OMC_LIT1, tmpMeta1, _inCref);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefPrefixDer(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outCref = omc_ComponentReferenceBasics_makeCrefQual(threadData, _OMC_LIT12, _OMC_LIT56, tmpMeta1, _inCref);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefPrependIdent(threadData_t *threadData, modelica_metatype _icr, modelica_string _ident, modelica_metatype _subs, modelica_metatype _tp)
+{
+  modelica_metatype _newCr = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _newCr has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _icr;
+    {
+      modelica_metatype _tp1 = NULL;
+      modelica_string _id1 = NULL;
+      modelica_metatype _subs1 = NULL;
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _tp1 has no default value.
+      // _id1 has no default value.
+      // _subs1 has no default value.
+      // _cr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          _id1 = tmpMeta6;
+          _tp1 = tmpMeta7;
+          _subs1 = tmpMeta8;
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id1, _tp1, _subs1, omc_ComponentReferenceBasics_makeCrefIdent(threadData, _ident, _tp, _subs));
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id1 = tmpMeta9;
+          _tp1 = tmpMeta10;
+          _subs1 = tmpMeta11;
+          _cr = tmpMeta12;
+          /* Pattern matching succeeded */
+          _cr = omc_ComponentReference_crefPrependIdent(threadData, _cr, _ident, _subs, _tp);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _id1, _tp1, _subs1, _cr);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _newCr = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _newCr;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_getArraySubs(threadData_t *threadData, modelica_metatype _name)
+{
+  modelica_metatype _arraySubs = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _arraySubs has no default value.
+  { /* matchcontinue expression */
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_ComponentReferenceBasics_crefSubs(threadData, _name);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta6 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = tmpMeta6;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 2) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _arraySubs = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _arraySubs;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_getArrayCref(threadData_t *threadData, modelica_metatype _name)
+{
+  modelica_metatype _arrayCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _arrayCref has no default value.
+  { /* matchcontinue expression */
+    {
+      modelica_metatype _arrayCrefInner = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _arrayCrefInner has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_boolean tmp6;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp6 = omc_ComponentReference_crefIsFirstArrayElt(threadData, _name);
+          if (1 /* true */ != tmp6) goto goto_2;
+
+          if((stringEqual(omc_Config_simCodeTarget(threadData), _OMC_LIT58)))
+          {
+            _arrayCrefInner = omc_ComponentReferenceBasics_crefStripLastSubs(threadData, _name);
+          }
+          else
+          {
+            _arrayCrefInner = omc_ComponentReference_crefStripSubs(threadData, _name);
+          }
+          tmpMeta1 = mmc_mk_some(_arrayCrefInner);
+          goto tmp3_done;
+        }
+        case 1: {
+          /* Pattern matching succeeded */
+          tmpMeta1 = mmc_mk_none();
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 2) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _arrayCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _arrayCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_string omc_ComponentReference_crefNameType(threadData_t *threadData, modelica_metatype _inRef, modelica_metatype *out_res)
+{
+  modelica_string _id = NULL;
+  modelica_metatype _res = NULL;
+  modelica_string tmp1_c0 __attribute__((unused)) = 0;
+  modelica_string omc_ret_;
+  modelica_metatype tmpMeta[2] __attribute__((unused)) = {0};
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _id has no default value.
+  // _res has no default value.
+  
+  
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inRef;
+    {
+      modelica_metatype _t2 = NULL;
+      modelica_string _name = NULL;
+      modelica_string _s = NULL;
+      int tmp4;
+      // _t2 has no default value.
+      // _name has no default value.
+      // _s has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 4: {
+          modelica_metatype tmpMeta5;
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta5 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 3);
+          
+          _name = tmpMeta5;
+          _t2 = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmp1_c0 = _name;
+          tmpMeta[0+1] = _t2;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 3);
+          
+          _name = tmpMeta7;
+          _t2 = tmpMeta8;
+          /* Pattern matching succeeded */
+          tmp1_c0 = _name;
+          tmpMeta[0+1] = _t2;
+          goto tmp3_done;
+        }
+        default:
+        tmp3_default: OMC_LABEL_UNUSED; {
+          modelica_boolean tmp9;
+          
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp9 = omc_Flags_isSet(threadData, _OMC_LIT29);
+          if (1 /* true */ != tmp9) goto goto_2;
+
+          omc_Debug_trace(threadData, _OMC_LIT59);
+
+          omc_string_store(&(_s), omc_ComponentReferenceBasics_printComponentRefStr(threadData, _inRef));
+
+          omc_Debug_traceln(threadData, _s);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _id = tmp1_c0;
+  _res = tmpMeta[0+1];
+  _return: OMC_LABEL_UNUSED
+  if (out_res) { *out_res = _res; }
+  omc_ret_ = _id;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefTypeConsiderSubs(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_metatype _res = NULL;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _res has no default value.
+  _res = omc_Expression_unliftArrayTypeWithSubs(threadData, omc_ComponentReference_crefLastSubs(threadData, _cr), omc_ComponentReference_crefLastType(threadData, _cr));
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _res;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefLastSubs(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_metatype _outSubscriptLst = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outSubscriptLst has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_metatype _subs = NULL;
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _subs has no default value.
+      // _cr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 4);
+          _subs = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _subs;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 5);
+          _cr = tmpMeta7;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inComponentRef = _cr;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outSubscriptLst = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outSubscriptLst;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefFirstSubs(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outSubscripts = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outSubscripts has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      int tmp4;
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 4: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = (OMC_BOX_FIELD(_inCref, 4));
+          goto tmp3_done;
+        }
+        case 3: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = (OMC_BOX_FIELD(_inCref, 4));
+          goto tmp3_done;
+        }
+        default:
+        tmp3_default: OMC_LABEL_UNUSED; {
+          modelica_metatype tmpMeta5;
+          
+          /* Pattern matching succeeded */
+          tmpMeta5 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = tmpMeta5;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outSubscripts = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outSubscripts;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefLastType(threadData_t *threadData, modelica_metatype _inRef)
+{
+  modelica_metatype _res = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _res has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inRef;
+    {
+      modelica_metatype _t2 = NULL;
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _t2 has no default value.
+      // _cr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 3);
+          
+          _t2 = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _t2;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 5);
+          _cr = tmpMeta7;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inRef = _cr;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _res = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _res;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefType(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outType = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outType has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_metatype _ty = NULL;
+      int tmp4;
+      // _ty has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 4: {
+          modelica_metatype tmpMeta5;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta5 = OMC_BOX_FIELD(tmp4_1, 3);
+          
+          _ty = tmpMeta5;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _ty;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 3);
+          
+          _ty = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _ty;
+          goto tmp3_done;
+        }
+        default:
+        tmp3_default: OMC_LABEL_UNUSED; {
+          modelica_boolean tmp7;
+          
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp7 = omc_Flags_isSet(threadData, _OMC_LIT29);
+          if (1 /* true */ != tmp7) goto goto_2;
+
+          omc_Debug_trace(threadData, _OMC_LIT60);
+
+          omc_Debug_traceln(threadData, omc_ComponentReferenceBasics_printComponentRefStr(threadData, _inCref));
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outType = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outType;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefTypeFull(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outType = NULL;
+  modelica_metatype _ty = NULL;
+  modelica_metatype _dims = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outType has no default value.
+  // _ty has no default value.
+  // _dims has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _ty = omc_ComponentReference_crefTypeFull2(threadData, _inCref, tmpMeta1 ,&_dims);
+
+  if(listEmpty(_dims))
+  {
+    _outType = _ty;
+  }
+  else
+  {
+    tmpMeta2 = omc_mk_box3(9, &DAE_Type_T__ARRAY__desc, _ty, _dims);
+    _outType = tmpMeta2;
+  }
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outType;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefTypeFull2(threadData_t *threadData, modelica_metatype _inCref, modelica_metatype _accumDims, modelica_metatype *out_outDims)
+{
+  modelica_metatype _outType = NULL;
+  modelica_metatype _outDims = NULL;
+  modelica_metatype omc_ret_;
+  modelica_metatype tmpMeta[2] __attribute__((unused)) = {0};
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outType has no default value.
+  // _outDims has no default value.
+  
+  
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCref;
+    {
+      modelica_metatype _cr = NULL;
+      modelica_metatype _ty = NULL;
+      modelica_metatype _dims = NULL;
+      modelica_metatype _subs = NULL;
+      int tmp4;
+      // _cr has no default value.
+      // _ty has no default value.
+      // _dims has no default value.
+      // _subs has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 4: {
+          modelica_metatype tmpMeta5;
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta5 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 4);
+          _ty = tmpMeta5;
+          _subs = tmpMeta6;
+          /* Pattern matching succeeded */
+          _ty = omc_TypesDump_flattenArrayType(threadData, _ty ,&_dims);
+
+          _dims = omc_ComponentReference_crefTypeFullComputeDims(threadData, _dims, _subs);
+
+          if((!listEmpty(_accumDims)))
+          {
+            _dims = listReverse(omc_List_append__reverse(threadData, _dims, _accumDims));
+          }
+          tmpMeta[0+0] = _ty;
+          tmpMeta[0+1] = _dims;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 5);
+          _ty = tmpMeta7;
+          _subs = tmpMeta8;
+          _cr = tmpMeta9;
+          /* Pattern matching succeeded */
+          _ty = omc_TypesDump_flattenArrayType(threadData, _ty ,&_dims);
+
+          _dims = omc_ComponentReference_crefTypeFullComputeDims(threadData, _dims, _subs);
+          /* Tail recursive call */
+          _inCref = _cr;
+          _accumDims = omc_List_append__reverse(threadData, _dims, _accumDims);
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        default:
+        tmp3_default: OMC_LABEL_UNUSED; {
+          modelica_boolean tmp10;
+          
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp10 = omc_Flags_isSet(threadData, _OMC_LIT29);
+          if (1 /* true */ != tmp10) goto goto_2;
+
+          omc_Debug_trace(threadData, _OMC_LIT61);
+
+          omc_Debug_traceln(threadData, omc_ComponentReferenceBasics_printComponentRefStr(threadData, _inCref));
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outType = tmpMeta[0+0];
+  _outDims = tmpMeta[0+1];
+  _return: OMC_LABEL_UNUSED
+  if (out_outDims) { *out_outDims = _outDims; }
+  omc_ret_ = _outType;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_crefTypeFullComputeDims(threadData_t *threadData, modelica_metatype _inDims, modelica_metatype _inSubs)
+{
+  modelica_metatype _outDims = NULL;
+  modelica_metatype _dims = NULL;
+  modelica_metatype _dim = NULL;
+  modelica_metatype _slice_dim = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype tmpMeta3;
+  modelica_metatype tmpMeta4;
+  modelica_metatype tmpMeta5;
+  modelica_metatype tmpMeta14;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outDims has no default value.
+  // _dims has no default value.
+  // _dim has no default value.
+  // _slice_dim has no default value.
+  _dims = _inDims;
+
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _outDims = tmpMeta1;
+
+  {
+    modelica_metatype _sub;
+    for (tmpMeta2 = _inSubs; !listEmpty(tmpMeta2); tmpMeta2=MMC_CDR(tmpMeta2))
+    {
+      _sub = MMC_CAR(tmpMeta2);
+      /* Pattern-matching assignment */
+      tmpMeta3 = _dims;
+      if (listEmpty(tmpMeta3)) OMC_THROW_INTERNAL();
+      tmpMeta4 = MMC_CAR(tmpMeta3);
+      tmpMeta5 = MMC_CDR(tmpMeta3);
+      _dim = tmpMeta4;
+      _dims = tmpMeta5;
+
+      { /* match expression */
+        modelica_metatype tmp8_1;
+        tmp8_1 = _sub;
+        {
+          int tmp8;
+          {
+            switch (MMC_SWITCH_CAST(valueConstructor(tmp8_1))) {
+            case 5: {
+              
+              /* Pattern matching succeeded */
+              goto tmp7_done;
+            }
+            case 4: {
+              modelica_metatype tmpMeta9;
+              modelica_metatype tmpMeta10;
+              modelica_metatype tmpMeta11;
+              modelica_metatype tmpMeta12;
+              
+              /* Pattern matching succeeded */
+              /* Pattern-matching assignment */
+              tmpMeta9 = omc_TypesDump_getDimensions(threadData, omc_Expression_typeof(threadData, (OMC_BOX_FIELD(_sub, 2))));
+              if (listEmpty(tmpMeta9)) goto goto_6;
+              tmpMeta10 = MMC_CAR(tmpMeta9);
+              tmpMeta11 = MMC_CDR(tmpMeta9);
+              _slice_dim = tmpMeta10;
+
+              tmpMeta12 = mmc_mk_cons(_slice_dim, _outDims);
+              _outDims = tmpMeta12;
+              goto tmp7_done;
+            }
+            case 3: {
+              modelica_metatype tmpMeta13;
+              
+              /* Pattern matching succeeded */
+              tmpMeta13 = mmc_mk_cons(_dim, _outDims);
+              _outDims = tmpMeta13;
+              goto tmp7_done;
+            }
+            }
+            goto tmp7_end;
+            tmp7_end: ;
+          }
+          goto goto_6;
+          goto_6:;
+          OMC_THROW_INTERNAL();
+          goto tmp7_done;
+          tmp7_done:;
+        }
+      }
+      ;
+    }
+  }
+
+  _outDims = listAppend(_outDims, _dims);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outDims;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefRest(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_metatype _outCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCref has no default value.
+  /* Pattern-matching assignment */
+  tmpMeta1 = _inCref;
+  if (mmc__uniontype__metarecord__typedef__equal(tmpMeta1,0,4) == 0) OMC_THROW_INTERNAL();
+  tmpMeta2 = OMC_BOX_FIELD(tmpMeta1, 5);
+  _outCref = tmpMeta2;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCref;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefLastPath(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_metatype _outPath = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outPath has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_string _i = NULL;
+      modelica_metatype _c = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _i has no default value.
+      // _c has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta7)) goto tmp3_end;
+          _i = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta8 = omc_mk_box2(4, &Absyn_Path_IDENT__desc, _i);
+          tmpMeta1 = tmpMeta8;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta9)) goto tmp3_end;
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 5);
+          _c = tmpMeta10;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inComponentRef = _c;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outPath = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outPath;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefArrayGetFirstCref(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_metatype _cr = NULL;
+      modelica_metatype _dims = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _newsubs = NULL;
+      modelica_integer _diff;
+      modelica_metatype _ty = NULL;
+      modelica_string _i = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cr has no default value.
+      // _dims has no default value.
+      // _subs has no default value.
+      // _newsubs has no default value.
+      // _diff has no default value.
+      // _ty has no default value.
+      // _i has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 4);
+          _i = tmpMeta6;
+          _ty = tmpMeta7;
+          _subs = tmpMeta8;
+          /* Pattern matching succeeded */
+          _dims = omc_TypesDump_getDimensions(threadData, _ty);
+
+          _diff = listLength(_dims) - listLength(_subs);
+
+          _newsubs = omc_List_fill(threadData, _OMC_LIT63, _diff);
+          tmpMeta9 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _i, _ty, listAppend(_subs, _newsubs));
+          tmpMeta1 = tmpMeta9;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 5);
+          _i = tmpMeta10;
+          _ty = tmpMeta11;
+          _subs = tmpMeta12;
+          _cr = tmpMeta13;
+          /* Pattern matching succeeded */
+          _dims = omc_TypesDump_getDimensions(threadData, _ty);
+
+          _diff = listLength(_dims) - listLength(_subs);
+
+          _newsubs = omc_List_fill(threadData, _OMC_LIT63, _diff);
+
+          _cr = omc_ComponentReference_crefArrayGetFirstCref(threadData, _cr);
+          tmpMeta14 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, _i, _ty, listAppend(_subs, _newsubs), _cr);
+          tmpMeta1 = tmpMeta14;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_ComponentReference_containWholeDim3(threadData_t *threadData, modelica_metatype _inExp, modelica_metatype _ad)
+{
+  modelica_boolean _ob;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _ob has no default value.
+  { /* matchcontinue expression */
+    volatile modelica_metatype tmp4_1;volatile modelica_metatype tmp4_2;
+    tmp4_1 = _inExp;
+    tmp4_2 = _ad;
+    {
+      modelica_metatype _expl = NULL;
+      modelica_integer _x1;
+      modelica_integer _x2;
+      modelica_metatype _d = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _expl has no default value.
+      // _x1 has no default value.
+      // _x2 has no default value.
+      // _d has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_boolean tmp9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,16,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (listEmpty(tmp4_2)) goto tmp3_end;
+          tmpMeta7 = MMC_CAR(tmp4_2);
+          tmpMeta8 = MMC_CDR(tmp4_2);
+          _expl = tmpMeta6;
+          _d = tmpMeta7;
+          /* Pattern matching succeeded */
+          _x1 = listLength(_expl);
+
+          _x2 = omc_Expression_dimensionSize(threadData, _d);
+
+          /* Pattern-matching assignment */
+          tmp9 = (_x1 == _x2);
+          if (1 /* true */ != tmp9) goto goto_2;
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 2) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _ob = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _ob;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_containWholeDim3(threadData_t *threadData, modelica_metatype _inExp, modelica_metatype _ad)
+{
+  modelica_boolean _ob;
+  modelica_metatype out_ob;
+  _ob = omc_ComponentReference_containWholeDim3(threadData, _inExp, _ad);
+  out_ob = omc_mk_icon(_ob);
+  return out_ob;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_boolean omc_ComponentReference_containWholeDim2(threadData_t *threadData, modelica_metatype _inRef, modelica_metatype _inType)
+{
+  modelica_boolean _wholedim;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _wholedim has no default value.
+  { /* matchcontinue expression */
+    volatile modelica_metatype tmp4_1;volatile modelica_metatype tmp4_2;
+    tmp4_1 = _inRef;
+    tmp4_2 = _inType;
+    {
+      modelica_metatype _ssl = NULL;
+      modelica_metatype _tty = NULL;
+      modelica_metatype _ad = NULL;
+      modelica_metatype _es1 = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _ssl has no default value.
+      // _tty has no default value.
+      // _ad has no default value.
+      // _es1 has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 5; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          
+          tmp4 += 4; /* Pattern matching succeeded; we may skip some cases if we fail */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,6,2) == 0) goto tmp3_end;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = MMC_CAR(tmp4_1);
+          tmpMeta7 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,0,0) == 0) goto tmp3_end;
+          tmp4 += 1; /* Pattern matching succeeded; we may skip some cases if we fail */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_boolean tmp12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,6,2) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_2, 3);
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta9 = MMC_CAR(tmp4_1);
+          tmpMeta10 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta9,1,1) == 0) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmpMeta9, 2);
+          _ad = tmpMeta8;
+          _es1 = tmpMeta11;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp12 = omc_ComponentReference_containWholeDim3(threadData, _es1, _ad);
+          if (1 /* true */ != tmp12) goto goto_2;
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta13 = MMC_CAR(tmp4_1);
+          tmpMeta14 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_2,6,2) == 0) goto tmp3_end;
+          tmpMeta15 = OMC_BOX_FIELD(tmp4_2, 2);
+          tmpMeta16 = OMC_BOX_FIELD(tmp4_2, 3);
+          _ssl = tmpMeta14;
+          _tty = tmpMeta15;
+          _ad = tmpMeta16;
+          /* Pattern matching succeeded */
+          _ad = omc_List_restOrEmpty(threadData, _ad);
+          tmpMeta17 = omc_mk_box3(9, &DAE_Type_T__ARRAY__desc, _tty, _ad);
+          tmp1 = omc_ComponentReference_containWholeDim2(threadData, _ssl, tmpMeta17);
+          goto tmp3_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta18 = MMC_CAR(tmp4_1);
+          tmpMeta19 = MMC_CDR(tmp4_1);
+          
+          _ssl = tmpMeta19;
+          /* Pattern matching succeeded */
+          tmp1 = omc_ComponentReference_containWholeDim2(threadData, _ssl, _inType);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 5) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _wholedim = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _wholedim;
+  return omc_ret_;
+}
+PROTECTED_FUNCTION_STATIC modelica_metatype boxptr_ComponentReference_containWholeDim2(threadData_t *threadData, modelica_metatype _inRef, modelica_metatype _inType)
+{
+  modelica_boolean _wholedim;
+  modelica_metatype out_wholedim;
+  _wholedim = omc_ComponentReference_containWholeDim2(threadData, _inRef, _inType);
+  out_wholedim = omc_mk_icon(_wholedim);
+  return out_wholedim;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefGetFirstRec(threadData_t *threadData, modelica_metatype _cref, modelica_boolean *out_isRec)
+{
+  modelica_metatype _result = NULL;
+  modelica_boolean _isRec;
+  modelica_boolean tmp1_c1 __attribute__((unused)) = 0;
+  modelica_metatype omc_ret_;
+  modelica_metatype tmpMeta[2] __attribute__((unused)) = {0};
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _result has no default value.
+  // _isRec has no default value.
+  
+  
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cref;
+    {
+      modelica_metatype _innerCref = NULL;
+      int tmp4;
+      // _innerCref has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 4: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta[0+0] = _cref;
+          tmp1_c1 = omc_Types_isRecord(threadData, omc_ComponentReference_crefType(threadData, _cref));
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta5;
+          modelica_metatype tmpMeta6;
+          
+          /* Pattern matching succeeded */
+          if(omc_Types_isRecord(threadData, omc_ComponentReference_crefType(threadData, _cref)))
+          {
+            tmpMeta5 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, (OMC_BOX_FIELD(_cref, 2)), (OMC_BOX_FIELD(_cref, 3)), (OMC_BOX_FIELD(_cref, 4)));
+            _result = tmpMeta5;
+
+            _isRec = 1 /* true */;
+          }
+          else
+          {
+            _innerCref = omc_ComponentReference_crefGetFirstRec(threadData, (OMC_BOX_FIELD(_cref, 5)) ,&_isRec);
+
+            tmpMeta6 = omc_mk_box5(3, &DAE_ComponentRef_CREF__QUAL__desc, (OMC_BOX_FIELD(_cref, 2)), (OMC_BOX_FIELD(_cref, 3)), (OMC_BOX_FIELD(_cref, 4)), _innerCref);
+            _result = tmpMeta6;
+          }
+          tmpMeta[0+0] = _result;
+          tmp1_c1 = _isRec;
+          goto tmp3_done;
+        }
+        default:
+        tmp3_default: OMC_LABEL_UNUSED; {
+          
+          /* Pattern matching succeeded */
+          tmpMeta[0+0] = _cref;
+          tmp1_c1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _result = tmpMeta[0+0];
+  _isRec = tmp1_c1;
+  _return: OMC_LABEL_UNUSED
+  if (out_isRec) { *out_isRec = _isRec; }
+  omc_ret_ = _result;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_crefGetFirstRec(threadData_t *threadData, modelica_metatype _cref, modelica_metatype *out_isRec)
+{
+  modelica_boolean _isRec;
+  modelica_metatype _result = NULL;
+  _result = omc_ComponentReference_crefGetFirstRec(threadData, _cref, &_isRec);
+  /* skip box _result; DAE.ComponentRef */
+  if (out_isRec) { *out_isRec = omc_mk_icon(_isRec); }
+  return _result;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_crefIsRec(threadData_t *threadData, modelica_metatype _cref, modelica_boolean _isRecIn)
+{
+  modelica_boolean _isRec;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _isRec has no default value.
+  _isRec = (_isRecIn || omc_Types_isRecord(threadData, omc_ComponentReference_crefLastType(threadData, _cref)));
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _isRec;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_crefIsRec(threadData_t *threadData, modelica_metatype _cref, modelica_metatype _isRecIn)
+{
+  modelica_integer tmp1;
+  modelica_boolean _isRec;
+  modelica_metatype out_isRec;
+  tmp1 = omc_unbox_integer(_isRecIn);
+  _isRec = omc_ComponentReference_crefIsRec(threadData, _cref, tmp1);
+  out_isRec = omc_mk_icon(_isRec);
+  return out_isRec;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_traverseCref(threadData_t *threadData, modelica_metatype _cref, modelica_fnptr _func, modelica_metatype _argIn)
+{
+  modelica_metatype _argOut = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _argOut has no default value.
+  { /* matchcontinue expression */
+    volatile modelica_metatype tmp4_1;
+    tmp4_1 = _cref;
+    {
+      modelica_metatype _cr = NULL;
+      modelica_metatype _arg = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cr has no default value.
+      // _arg has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          
+          tmp4 += 1; /* Pattern matching succeeded; we may skip some cases if we fail */
+          tmpMeta1 = (OMC_BOX_FIELD(_func, 2)) ? ((modelica_metatype(*)(threadData_t*, modelica_metatype, modelica_metatype, modelica_metatype)) (OMC_BOX_FIELD(_func, 1))) (threadData, (OMC_BOX_FIELD(_func, 2)), _cref, _argIn) : ((modelica_metatype(*)(threadData_t*, modelica_metatype, modelica_metatype)) (OMC_BOX_FIELD(_func, 1))) (threadData, _cref, _argIn);
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 5);
+          _cr = tmpMeta6;
+          /* Pattern matching succeeded */
+          _arg = (OMC_BOX_FIELD(_func, 2)) ? ((modelica_metatype(*)(threadData_t*, modelica_metatype, modelica_metatype, modelica_metatype)) (OMC_BOX_FIELD(_func, 1))) (threadData, (OMC_BOX_FIELD(_func, 2)), _cref, _argIn) : ((modelica_metatype(*)(threadData_t*, modelica_metatype, modelica_metatype)) (OMC_BOX_FIELD(_func, 1))) (threadData, _cref, _argIn);
+          tmpMeta1 = omc_ComponentReference_traverseCref(threadData, _cr, ((modelica_fnptr) _func), _arg);
+          goto tmp3_done;
+        }
+        case 2: {
+          
+          /* Pattern matching succeeded */
+          fputs(omc_string_data(_OMC_LIT64),stdout);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 3) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _argOut = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _argOut;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_containWholeDim(threadData_t *threadData, modelica_metatype _inRef)
+{
+  modelica_boolean _wholedim;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _wholedim has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inRef;
+    {
+      modelica_metatype _cr = NULL;
+      modelica_metatype _ssl = NULL;
+      modelica_metatype _ty = NULL;
+      int tmp4;
+      // _cr has no default value.
+      // _ssl has no default value.
+      // _ty has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 4: {
+          modelica_metatype tmpMeta5;
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta5 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 4);
+          _ty = tmpMeta5;
+          _ssl = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmp1 = omc_ComponentReference_containWholeDim2(threadData, _ssl, _ty);
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 5);
+          _cr = tmpMeta7;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inRef = _cr;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        default:
+        tmp3_default: OMC_LABEL_UNUSED; {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _wholedim = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _wholedim;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_containWholeDim(threadData_t *threadData, modelica_metatype _inRef)
+{
+  modelica_boolean _wholedim;
+  modelica_metatype out_wholedim;
+  _wholedim = omc_ComponentReference_containWholeDim(threadData, _inRef);
+  out_wholedim = omc_mk_icon(_wholedim);
+  return out_wholedim;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_crefIsScalarWithVariableSubs(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_boolean _isScalar;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _isScalar has no default value.
+  { /* matchcontinue expression */
+    {
+      modelica_metatype _subs = NULL;
+      modelica_metatype _dims = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _subs has no default value.
+      // _dims has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_boolean tmp9;
+          modelica_boolean tmp10;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmpMeta6 = omc_ComponentReferenceBasics_crefSubs(threadData, _inCref);
+          if (listEmpty(tmpMeta6)) goto goto_2;
+          tmpMeta7 = MMC_CAR(tmpMeta6);
+          tmpMeta8 = MMC_CDR(tmpMeta6);
+          _subs = tmpMeta6;
+
+          _dims = omc_ComponentReferenceBasics_crefDims(threadData, _inCref);
+
+          /* Pattern-matching assignment */
+          tmp9 = (listLength(_dims) <= listLength(_subs));
+          if (1 /* true */ != tmp9) goto goto_2;
+
+          /* Pattern-matching assignment */
+          tmp10 = omc_Expression_subscriptConstants(threadData, _subs);
+          if (0 /* false */ != tmp10) goto goto_2;
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 2) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _isScalar = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _isScalar;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_crefIsScalarWithVariableSubs(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_boolean _isScalar;
+  modelica_metatype out_isScalar;
+  _isScalar = omc_ComponentReference_crefIsScalarWithVariableSubs(threadData, _inCref);
+  out_isScalar = omc_mk_icon(_isScalar);
+  return out_isScalar;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_crefIsScalarWithAllConstSubs(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_boolean _isScalar;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _isScalar has no default value.
+  { /* matchcontinue expression */
+    {
+      modelica_metatype _subs = NULL;
+      modelica_metatype _dims = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _subs has no default value.
+      // _dims has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmpMeta6 = omc_ComponentReferenceBasics_crefSubs(threadData, _inCref);
+          if (!listEmpty(tmpMeta6)) goto goto_2;
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_boolean tmp10;
+          modelica_boolean tmp11;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmpMeta7 = omc_ComponentReferenceBasics_crefSubs(threadData, _inCref);
+          if (listEmpty(tmpMeta7)) goto goto_2;
+          tmpMeta8 = MMC_CAR(tmpMeta7);
+          tmpMeta9 = MMC_CDR(tmpMeta7);
+          _subs = tmpMeta7;
+
+          _dims = omc_ComponentReferenceBasics_crefDims(threadData, _inCref);
+
+          /* Pattern-matching assignment */
+          tmp10 = (listLength(_dims) <= listLength(_subs));
+          if (1 /* true */ != tmp10) goto goto_2;
+
+          /* Pattern-matching assignment */
+          tmp11 = omc_Expression_subscriptConstants(threadData, _subs);
+          if (1 /* true */ != tmp11) goto goto_2;
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 2: {
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 3) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _isScalar = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _isScalar;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_crefIsScalarWithAllConstSubs(threadData_t *threadData, modelica_metatype _inCref)
+{
+  modelica_boolean _isScalar;
+  modelica_metatype out_isScalar;
+  _isScalar = omc_ComponentReference_crefIsScalarWithAllConstSubs(threadData, _inCref);
+  out_isScalar = omc_mk_icon(_isScalar);
+  return out_isScalar;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_crefHasScalarSubscripts(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _hasScalarSubs;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _hasScalarSubs has no default value.
+  { /* matchcontinue expression */
+    {
+      modelica_metatype _subs = NULL;
+      modelica_metatype _tp = NULL;
+      modelica_metatype _dims = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _subs has no default value.
+      // _tp has no default value.
+      // _dims has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmpMeta6 = omc_ComponentReference_crefLastSubs(threadData, _cr);
+          if (!listEmpty(tmpMeta6)) goto goto_2;
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_boolean tmp10;
+          modelica_boolean tmp11;
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmpMeta7 = omc_ComponentReference_crefLastSubs(threadData, _cr);
+          if (listEmpty(tmpMeta7)) goto goto_2;
+          tmpMeta8 = MMC_CAR(tmpMeta7);
+          tmpMeta9 = MMC_CDR(tmpMeta7);
+          _subs = tmpMeta7;
+
+          /* Pattern-matching assignment */
+          tmp10 = omc_Expression_subscriptConstants(threadData, _subs);
+          if (1 /* true */ != tmp10) goto goto_2;
+
+          _tp = omc_ComponentReference_crefLastType(threadData, _cr);
+
+          _dims = omc_Expression_arrayDimension(threadData, _tp);
+
+          /* Pattern-matching assignment */
+          tmp11 = (listLength(_dims) <= listLength(_subs));
+          if (1 /* true */ != tmp11) goto goto_2;
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 2: {
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 3) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _hasScalarSubs = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _hasScalarSubs;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_crefHasScalarSubscripts(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _hasScalarSubs;
+  modelica_metatype out_hasScalarSubs;
+  _hasScalarSubs = omc_ComponentReference_crefHasScalarSubscripts(threadData, _cr);
+  out_hasScalarSubs = omc_mk_icon(_hasScalarSubs);
+  return out_hasScalarSubs;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_crefHaveSubs(threadData_t *threadData, modelica_metatype _icr)
+{
+  modelica_boolean _ob;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _ob has no default value.
+  { /* matchcontinue expression */
+    volatile modelica_metatype tmp4_1;
+    tmp4_1 = _icr;
+    {
+      modelica_metatype _cr = NULL;
+      modelica_string _str = NULL;
+      modelica_integer _idx;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cr has no default value.
+      // _str has no default value.
+      // _idx has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 5; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (listEmpty(tmpMeta6)) goto tmp3_end;
+          tmpMeta7 = MMC_CAR(tmpMeta6);
+          tmpMeta8 = MMC_CDR(tmpMeta6);
+          
+          tmp4 += 3; /* Pattern matching succeeded; we may skip some cases if we fail */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (listEmpty(tmpMeta9)) goto tmp3_end;
+          tmpMeta10 = MMC_CAR(tmpMeta9);
+          tmpMeta11 = MMC_CDR(tmpMeta9);
+          tmp4 += 2; /* Pattern matching succeeded; we may skip some cases if we fail */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_boolean tmp14;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta13 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta13)) goto tmp3_end;
+          _str = tmpMeta12;
+          tmp4 += 1; /* Pattern matching succeeded; we may skip some cases if we fail */
+          _idx = omc_System_stringFind(threadData, _str, _OMC_LIT3);
+
+          /* Pattern-matching assignment */
+          tmp14 = (_idx > ((modelica_integer) 0));
+          if (1 /* true */ != tmp14) goto goto_2;
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta15 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta15)) goto tmp3_end;
+          tmpMeta16 = OMC_BOX_FIELD(tmp4_1, 5);
+          _cr = tmpMeta16;
+          /* Pattern matching succeeded */
+          tmp1 = omc_ComponentReference_crefHaveSubs(threadData, _cr);
+          goto tmp3_done;
+        }
+        case 4: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 5) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _ob = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _ob;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_crefHaveSubs(threadData_t *threadData, modelica_metatype _icr)
+{
+  modelica_boolean _ob;
+  modelica_metatype out_ob;
+  _ob = omc_ComponentReference_crefHaveSubs(threadData, _icr);
+  out_ob = omc_mk_icon(_ob);
+  return out_ob;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_crefIsFirstArrayElt(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_boolean _outBoolean;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outBoolean has no default value.
+  { /* matchcontinue expression */
+    volatile modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_metatype _subs = NULL;
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _subs has no default value.
+      // _cr has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          
+          _cr = tmp4_1;
+          /* Pattern matching succeeded */
+          if((stringEqual(omc_Config_simCodeTarget(threadData), _OMC_LIT58)))
+          {
+            /* Pattern-matching assignment */
+            tmpMeta6 = omc_ComponentReference_crefLastSubs(threadData, _cr);
+            if (listEmpty(tmpMeta6)) goto goto_2;
+            tmpMeta7 = MMC_CAR(tmpMeta6);
+            tmpMeta8 = MMC_CDR(tmpMeta6);
+            _subs = tmpMeta6;
+          }
+          else
+          {
+            /* Pattern-matching assignment */
+            tmpMeta9 = omc_ComponentReferenceBasics_crefSubs(threadData, _cr);
+            if (listEmpty(tmpMeta9)) goto goto_2;
+            tmpMeta10 = MMC_CAR(tmpMeta9);
+            tmpMeta11 = MMC_CDR(tmpMeta9);
+            _subs = tmpMeta9;
+          }
+          tmp1 = omc_List_all(threadData, _subs, boxvar_Expression_subscriptIsFirst);
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 2) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _outBoolean = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outBoolean;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_crefIsFirstArrayElt(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_boolean _outBoolean;
+  modelica_metatype out_outBoolean;
+  _outBoolean = omc_ComponentReference_crefIsFirstArrayElt(threadData, _inComponentRef);
+  out_outBoolean = omc_mk_icon(_outBoolean);
+  return out_outBoolean;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_popCref(threadData_t *threadData, modelica_metatype _inCR)
+{
+  modelica_metatype _outCR = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCR has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCR;
+    {
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 5);
+          _cr = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _cr;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inCR;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCR = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCR;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_popPreCref(threadData_t *threadData, modelica_metatype _inCR)
+{
+  modelica_metatype _outCR = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCR has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inCR;
+    {
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (4 != omc_string_len(tmpMeta6) || strcmp(omc_string_data(_OMC_LIT54), omc_string_data(tmpMeta6)) != 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 5);
+          _cr = tmpMeta7;
+          /* Pattern matching succeeded */
+          tmpMeta1 = _cr;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _inCR;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outCR = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCR;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_isStartCref(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _b;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _b has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cr;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (6 != omc_string_len(tmpMeta6) || strcmp(omc_string_data(_OMC_LIT53), omc_string_data(tmpMeta6)) != 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _b = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _b;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_isStartCref(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _b;
+  modelica_metatype out_b;
+  _b = omc_ComponentReference_isStartCref(threadData, _cr);
+  out_b = omc_mk_icon(_b);
+  return out_b;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_isPreviousCref(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _b;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _b has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cr;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (7 != omc_string_len(tmpMeta6) || strcmp(omc_string_data(_OMC_LIT13), omc_string_data(tmpMeta6)) != 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _b = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _b;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_isPreviousCref(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _b;
+  modelica_metatype out_b;
+  _b = omc_ComponentReference_isPreviousCref(threadData, _cr);
+  out_b = omc_mk_icon(_b);
+  return out_b;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_isPreCref(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _b;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _b has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cr;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (4 != omc_string_len(tmpMeta6) || strcmp(omc_string_data(_OMC_LIT54), omc_string_data(tmpMeta6)) != 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _b = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _b;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_isPreCref(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _b;
+  modelica_metatype out_b;
+  _b = omc_ComponentReference_isPreCref(threadData, _cr);
+  out_b = omc_mk_icon(_b);
+  return out_b;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_isArrayElement(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _b;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _b has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cr;
+    {
+      modelica_metatype _comp = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _comp has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 4; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,6,2) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,6,2) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 5);
+          _comp = tmpMeta8;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _cr = _comp;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 3: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _b = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _b;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_isArrayElement(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _b;
+  modelica_metatype out_b;
+  _b = omc_ComponentReference_isArrayElement(threadData, _cr);
+  out_b = omc_mk_icon(_b);
+  return out_b;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_isRecord(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _b;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _b has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cr;
+    {
+      modelica_metatype _comp = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _comp has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 3);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta6,9,4) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmpMeta6, 2);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,3,1) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 5);
+          _comp = tmpMeta8;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _cr = _comp;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 2: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _b = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _b;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_isRecord(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _b;
+  modelica_metatype out_b;
+  _b = omc_ComponentReference_isRecord(threadData, _cr);
+  out_b = omc_mk_icon(_b);
+  return out_b;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_isInternalCref(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _b;
+  modelica_string _s = NULL;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _b has no default value.
+  // _s has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cr;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 6; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (4 != omc_string_len(tmpMeta6) || strcmp(omc_string_data(_OMC_LIT12), omc_string_data(tmpMeta6)) != 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (7 != omc_string_len(tmpMeta7) || strcmp(omc_string_data(_OMC_LIT13), omc_string_data(tmpMeta7)) != 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 2);
+          
+          _s = tmpMeta8;
+          /* Pattern matching succeeded */
+          tmp1 = omc_StringUtil_startsWith(threadData, _s, _OMC_LIT65);
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta9;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 2);
+          
+          _s = tmpMeta9;
+          /* Pattern matching succeeded */
+          tmp1 = omc_StringUtil_startsWith(threadData, _s, _OMC_LIT66);
+          goto tmp3_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 2);
+          
+          _s = tmpMeta10;
+          /* Pattern matching succeeded */
+          tmp1 = omc_StringUtil_startsWith(threadData, _s, _OMC_LIT66);
+          goto tmp3_done;
+        }
+        case 5: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _b = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _b;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_isInternalCref(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _b;
+  modelica_metatype out_b;
+  _b = omc_ComponentReference_isInternalCref(threadData, _cr);
+  out_b = omc_mk_icon(_b);
+  return out_b;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_crefIsNotIdent(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _res;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _res has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cr;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _res = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _res;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_crefIsNotIdent(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _res;
+  modelica_metatype out_res;
+  _res = omc_ComponentReference_crefIsNotIdent(threadData, _cr);
+  out_res = omc_mk_icon(_res);
+  return out_res;
+}
+
+DLLModelDirection
+modelica_boolean omc_ComponentReference_crefIsIdent(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _res;
+  modelica_boolean tmp1 = 0;
+  modelica_boolean omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _res has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _cr;
+    {
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          
+          /* Pattern matching succeeded */
+          tmp1 = 1 /* true */;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = 0 /* false */;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _res = tmp1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _res;
+  return omc_ret_;
+}
+modelica_metatype boxptr_ComponentReference_crefIsIdent(threadData_t *threadData, modelica_metatype _cr)
+{
+  modelica_boolean _res;
+  modelica_metatype out_res;
+  _res = omc_ComponentReference_crefIsIdent(threadData, _cr);
+  out_res = omc_mk_icon(_res);
+  return out_res;
+}
+
+DLLModelDirection
+modelica_string omc_ComponentReference_debugPrintComponentRefTypeStr(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_string _outString = NULL;
+  modelica_string tmp1 = 0;
+  modelica_string omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outString has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_string _s = NULL;
+      modelica_string _str = NULL;
+      modelica_string _str2 = NULL;
+      modelica_string _strrest = NULL;
+      modelica_string _str_1 = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _cr = NULL;
+      modelica_metatype _ty = NULL;
+      int tmp4;
+      // _s has no default value.
+      // _str has no default value.
+      // _str2 has no default value.
+      // _strrest has no default value.
+      // _str_1 has no default value.
+      // _subs has no default value.
+      // _cr has no default value.
+      // _ty has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 6: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = _OMC_LIT36;
+          goto tmp3_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta5;
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_string tmp8;
+          modelica_string tmp9;
+          modelica_boolean tmp10;
+          modelica_string tmp11;
+          modelica_string tmp12;
+          modelica_metatype tmpMeta13;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta5 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 4);
+          _s = tmpMeta5;
+          _ty = tmpMeta6;
+          _subs = tmpMeta7;
+          /* Pattern matching succeeded */
+          omc_string_store(&(_str_1), omc_ExpressionBasics_printListStr(threadData, _subs, boxvar_ExpressionDump_debugPrintSubscriptStr, _OMC_LIT32));
+
+          tmp10 = (modelica_boolean)(stringLength(_str_1) > ((modelica_integer) 0));
+          if(tmp10)
+          {
+            tmp8 = stringAppend(_OMC_LIT3,_str_1);
+            tmp9 = stringAppend(tmp8,_OMC_LIT7);
+            tmp11 = tmp9;
+          }
+          else
+          {
+            tmp11 = _OMC_LIT38;
+          }
+          tmp12 = stringAppend(_s,tmp11);
+          omc_string_store(&(_str), tmp12);
+
+          omc_string_store(&(_str2), omc_TypesDump_unparseType(threadData, _ty));
+          tmpMeta13 = mmc_mk_cons(_str, mmc_mk_cons(_OMC_LIT67, mmc_mk_cons(_str2, mmc_mk_cons(_OMC_LIT7, MMC_REFSTRUCTLIT(mmc_nil)))));
+          tmp1 = stringAppendList(tmpMeta13);
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta14;
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_string tmp19;
+          modelica_string tmp20;
+          modelica_boolean tmp21;
+          modelica_string tmp22;
+          modelica_string tmp23;
+          modelica_metatype tmpMeta24;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta14 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta15 = OMC_BOX_FIELD(tmp4_1, 3);
+          tmpMeta16 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta17 = OMC_BOX_FIELD(tmp4_1, 5);
+          _s = tmpMeta14;
+          _ty = tmpMeta15;
+          _subs = tmpMeta16;
+          _cr = tmpMeta17;
+          /* Pattern matching succeeded */
+          if(omc_Config_modelicaOutput(threadData))
+          {
+            omc_string_store(&(_str), omc_ComponentReferenceBasics_printComponentRef2Str(threadData, _s, _subs));
+
+            omc_string_store(&(_str2), omc_TypesDump_unparseType(threadData, _ty));
+
+            omc_string_store(&(_strrest), omc_ComponentReference_debugPrintComponentRefTypeStr(threadData, _cr));
+
+            tmpMeta18 = mmc_mk_cons(_str, mmc_mk_cons(_OMC_LIT67, mmc_mk_cons(_str2, mmc_mk_cons(_OMC_LIT69, mmc_mk_cons(_strrest, MMC_REFSTRUCTLIT(mmc_nil))))));
+            omc_string_store(&(_str), stringAppendList(tmpMeta18));
+          }
+          else
+          {
+            omc_string_store(&(_str_1), omc_ExpressionBasics_printListStr(threadData, _subs, boxvar_ExpressionDump_debugPrintSubscriptStr, _OMC_LIT32));
+
+            tmp21 = (modelica_boolean)(stringLength(_str_1) > ((modelica_integer) 0));
+            if(tmp21)
+            {
+              tmp19 = stringAppend(_OMC_LIT3,_str_1);
+              tmp20 = stringAppend(tmp19,_OMC_LIT7);
+              tmp22 = tmp20;
+            }
+            else
+            {
+              tmp22 = _OMC_LIT38;
+            }
+            tmp23 = stringAppend(_s,tmp22);
+            omc_string_store(&(_str), tmp23);
+
+            omc_string_store(&(_str2), omc_TypesDump_unparseType(threadData, _ty));
+
+            omc_string_store(&(_strrest), omc_ComponentReference_debugPrintComponentRefTypeStr(threadData, _cr));
+
+            tmpMeta24 = mmc_mk_cons(_str, mmc_mk_cons(_OMC_LIT67, mmc_mk_cons(_str2, mmc_mk_cons(_OMC_LIT68, mmc_mk_cons(_strrest, MMC_REFSTRUCTLIT(mmc_nil))))));
+            omc_string_store(&(_str), stringAppendList(tmpMeta24));
+          }
+          tmp1 = _str;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  omc_string_store(&(_outString), tmp1);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outString;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_string omc_ComponentReference_printComponentRefStrFixDollarDer(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_string _outString = NULL;
+  modelica_string tmp1 = 0;
+  modelica_string omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outString has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _cr has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_string tmp9;
+          modelica_string tmp10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          if (4 != omc_string_len(tmpMeta6) || strcmp(omc_string_data(_OMC_LIT12), omc_string_data(tmpMeta6)) != 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta7)) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 5);
+          _cr = tmpMeta8;
+          /* Pattern matching succeeded */
+          tmp9 = stringAppend(_OMC_LIT8,omc_ComponentReferenceBasics_printComponentRefStr(threadData, _cr));
+          tmp10 = stringAppend(tmp9,_OMC_LIT9);
+          tmp1 = tmp10;
+          goto tmp3_done;
+        }
+        case 1: {
+          
+          /* Pattern matching succeeded */
+          tmp1 = omc_ComponentReferenceBasics_printComponentRefStr(threadData, _inComponentRef);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  omc_string_store(&(_outString), tmp1);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outString;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_string omc_ComponentReference_printComponentRefOptStr(threadData_t *threadData, modelica_metatype _inComponentRefOpt)
+{
+  modelica_string _outString = NULL;
+  modelica_string tmp1 = 0;
+  modelica_string omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outString has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRefOpt;
+    {
+      modelica_string _str = NULL;
+      modelica_metatype _cref = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _str has no default value.
+      // _cref has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          if (!optionNone(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmp1 = _OMC_LIT70;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta6;
+          modelica_string tmp7;
+          modelica_string tmp8;
+          if (optionNone(tmp4_1)) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 1);
+          _cref = tmpMeta6;
+          /* Pattern matching succeeded */
+          omc_string_store(&(_str), omc_ComponentReferenceBasics_printComponentRefStr(threadData, _cref));
+          tmp7 = stringAppend(_OMC_LIT71,_str);
+          tmp8 = stringAppend(tmp7,_OMC_LIT9);
+          tmp1 = tmp8;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  omc_string_store(&(_outString), tmp1);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outString;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_string omc_ComponentReference_crefModelicaStr(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_string _outString = NULL;
+  modelica_string omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outString has no default value.
+  omc_string_store(&(_outString), stringDelimitList(omc_ComponentReference_toStringList(threadData, _inComponentRef), _OMC_LIT36));
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outString;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_string omc_ComponentReference_crefListStr(threadData_t *threadData, modelica_metatype _crList)
+{
+  modelica_string _outString = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_string tmp2;
+  modelica_string tmp3;
+  modelica_metatype tmpMeta4;
+  modelica_string omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  _outString = _OMC_LIT38;
+  {
+    modelica_metatype _cr;
+    for (tmpMeta1 = _crList; !listEmpty(tmpMeta1); tmpMeta1=MMC_CDR(tmpMeta1))
+    {
+      _cr = MMC_CAR(tmpMeta1);
+      tmp2 = stringAppend(_outString,omc_ComponentReference_crefStr(threadData, _cr));
+      tmp3 = stringAppend(tmp2,_OMC_LIT21);
+      omc_string_store(&(_outString), tmp3);
+    }
+  }
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outString;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_string omc_ComponentReference_crefStr(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_string _outString = NULL;
+  modelica_string omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outString has no default value.
+  omc_string_store(&(_outString), stringDelimitList(omc_ComponentReference_toStringList(threadData, _inComponentRef), (omc_Flags_getConfigBool(threadData, _OMC_LIT78)?_OMC_LIT37:_OMC_LIT11)));
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outString;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_toExpCrefSubs(threadData_t *threadData, modelica_metatype _absynSubs)
+{
+  modelica_metatype _daeSubs = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _daeSubs has no default value.
+  {
+    modelica_metatype __omcQ_24tmpVar7;
+    modelica_metatype* tmp2;
+    modelica_metatype tmpMeta3;
+    modelica_metatype tmpMeta4;
+    modelica_metatype __omcQ_24tmpVar6;
+    modelica_integer tmp10;
+    modelica_metatype _sub_loopVar = 0;
+    modelica_metatype _sub;
+    _sub_loopVar = _absynSubs;
+    tmpMeta3 = MMC_REFSTRUCTLIT(mmc_nil);
+    __omcQ_24tmpVar7 = tmpMeta3; /* defaultValue */
+    tmp2 = &__omcQ_24tmpVar7;
+    while(1) {
+      tmp10 = 1;
+      if (!listEmpty(_sub_loopVar)) {
+        _sub = MMC_CAR(_sub_loopVar);
+        _sub_loopVar = MMC_CDR(_sub_loopVar);
+        tmp10--;
+      }
+      if (tmp10 == 0) {
+        { /* match expression */
+          modelica_metatype tmp7_1;
+          tmp7_1 = _sub;
+          {
+            volatile mmc_switch_type tmp7;
+            int tmp8;
+            tmp7 = 0;
+            for (; tmp7 < 2; tmp7++) {
+              switch (MMC_SWITCH_CAST(tmp7)) {
+              case 0: {
+                modelica_metatype tmpMeta9;
+                if (mmc__uniontype__metarecord__typedef__equal(tmp7_1,1,1) == 0) goto tmp6_end;
+                
+                /* Pattern matching succeeded */
+                tmpMeta9 = omc_mk_box2(5, &DAE_Subscript_INDEX__desc, omc_Expression_fromAbsynExp(threadData, (OMC_BOX_FIELD(_sub, 2))));
+                tmpMeta4 = tmpMeta9;
+                goto tmp6_done;
+              }
+              case 1: {
+                if (mmc__uniontype__metarecord__typedef__equal(tmp7_1,0,0) == 0) goto tmp6_end;
+                /* Pattern matching succeeded */
+                tmpMeta4 = _OMC_LIT26;
+                goto tmp6_done;
+              }
+              }
+              goto tmp6_end;
+              tmp6_end: ;
+            }
+            goto goto_5;
+            goto_5:;
+            OMC_THROW_INTERNAL();
+            goto tmp6_done;
+            tmp6_done:;
+          }
+        }__omcQ_24tmpVar6 = tmpMeta4;
+        *tmp2 = mmc_mk_cons(__omcQ_24tmpVar6,0);
+        tmp2 = &MMC_CDR(*tmp2);
+      } else if (tmp10 == 1) {
+        break;
+      } else {
+        OMC_THROW_INTERNAL();
+      }
+    }
+    *tmp2 = mmc_mk_nil();
+    tmpMeta1 = __omcQ_24tmpVar7;
+  }
+  _daeSubs = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _daeSubs;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_toExpCref(threadData_t *threadData, modelica_metatype _absynCref)
+{
+  modelica_metatype _daeCref = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _daeCref has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _absynCref;
+    {
+      int tmp4;
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 5: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, (OMC_BOX_FIELD(_absynCref, 2)), _OMC_LIT1, omc_ComponentReference_toExpCrefSubs(threadData, (OMC_BOX_FIELD(_absynCref, 3))));
+          goto tmp3_done;
+        }
+        case 4: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, (OMC_BOX_FIELD(_absynCref, 2)), _OMC_LIT1, omc_ComponentReference_toExpCrefSubs(threadData, (OMC_BOX_FIELD(_absynCref, 3))), omc_ComponentReference_toExpCref(threadData, (OMC_BOX_FIELD(_absynCref, 4))));
+          goto tmp3_done;
+        }
+        case 3: {
+          
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _absynCref = (OMC_BOX_FIELD(_absynCref, 2));
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 6: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT79;
+          goto tmp3_done;
+        }
+        case 7: {
+          
+          /* Pattern matching succeeded */
+          tmpMeta1 = _OMC_LIT79;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _daeCref = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _daeCref;
+  return omc_ret_;
+}
+
+PROTECTED_FUNCTION_STATIC modelica_metatype omc_ComponentReference_unelabSubscripts(threadData_t *threadData, modelica_metatype _inSubscriptLst)
+{
+  modelica_metatype _outAbsynSubscriptLst = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outAbsynSubscriptLst has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inSubscriptLst;
+    {
+      modelica_metatype _xs_1 = NULL;
+      modelica_metatype _xs = NULL;
+      modelica_metatype _e_1 = NULL;
+      modelica_metatype _e = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _xs_1 has no default value.
+      // _xs has no default value.
+      // _e_1 has no default value.
+      // _e has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 5; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          if (!listEmpty(tmp4_1)) goto tmp3_end;
+          /* Pattern matching succeeded */
+          tmpMeta6 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = tmpMeta6;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta7 = MMC_CAR(tmp4_1);
+          tmpMeta8 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta7,0,0) == 0) goto tmp3_end;
+          _xs = tmpMeta8;
+          /* Pattern matching succeeded */
+          _xs_1 = omc_ComponentReference_unelabSubscripts(threadData, _xs);
+          tmpMeta9 = mmc_mk_cons(_OMC_LIT80, _xs_1);
+          tmpMeta1 = tmpMeta9;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          modelica_metatype tmpMeta13;
+          modelica_metatype tmpMeta14;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta10 = MMC_CAR(tmp4_1);
+          tmpMeta11 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta10,1,1) == 0) goto tmp3_end;
+          tmpMeta12 = OMC_BOX_FIELD(tmpMeta10, 2);
+          _e = tmpMeta12;
+          _xs = tmpMeta11;
+          /* Pattern matching succeeded */
+          _xs_1 = omc_ComponentReference_unelabSubscripts(threadData, _xs);
+
+          _e_1 = omc_Expression_unelabExp(threadData, _e);
+          tmpMeta14 = omc_mk_box2(4, &Absyn_Subscript_SUBSCRIPT__desc, _e_1);
+          tmpMeta13 = mmc_mk_cons(tmpMeta14, _xs_1);
+          tmpMeta1 = tmpMeta13;
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta15;
+          modelica_metatype tmpMeta16;
+          modelica_metatype tmpMeta17;
+          modelica_metatype tmpMeta18;
+          modelica_metatype tmpMeta19;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta15 = MMC_CAR(tmp4_1);
+          tmpMeta16 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta15,2,1) == 0) goto tmp3_end;
+          tmpMeta17 = OMC_BOX_FIELD(tmpMeta15, 2);
+          _e = tmpMeta17;
+          _xs = tmpMeta16;
+          /* Pattern matching succeeded */
+          _xs_1 = omc_ComponentReference_unelabSubscripts(threadData, _xs);
+
+          _e_1 = omc_Expression_unelabExp(threadData, _e);
+          tmpMeta19 = omc_mk_box2(4, &Absyn_Subscript_SUBSCRIPT__desc, _e_1);
+          tmpMeta18 = mmc_mk_cons(tmpMeta19, _xs_1);
+          tmpMeta1 = tmpMeta18;
+          goto tmp3_done;
+        }
+        case 4: {
+          modelica_metatype tmpMeta20;
+          modelica_metatype tmpMeta21;
+          modelica_metatype tmpMeta22;
+          modelica_metatype tmpMeta23;
+          modelica_metatype tmpMeta24;
+          if (listEmpty(tmp4_1)) goto tmp3_end;
+          tmpMeta20 = MMC_CAR(tmp4_1);
+          tmpMeta21 = MMC_CDR(tmp4_1);
+          if (mmc__uniontype__metarecord__typedef__equal(tmpMeta20,3,1) == 0) goto tmp3_end;
+          tmpMeta22 = OMC_BOX_FIELD(tmpMeta20, 2);
+          _e = tmpMeta22;
+          _xs = tmpMeta21;
+          /* Pattern matching succeeded */
+          _xs_1 = omc_ComponentReference_unelabSubscripts(threadData, _xs);
+
+          _e_1 = omc_Expression_unelabExp(threadData, _e);
+          tmpMeta24 = omc_mk_box2(4, &Absyn_Subscript_SUBSCRIPT__desc, _e_1);
+          tmpMeta23 = mmc_mk_cons(tmpMeta24, _xs_1);
+          tmpMeta1 = tmpMeta23;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outAbsynSubscriptLst = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outAbsynSubscriptLst;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_unelabCref(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  { /* matchcontinue expression */
+    volatile modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_metatype _subs_1 = NULL;
+      modelica_string _id = NULL;
+      modelica_metatype _subs = NULL;
+      modelica_metatype _cr_1 = NULL;
+      modelica_metatype _cr = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _subs_1 has no default value.
+      // _id has no default value.
+      // _subs has no default value.
+      // _cr_1 has no default value.
+      // _cr has no default value.
+      tmp4 = 0;
+      OMC_TRY_INTERNAL(mmc_jumper)
+      tmp3_top:
+      threadData->mmc_jumper = &new_mmc_jumper;
+      for (; tmp4 < 3; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 4);
+          _id = tmpMeta6;
+          _subs = tmpMeta7;
+          tmp4 += 1; /* Pattern matching succeeded; we may skip some cases if we fail */
+          _subs_1 = omc_ComponentReference_unelabSubscripts(threadData, _subs);
+          tmpMeta8 = omc_mk_box3(5, &Absyn_ComponentRef_CREF__IDENT__desc, _id, _subs_1);
+          tmpMeta1 = tmpMeta8;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 4);
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 5);
+          _id = tmpMeta9;
+          _subs = tmpMeta10;
+          _cr = tmpMeta11;
+          /* Pattern matching succeeded */
+          _cr_1 = omc_ComponentReference_unelabCref(threadData, _cr);
+
+          _subs_1 = omc_ComponentReference_unelabSubscripts(threadData, _subs);
+          tmpMeta12 = omc_mk_box4(4, &Absyn_ComponentRef_CREF__QUAL__desc, _id, _subs_1, _cr_1);
+          tmpMeta1 = tmpMeta12;
+          goto tmp3_done;
+        }
+        case 2: {
+          modelica_boolean tmp13;
+          modelica_string tmp14;
+          modelica_string tmp15;
+          
+          /* Pattern matching succeeded */
+          /* Pattern-matching assignment */
+          tmp13 = omc_Flags_isSet(threadData, _OMC_LIT29);
+          if (1 /* true */ != tmp13) goto goto_2;
+
+          tmp14 = stringAppend(_OMC_LIT81,omc_ComponentReferenceBasics_printComponentRefStr(threadData, _inComponentRef));
+          tmp15 = stringAppend(tmp14,_OMC_LIT21);
+          fputs(omc_string_data(tmp15),stdout);
+          goto goto_2;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      tmp3_done:
+      (void)tmp4;
+      OMC_RESTORE_INTERNAL(mmc_jumper);
+      goto tmp3_done2;
+      goto_2:;
+      OMC_CATCH_INTERNAL(mmc_jumper);
+      if (++tmp4 < 3) {
+        goto tmp3_top;
+      }
+      OMC_THROW_INTERNAL();
+      tmp3_done2:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_creffromVar(threadData_t *threadData, modelica_metatype _inVar)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inVar;
+    {
+      modelica_string _name = NULL;
+      modelica_metatype _ty = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _name has no default value.
+      // _ty has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 1; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 4);
+          
+          _name = tmpMeta6;
+          _ty = tmpMeta7;
+          /* Pattern matching succeeded */
+          tmpMeta8 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _name, _ty, tmpMeta8);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_pathToCref(threadData_t *threadData, modelica_metatype _inPath)
+{
+  modelica_metatype _outComponentRef = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outComponentRef has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inPath;
+    {
+      modelica_string _i = NULL;
+      modelica_metatype _c = NULL;
+      modelica_metatype _p = NULL;
+      int tmp4;
+      // _i has no default value.
+      // _c has no default value.
+      // _p has no default value.
+      {
+        switch (MMC_SWITCH_CAST(valueConstructor(tmp4_1))) {
+        case 4: {
+          modelica_metatype tmpMeta5;
+          modelica_metatype tmpMeta6;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,1) == 0) goto tmp3_end;
+          tmpMeta5 = OMC_BOX_FIELD(tmp4_1, 2);
+          _i = tmpMeta5;
+          /* Pattern matching succeeded */
+          tmpMeta6 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefIdent(threadData, _i, _OMC_LIT1, tmpMeta6);
+          goto tmp3_done;
+        }
+        case 5: {
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,2,1) == 0) goto tmp3_end;
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 2);
+          _p = tmpMeta7;
+          /* Pattern matching succeeded */
+          /* Tail recursive call */
+          _inPath = _p;
+          goto _tailrecursive;
+          /* TODO: Make sure any eventual dead code below is never generated */
+          goto tmp3_done;
+        }
+        case 3: {
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,2) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 3);
+          _i = tmpMeta8;
+          _p = tmpMeta9;
+          /* Pattern matching succeeded */
+          _c = omc_ComponentReference_pathToCref(threadData, _p);
+          tmpMeta10 = MMC_REFSTRUCTLIT(mmc_nil);
+          tmpMeta1 = omc_ComponentReferenceBasics_makeCrefQual(threadData, _i, _OMC_LIT1, tmpMeta10, _c);
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outComponentRef = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outComponentRef;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefToPathIgnoreSubs(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_metatype _outPath = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outPath has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_string _i = NULL;
+      modelica_metatype _p = NULL;
+      modelica_metatype _c = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _i has no default value.
+      // _p has no default value.
+      // _c has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          
+          _i = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta7 = omc_mk_box2(4, &Absyn_Path_IDENT__desc, _i);
+          tmpMeta1 = tmpMeta7;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta8;
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta8 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 5);
+          _i = tmpMeta8;
+          _c = tmpMeta9;
+          /* Pattern matching succeeded */
+          _p = omc_ComponentReference_crefToPathIgnoreSubs(threadData, _c);
+          tmpMeta10 = omc_mk_box3(3, &Absyn_Path_QUALIFIED__desc, _i, _p);
+          tmpMeta1 = tmpMeta10;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outPath = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outPath;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_crefToPath(threadData_t *threadData, modelica_metatype _inComponentRef)
+{
+  modelica_metatype _outPath = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outPath has no default value.
+  { /* match expression */
+    modelica_metatype tmp4_1;
+    tmp4_1 = _inComponentRef;
+    {
+      modelica_string _i = NULL;
+      modelica_metatype _p = NULL;
+      modelica_metatype _c = NULL;
+      volatile mmc_switch_type tmp4;
+      int tmp5;
+      // _i has no default value.
+      // _p has no default value.
+      // _c has no default value.
+      tmp4 = 0;
+      for (; tmp4 < 2; tmp4++) {
+        switch (MMC_SWITCH_CAST(tmp4)) {
+        case 0: {
+          modelica_metatype tmpMeta6;
+          modelica_metatype tmpMeta7;
+          modelica_metatype tmpMeta8;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,1,3) == 0) goto tmp3_end;
+          tmpMeta6 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta7 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta7)) goto tmp3_end;
+          _i = tmpMeta6;
+          /* Pattern matching succeeded */
+          tmpMeta8 = omc_mk_box2(4, &Absyn_Path_IDENT__desc, _i);
+          tmpMeta1 = tmpMeta8;
+          goto tmp3_done;
+        }
+        case 1: {
+          modelica_metatype tmpMeta9;
+          modelica_metatype tmpMeta10;
+          modelica_metatype tmpMeta11;
+          modelica_metatype tmpMeta12;
+          if (mmc__uniontype__metarecord__typedef__equal(tmp4_1,0,4) == 0) goto tmp3_end;
+          tmpMeta9 = OMC_BOX_FIELD(tmp4_1, 2);
+          tmpMeta10 = OMC_BOX_FIELD(tmp4_1, 4);
+          if (!listEmpty(tmpMeta10)) goto tmp3_end;
+          tmpMeta11 = OMC_BOX_FIELD(tmp4_1, 5);
+          _i = tmpMeta9;
+          _c = tmpMeta11;
+          /* Pattern matching succeeded */
+          _p = omc_ComponentReference_crefToPath(threadData, _c);
+          tmpMeta12 = omc_mk_box3(3, &Absyn_Path_QUALIFIED__desc, _i, _p);
+          tmpMeta1 = tmpMeta12;
+          goto tmp3_done;
+        }
+        }
+        goto tmp3_end;
+        tmp3_end: ;
+      }
+      goto goto_2;
+      goto_2:;
+      OMC_THROW_INTERNAL();
+      goto tmp3_done;
+      tmp3_done:;
+    }
+  }
+  _outPath = tmpMeta1;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outPath;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_makeUntypedCrefIdent(threadData_t *threadData, modelica_string _ident)
+{
+  modelica_metatype _outCrefIdent = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype tmpMeta2;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCrefIdent has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  tmpMeta2 = omc_mk_box4(4, &DAE_ComponentRef_CREF__IDENT__desc, _ident, _OMC_LIT1, tmpMeta1);
+  _outCrefIdent = tmpMeta2;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCrefIdent;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_makeDummyCref(threadData_t *threadData)
+{
+  modelica_metatype _outCrefIdent = NULL;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _outCrefIdent has no default value.
+  _outCrefIdent = _OMC_LIT83;
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _outCrefIdent;
+  return omc_ret_;
+}
+
+DLLModelDirection
+modelica_metatype omc_ComponentReference_createEmptyCrefMemory(threadData_t *threadData)
+{
+  modelica_metatype _crefMemory = NULL;
+  modelica_metatype tmpMeta1;
+  modelica_metatype omc_ret_;
+  OMC_SO();
+  _tailrecursive: OMC_LABEL_UNUSED
+  // _crefMemory has no default value.
+  tmpMeta1 = MMC_REFSTRUCTLIT(mmc_nil);
+  _crefMemory = arrayCreate(((modelica_integer) 3), tmpMeta1);
+  _return: OMC_LABEL_UNUSED
+  omc_ret_ = _crefMemory;
+  return omc_ret_;
+}
+

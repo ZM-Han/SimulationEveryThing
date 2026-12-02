@@ -1,0 +1,376 @@
+#ifndef NFApi__H
+#define NFApi__H
+#include "meta/meta_modelica.h"
+#include "util/modelica.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <errno.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+extern struct record_description Absyn_Annotation_ANNOTATION__desc;
+
+extern struct record_description Absyn_ConstrainClass_CONSTRAINCLASS__desc;
+
+extern struct record_description Absyn_EqMod_NOMOD__desc;
+
+extern struct record_description Absyn_Modification_CLASSMOD__desc;
+
+extern struct record_description Absyn_Path_IDENT__desc;
+
+extern struct record_description Flags_ConfigFlag_CONFIG__FLAG__desc;
+
+extern struct record_description Flags_DebugFlag_DEBUG__FLAG__desc;
+
+extern struct record_description Flags_FlagData_STRING__LIST__FLAG__desc;
+
+extern struct record_description Flags_FlagVisibility_EXTERNAL__desc;
+
+extern struct record_description Flags_ValidOptions_STRING__DESC__OPTION__desc;
+
+extern struct record_description NFApi_MoveEnv_MOVE__ENV__desc;
+
+extern struct record_description NFAttributes_ATTRIBUTES__desc;
+
+extern struct record_description NFCeval_EvalTarget_EVAL__TARGET__desc;
+
+extern struct record_description NFInst_InstSettings_SETTINGS__desc;
+
+extern struct record_description NFInstNode_InstNode_EMPTY__NODE__desc;
+
+extern struct record_description NFModifier_Modifier_NOMOD__desc;
+
+extern struct record_description NFModifier_ModifierScope_CLASS__desc;
+
+extern struct record_description NFPrefixes_Replaceable_NOT__REPLACEABLE__desc;
+
+extern struct record_description NFSections_EMPTY__desc;
+
+extern struct record_description SCode_Each_NOT__EACH__desc;
+
+extern struct record_description SCode_Final_NOT__FINAL__desc;
+
+extern struct record_description SourceInfo_SOURCEINFO__desc;
+
+extern struct record_description Values_Value_BOOL__desc;
+
+extern struct record_description Values_Value_INTEGER__desc;
+
+extern struct record_description Values_Value_STRING__desc;
+
+
+DLLModelDirection
+modelica_boolean omc_NFApi_translateResidualsDAE(threadData_t *threadData, modelica_metatype _path, modelica_string _fileNamePrefix);
+DLLModelDirection
+modelica_metatype boxptr_NFApi_translateResidualsDAE(threadData_t *threadData, modelica_metatype _path, modelica_metatype _fileNamePrefix);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_translateResidualsDAE,2,0) {(void*) boxptr_NFApi_translateResidualsDAE,0}};
+#define boxvar_NFApi_translateResidualsDAE MMC_REFSTRUCTLIT(boxvar_lit_NFApi_translateResidualsDAE)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedCref(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fcref, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedCref omc_NFApi_updateMovedCref
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedCref,2,0) {(void*) boxptr_NFApi_updateMovedCref,0}};
+#define boxvar_NFApi_updateMovedCref MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedCref)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedExp__traverser(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype __omcQ_24in_5Fenv, modelica_metatype *out_env);
+#define boxptr_NFApi_updateMovedExp__traverser omc_NFApi_updateMovedExp__traverser
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedExp__traverser,2,0) {(void*) boxptr_NFApi_updateMovedExp__traverser,0}};
+#define boxvar_NFApi_updateMovedExp__traverser MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedExp__traverser)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedExp(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedExp omc_NFApi_updateMovedExp
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedExp,2,0) {(void*) boxptr_NFApi_updateMovedExp,0}};
+#define boxvar_NFApi_updateMovedExp MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedExp)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedSubscript(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fsub, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedSubscript omc_NFApi_updateMovedSubscript
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedSubscript,2,0) {(void*) boxptr_NFApi_updateMovedSubscript,0}};
+#define boxvar_NFApi_updateMovedSubscript MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedSubscript)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedAnnotation(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fann, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedAnnotation omc_NFApi_updateMovedAnnotation
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedAnnotation,2,0) {(void*) boxptr_NFApi_updateMovedAnnotation,0}};
+#define boxvar_NFApi_updateMovedAnnotation MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedAnnotation)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedAnnotationOpt(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fann, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedAnnotationOpt omc_NFApi_updateMovedAnnotationOpt
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedAnnotationOpt,2,0) {(void*) boxptr_NFApi_updateMovedAnnotationOpt,0}};
+#define boxvar_NFApi_updateMovedAnnotationOpt MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedAnnotationOpt)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedComment(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fcmt, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedComment omc_NFApi_updateMovedComment
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedComment,2,0) {(void*) boxptr_NFApi_updateMovedComment,0}};
+#define boxvar_NFApi_updateMovedComment MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedComment)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedCommentOpt(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fcmt, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedCommentOpt omc_NFApi_updateMovedCommentOpt
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedCommentOpt,2,0) {(void*) boxptr_NFApi_updateMovedCommentOpt,0}};
+#define boxvar_NFApi_updateMovedCommentOpt MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedCommentOpt)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedPath(threadData_t *threadData, modelica_metatype _path, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedPath omc_NFApi_updateMovedPath
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedPath,2,0) {(void*) boxptr_NFApi_updateMovedPath,0}};
+#define boxvar_NFApi_updateMovedPath MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedPath)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedTypeSpec(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fty, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedTypeSpec omc_NFApi_updateMovedTypeSpec
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedTypeSpec,2,0) {(void*) boxptr_NFApi_updateMovedTypeSpec,0}};
+#define boxvar_NFApi_updateMovedTypeSpec MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedTypeSpec)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedAlgorithmItems(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fitems, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedAlgorithmItems omc_NFApi_updateMovedAlgorithmItems
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedAlgorithmItems,2,0) {(void*) boxptr_NFApi_updateMovedAlgorithmItems,0}};
+#define boxvar_NFApi_updateMovedAlgorithmItems MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedAlgorithmItems)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedEquationItems(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fitems, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedEquationItems omc_NFApi_updateMovedEquationItems
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedEquationItems,2,0) {(void*) boxptr_NFApi_updateMovedEquationItems,0}};
+#define boxvar_NFApi_updateMovedEquationItems MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedEquationItems)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedComponent(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fcomponent, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedComponent omc_NFApi_updateMovedComponent
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedComponent,2,0) {(void*) boxptr_NFApi_updateMovedComponent,0}};
+#define boxvar_NFApi_updateMovedComponent MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedComponent)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedComponentItem(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fitem, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedComponentItem omc_NFApi_updateMovedComponentItem
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedComponentItem,2,0) {(void*) boxptr_NFApi_updateMovedComponentItem,0}};
+#define boxvar_NFApi_updateMovedComponentItem MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedComponentItem)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedModification(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fmod, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedModification omc_NFApi_updateMovedModification
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedModification,2,0) {(void*) boxptr_NFApi_updateMovedModification,0}};
+#define boxvar_NFApi_updateMovedModification MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedModification)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedElementArg(threadData_t *threadData, modelica_metatype __omcQ_24in_5Farg, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedElementArg omc_NFApi_updateMovedElementArg
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedElementArg,2,0) {(void*) boxptr_NFApi_updateMovedElementArg,0}};
+#define boxvar_NFApi_updateMovedElementArg MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedElementArg)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedElementAttributes(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fattr, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedElementAttributes omc_NFApi_updateMovedElementAttributes
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedElementAttributes,2,0) {(void*) boxptr_NFApi_updateMovedElementAttributes,0}};
+#define boxvar_NFApi_updateMovedElementAttributes MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedElementAttributes)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedElementSpec(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fspec, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedElementSpec omc_NFApi_updateMovedElementSpec
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedElementSpec,2,0) {(void*) boxptr_NFApi_updateMovedElementSpec,0}};
+#define boxvar_NFApi_updateMovedElementSpec MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedElementSpec)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedConstrainClass(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fcc, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedConstrainClass omc_NFApi_updateMovedConstrainClass
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedConstrainClass,2,0) {(void*) boxptr_NFApi_updateMovedConstrainClass,0}};
+#define boxvar_NFApi_updateMovedConstrainClass MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedConstrainClass)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedElement(threadData_t *threadData, modelica_metatype __omcQ_24in_5Felement, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedElement omc_NFApi_updateMovedElement
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedElement,2,0) {(void*) boxptr_NFApi_updateMovedElement,0}};
+#define boxvar_NFApi_updateMovedElement MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedElement)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedElementItem(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fitem, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedElementItem omc_NFApi_updateMovedElementItem
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedElementItem,2,0) {(void*) boxptr_NFApi_updateMovedElementItem,0}};
+#define boxvar_NFApi_updateMovedElementItem MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedElementItem)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedClassPart(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fpart, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedClassPart omc_NFApi_updateMovedClassPart
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedClassPart,2,0) {(void*) boxptr_NFApi_updateMovedClassPart,0}};
+#define boxvar_NFApi_updateMovedClassPart MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedClassPart)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedClassDef(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fcdef, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedClassDef omc_NFApi_updateMovedClassDef
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedClassDef,2,0) {(void*) boxptr_NFApi_updateMovedClassDef,0}};
+#define boxvar_NFApi_updateMovedClassDef MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedClassDef)
+
+
+DLLModelDirection
+modelica_boolean omc_NFApi_classHasScope(threadData_t *threadData, modelica_metatype _cls);
+DLLModelDirection
+modelica_metatype boxptr_NFApi_classHasScope(threadData_t *threadData, modelica_metatype _cls);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_classHasScope,2,0) {(void*) boxptr_NFApi_classHasScope,0}};
+#define boxvar_NFApi_classHasScope MMC_REFSTRUCTLIT(boxvar_lit_NFApi_classHasScope)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedClass(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fcls, modelica_metatype _env);
+#define boxptr_NFApi_updateMovedClass omc_NFApi_updateMovedClass
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedClass,2,0) {(void*) boxptr_NFApi_updateMovedClass,0}};
+#define boxvar_NFApi_updateMovedClass MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedClass)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_updateMovedClassPaths(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fcls, modelica_metatype _clsPath, modelica_metatype _destination);
+#define boxptr_NFApi_updateMovedClassPaths omc_NFApi_updateMovedClassPaths
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_updateMovedClassPaths,2,0) {(void*) boxptr_NFApi_updateMovedClassPaths,0}};
+#define boxvar_NFApi_updateMovedClassPaths MMC_REFSTRUCTLIT(boxvar_lit_NFApi_updateMovedClassPaths)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_scodeFor(threadData_t *threadData, modelica_metatype _absynProgram);
+#define boxptr_NFApi_scodeFor omc_NFApi_scodeFor
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_scodeFor,2,0) {(void*) boxptr_NFApi_scodeFor,0}};
+#define boxvar_NFApi_scodeFor MMC_REFSTRUCTLIT(boxvar_lit_NFApi_scodeFor)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_modifierToJSON(threadData_t *threadData, modelica_string _modifier, modelica_boolean _prettyPrint);
+DLLModelDirection
+modelica_metatype boxptr_NFApi_modifierToJSON(threadData_t *threadData, modelica_metatype _modifier, modelica_metatype _prettyPrint);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_modifierToJSON,2,0) {(void*) boxptr_NFApi_modifierToJSON,0}};
+#define boxvar_NFApi_modifierToJSON MMC_REFSTRUCTLIT(boxvar_lit_NFApi_modifierToJSON)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_releaseModelInstanceReference(threadData_t *threadData, modelica_integer _handle);
+DLLModelDirection
+modelica_metatype boxptr_NFApi_releaseModelInstanceReference(threadData_t *threadData, modelica_metatype _handle);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_releaseModelInstanceReference,2,0) {(void*) boxptr_NFApi_releaseModelInstanceReference,0}};
+#define boxvar_NFApi_releaseModelInstanceReference MMC_REFSTRUCTLIT(boxvar_lit_NFApi_releaseModelInstanceReference)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_getModelInstanceAnnotationReference(threadData_t *threadData, modelica_metatype _classPath, modelica_metatype _filter);
+#define boxptr_NFApi_getModelInstanceAnnotationReference omc_NFApi_getModelInstanceAnnotationReference
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_getModelInstanceAnnotationReference,2,0) {(void*) boxptr_NFApi_getModelInstanceAnnotationReference,0}};
+#define boxvar_NFApi_getModelInstanceAnnotationReference MMC_REFSTRUCTLIT(boxvar_lit_NFApi_getModelInstanceAnnotationReference)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_getModelInstanceAnnotation(threadData_t *threadData, modelica_metatype _classPath, modelica_metatype _filter, modelica_boolean _prettyPrint);
+DLLModelDirection
+modelica_metatype boxptr_NFApi_getModelInstanceAnnotation(threadData_t *threadData, modelica_metatype _classPath, modelica_metatype _filter, modelica_metatype _prettyPrint);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_getModelInstanceAnnotation,2,0) {(void*) boxptr_NFApi_getModelInstanceAnnotation,0}};
+#define boxvar_NFApi_getModelInstanceAnnotation MMC_REFSTRUCTLIT(boxvar_lit_NFApi_getModelInstanceAnnotation)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_getModelInstanceIconReference(threadData_t *threadData, modelica_metatype _classPath);
+#define boxptr_NFApi_getModelInstanceIconReference omc_NFApi_getModelInstanceIconReference
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_getModelInstanceIconReference,2,0) {(void*) boxptr_NFApi_getModelInstanceIconReference,0}};
+#define boxvar_NFApi_getModelInstanceIconReference MMC_REFSTRUCTLIT(boxvar_lit_NFApi_getModelInstanceIconReference)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_getModelInstanceReference(threadData_t *threadData, modelica_metatype _classPath, modelica_metatype _contextPath, modelica_string _modifier);
+#define boxptr_NFApi_getModelInstanceReference omc_NFApi_getModelInstanceReference
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_getModelInstanceReference,2,0) {(void*) boxptr_NFApi_getModelInstanceReference,0}};
+#define boxvar_NFApi_getModelInstanceReference MMC_REFSTRUCTLIT(boxvar_lit_NFApi_getModelInstanceReference)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_getModelInstance(threadData_t *threadData, modelica_metatype _classPath, modelica_metatype _contextPath, modelica_string _modifier, modelica_boolean _prettyPrint);
+DLLModelDirection
+modelica_metatype boxptr_NFApi_getModelInstance(threadData_t *threadData, modelica_metatype _classPath, modelica_metatype _contextPath, modelica_metatype _modifier, modelica_metatype _prettyPrint);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_getModelInstance,2,0) {(void*) boxptr_NFApi_getModelInstance,0}};
+#define boxvar_NFApi_getModelInstance MMC_REFSTRUCTLIT(boxvar_lit_NFApi_getModelInstance)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_getNthInheritedClass(threadData_t *threadData, modelica_metatype _classPath, modelica_integer _index, modelica_metatype _program);
+DLLModelDirection
+modelica_metatype boxptr_NFApi_getNthInheritedClass(threadData_t *threadData, modelica_metatype _classPath, modelica_metatype _index, modelica_metatype _program);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_getNthInheritedClass,2,0) {(void*) boxptr_NFApi_getNthInheritedClass,0}};
+#define boxvar_NFApi_getNthInheritedClass MMC_REFSTRUCTLIT(boxvar_lit_NFApi_getNthInheritedClass)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_getInheritedClasses(threadData_t *threadData, modelica_metatype _classPath, modelica_metatype _program);
+#define boxptr_NFApi_getInheritedClasses omc_NFApi_getInheritedClasses
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_getInheritedClasses,2,0) {(void*) boxptr_NFApi_getInheritedClasses,0}};
+#define boxvar_NFApi_getInheritedClasses MMC_REFSTRUCTLIT(boxvar_lit_NFApi_getInheritedClasses)
+
+
+#define boxptr_NFApi_frontEndLookup__dispatch omc_NFApi_frontEndLookup__dispatch
+
+
+#define boxptr_NFApi_frontEndLookup omc_NFApi_frontEndLookup
+
+
+#define boxptr_NFApi_frontEndFront__dispatch omc_NFApi_frontEndFront__dispatch
+
+
+#define boxptr_NFApi_frontEndFront omc_NFApi_frontEndFront
+
+
+DLLModelDirection
+void omc_NFApi_clearCache(threadData_t *threadData);
+#define boxptr_NFApi_clearCache omc_NFApi_clearCache
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_clearCache,2,0) {(void*) boxptr_NFApi_clearCache,0}};
+#define boxvar_NFApi_clearCache MMC_REFSTRUCTLIT(boxvar_lit_NFApi_clearCache)
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_mkFullyQual(threadData_t *threadData, modelica_metatype _absynProgram, modelica_metatype _classPath, modelica_metatype _pathToQualify, modelica_boolean _failOnError);
+DLLModelDirection
+modelica_metatype boxptr_NFApi_mkFullyQual(threadData_t *threadData, modelica_metatype _absynProgram, modelica_metatype _classPath, modelica_metatype _pathToQualify, modelica_metatype _failOnError);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_mkFullyQual,2,0) {(void*) boxptr_NFApi_mkFullyQual,0}};
+#define boxvar_NFApi_mkFullyQual MMC_REFSTRUCTLIT(boxvar_lit_NFApi_mkFullyQual)
+
+
+#define boxptr_NFApi_evaluateAnnotations__dispatch omc_NFApi_evaluateAnnotations__dispatch
+
+
+DLLModelDirection
+modelica_metatype omc_NFApi_evaluateAnnotations(threadData_t *threadData, modelica_metatype _absynProgram, modelica_metatype _classPath, modelica_metatype _inElements);
+#define boxptr_NFApi_evaluateAnnotations omc_NFApi_evaluateAnnotations
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_evaluateAnnotations,2,0) {(void*) boxptr_NFApi_evaluateAnnotations,0}};
+#define boxvar_NFApi_evaluateAnnotations MMC_REFSTRUCTLIT(boxvar_lit_NFApi_evaluateAnnotations)
+
+
+DLLModelDirection
+modelica_string omc_NFApi_evaluateAnnotation(threadData_t *threadData, modelica_metatype _absynProgram, modelica_metatype _classPath, modelica_metatype _inAnnotation);
+#define boxptr_NFApi_evaluateAnnotation omc_NFApi_evaluateAnnotation
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFApi_evaluateAnnotation,2,0) {(void*) boxptr_NFApi_evaluateAnnotation,0}};
+#define boxvar_NFApi_evaluateAnnotation MMC_REFSTRUCTLIT(boxvar_lit_NFApi_evaluateAnnotation)
+
+#ifdef __cplusplus
+}
+#endif
+#endif

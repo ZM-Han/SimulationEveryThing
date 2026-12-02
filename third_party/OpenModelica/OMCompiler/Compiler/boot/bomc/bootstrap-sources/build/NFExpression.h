@@ -1,0 +1,2200 @@
+#ifndef NFExpression__H
+#define NFExpression__H
+#include "meta/meta_modelica.h"
+#include "util/modelica.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <errno.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+extern struct record_description Absyn_ComponentRef_CREF__IDENT__desc;
+
+extern struct record_description Absyn_Exp_ARRAY__desc;
+
+extern struct record_description Absyn_Exp_BINARY__desc;
+
+extern struct record_description Absyn_Exp_BOOL__desc;
+
+extern struct record_description Absyn_Exp_CREF__desc;
+
+extern struct record_description Absyn_Exp_END__desc;
+
+extern struct record_description Absyn_Exp_IFEXP__desc;
+
+extern struct record_description Absyn_Exp_INTEGER__desc;
+
+extern struct record_description Absyn_Exp_LBINARY__desc;
+
+extern struct record_description Absyn_Exp_LUNARY__desc;
+
+extern struct record_description Absyn_Exp_MATRIX__desc;
+
+extern struct record_description Absyn_Exp_PARTEVALFUNCTION__desc;
+
+extern struct record_description Absyn_Exp_RANGE__desc;
+
+extern struct record_description Absyn_Exp_REAL__desc;
+
+extern struct record_description Absyn_Exp_RELATION__desc;
+
+extern struct record_description Absyn_Exp_STRING__desc;
+
+extern struct record_description Absyn_Exp_TUPLE__desc;
+
+extern struct record_description Absyn_Exp_UNARY__desc;
+
+extern struct record_description Absyn_FunctionArgs_FUNCTIONARGS__desc;
+
+extern struct record_description Absyn_Path_IDENT__desc;
+
+extern struct record_description DAE_CallAttributes_CALL__ATTR__desc;
+
+extern struct record_description DAE_ComponentRef_CREF__IDENT__desc;
+
+extern struct record_description DAE_Exp_ARRAY__desc;
+
+extern struct record_description DAE_Exp_ASUB__desc;
+
+extern struct record_description DAE_Exp_BCONST__desc;
+
+extern struct record_description DAE_Exp_BINARY__desc;
+
+extern struct record_description DAE_Exp_BOX__desc;
+
+extern struct record_description DAE_Exp_CALL__desc;
+
+extern struct record_description DAE_Exp_CAST__desc;
+
+extern struct record_description DAE_Exp_CLKCONST__desc;
+
+extern struct record_description DAE_Exp_CREF__desc;
+
+extern struct record_description DAE_Exp_EMPTY__desc;
+
+extern struct record_description DAE_Exp_ENUM__LITERAL__desc;
+
+extern struct record_description DAE_Exp_ICONST__desc;
+
+extern struct record_description DAE_Exp_IFEXP__desc;
+
+extern struct record_description DAE_Exp_LBINARY__desc;
+
+extern struct record_description DAE_Exp_LUNARY__desc;
+
+extern struct record_description DAE_Exp_METARECORDCALL__desc;
+
+extern struct record_description DAE_Exp_PARTEVALFUNCTION__desc;
+
+extern struct record_description DAE_Exp_RANGE__desc;
+
+extern struct record_description DAE_Exp_RCONST__desc;
+
+extern struct record_description DAE_Exp_RECORD__desc;
+
+extern struct record_description DAE_Exp_RELATION__desc;
+
+extern struct record_description DAE_Exp_RSUB__desc;
+
+extern struct record_description DAE_Exp_SCONST__desc;
+
+extern struct record_description DAE_Exp_SHARED__LITERAL__desc;
+
+extern struct record_description DAE_Exp_SIZE__desc;
+
+extern struct record_description DAE_Exp_TSUB__desc;
+
+extern struct record_description DAE_Exp_TUPLE__desc;
+
+extern struct record_description DAE_Exp_UNARY__desc;
+
+extern struct record_description DAE_Exp_UNBOX__desc;
+
+extern struct record_description DAE_FunctionAttributes_FUNCTION__ATTRIBUTES__desc;
+
+extern struct record_description DAE_FunctionBuiltin_FUNCTION__BUILTIN__desc;
+
+extern struct record_description DAE_FunctionParallelism_FP__NON__PARALLEL__desc;
+
+extern struct record_description DAE_InlineType_NO__INLINE__desc;
+
+extern struct record_description DAE_TailCall_NO__TAIL__desc;
+
+extern struct record_description DAE_Type_T__STRING__desc;
+
+extern struct record_description ErrorTypes_Message_MESSAGE__desc;
+
+extern struct record_description ErrorTypes_MessageType_TRANSLATION__desc;
+
+extern struct record_description ErrorTypes_Severity_ERROR__desc;
+
+extern struct record_description Flags_ConfigFlag_CONFIG__FLAG__desc;
+
+extern struct record_description Flags_DebugFlag_DEBUG__FLAG__desc;
+
+extern struct record_description Flags_FlagData_BOOL__FLAG__desc;
+
+extern struct record_description Flags_FlagData_STRING__LIST__FLAG__desc;
+
+extern struct record_description Flags_FlagVisibility_EXTERNAL__desc;
+
+extern struct record_description Flags_FlagVisibility_INTERNAL__desc;
+
+extern struct record_description Flags_ValidOptions_STRING__DESC__OPTION__desc;
+
+extern struct record_description JSON_STRING__desc;
+
+extern struct record_description NFAttributes_ATTRIBUTES__desc;
+
+extern struct record_description NFBinding_UNBOUND__desc;
+
+extern struct record_description NFCall_TYPED__ARRAY__CONSTRUCTOR__desc;
+
+extern struct record_description NFCall_TYPED__CALL__desc;
+
+extern struct record_description NFCeval_EvalTarget_EVAL__TARGET__desc;
+
+extern struct record_description NFComponent_COMPONENT__desc;
+
+extern struct record_description NFDimension_UNKNOWN__desc;
+
+extern struct record_description NFExpression_ARRAY__desc;
+
+extern struct record_description NFExpression_BINARY__desc;
+
+extern struct record_description NFExpression_BOOLEAN__desc;
+
+extern struct record_description NFExpression_BOX__desc;
+
+extern struct record_description NFExpression_CALL__desc;
+
+extern struct record_description NFExpression_CAST__desc;
+
+extern struct record_description NFExpression_CLKCONST__desc;
+
+extern struct record_description NFExpression_CREF__desc;
+
+extern struct record_description NFExpression_ENUM__LITERAL__desc;
+
+extern struct record_description NFExpression_IF__desc;
+
+extern struct record_description NFExpression_INTEGER__desc;
+
+extern struct record_description NFExpression_LBINARY__desc;
+
+extern struct record_description NFExpression_LUNARY__desc;
+
+extern struct record_description NFExpression_MATRIX__desc;
+
+extern struct record_description NFExpression_MUTABLE__desc;
+
+extern struct record_description NFExpression_RANGE__desc;
+
+extern struct record_description NFExpression_REAL__desc;
+
+extern struct record_description NFExpression_RECORD__desc;
+
+extern struct record_description NFExpression_RECORD__ELEMENT__desc;
+
+extern struct record_description NFExpression_RELATION__desc;
+
+extern struct record_description NFExpression_SHARED__LITERAL__desc;
+
+extern struct record_description NFExpression_SIZE__desc;
+
+extern struct record_description NFExpression_STRING__desc;
+
+extern struct record_description NFExpression_SUBSCRIPTED__EXP__desc;
+
+extern struct record_description NFExpression_TUPLE__desc;
+
+extern struct record_description NFExpression_TUPLE__ELEMENT__desc;
+
+extern struct record_description NFExpression_TYPENAME__desc;
+
+extern struct record_description NFExpression_UNARY__desc;
+
+extern struct record_description NFExpression_UNBOX__desc;
+
+extern struct record_description NFFunction_Function_FUNCTION__desc;
+
+extern struct record_description NFInstNode_InstNode_COMPONENT__NODE__desc;
+
+extern struct record_description NFInstNode_InstNode_EMPTY__NODE__desc;
+
+extern struct record_description NFInstNode_InstNodeType_NORMAL__COMP__desc;
+
+extern struct record_description NFInstNode_NodeHandle_VALUE__desc;
+
+extern struct record_description NFPrefixes_Replaceable_NOT__REPLACEABLE__desc;
+
+extern struct record_description NFSubscript_INDEX__desc;
+
+extern struct record_description NFType_ARRAY__desc;
+
+extern struct record_description NFType_BOOLEAN__desc;
+
+extern struct record_description NFType_CLOCK__desc;
+
+extern struct record_description NFType_ENUMERATION__desc;
+
+extern struct record_description NFType_FUNCTION__desc;
+
+extern struct record_description NFType_INTEGER__desc;
+
+extern struct record_description NFType_METABOXED__desc;
+
+extern struct record_description NFType_REAL__desc;
+
+extern struct record_description NFType_STRING__desc;
+
+extern struct record_description NFType_TUPLE__desc;
+
+extern struct record_description NFType_UNKNOWN__desc;
+
+extern struct record_description SCode_Comment_COMMENT__desc;
+
+extern struct record_description SourceInfo_SOURCEINFO__desc;
+
+extern struct record_description Values_Value_BOOL__desc;
+
+extern struct record_description Values_Value_ENUM__LITERAL__desc;
+
+extern struct record_description Values_Value_INTEGER__desc;
+
+extern struct record_description Values_Value_REAL__desc;
+
+extern struct record_description Values_Value_RECORD__desc;
+
+extern struct record_description Values_Value_STRING__desc;
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_productOfListExceptSelf(threadData_t *threadData, modelica_metatype _arguments, modelica_metatype _mulOp);
+#define boxptr_NFExpression_productOfListExceptSelf omc_NFExpression_productOfListExceptSelf
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_productOfListExceptSelf,2,0) {(void*) boxptr_NFExpression_productOfListExceptSelf,0}};
+#define boxvar_NFExpression_productOfListExceptSelf MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_productOfListExceptSelf)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mmul(threadData_t *threadData, modelica_metatype _lhs, modelica_metatype _rhs, modelica_metatype _baseOp);
+#define boxptr_NFExpression_mmul omc_NFExpression_mmul
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mmul,2,0) {(void*) boxptr_NFExpression_mmul,0}};
+#define boxvar_NFExpression_mmul MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mmul)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mulResultType(threadData_t *threadData, modelica_metatype _tl, modelica_metatype _tr);
+#define boxptr_NFExpression_mulResultType omc_NFExpression_mulResultType
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mulResultType,2,0) {(void*) boxptr_NFExpression_mulResultType,0}};
+#define boxvar_NFExpression_mulResultType MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mulResultType)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_replaceResizableParameter(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp);
+#define boxptr_NFExpression_replaceResizableParameter omc_NFExpression_replaceResizableParameter
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_replaceResizableParameter,2,0) {(void*) boxptr_NFExpression_replaceResizableParameter,0}};
+#define boxvar_NFExpression_replaceResizableParameter MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_replaceResizableParameter)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_replaceResizableParameterWithOriginal(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp);
+#define boxptr_NFExpression_replaceResizableParameterWithOriginal omc_NFExpression_replaceResizableParameterWithOriginal
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_replaceResizableParameterWithOriginal,2,0) {(void*) boxptr_NFExpression_replaceResizableParameterWithOriginal,0}};
+#define boxvar_NFExpression_replaceResizableParameterWithOriginal MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_replaceResizableParameterWithOriginal)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_replaceCrefWithBinding(threadData_t *threadData, modelica_metatype _cref, modelica_metatype __omcQ_24in_5Fexp, modelica_fnptr _func);
+#define boxptr_NFExpression_replaceCrefWithBinding omc_NFExpression_replaceCrefWithBinding
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_replaceCrefWithBinding,2,0) {(void*) boxptr_NFExpression_replaceCrefWithBinding,0}};
+#define boxvar_NFExpression_replaceCrefWithBinding MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_replaceCrefWithBinding)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_replaceLiteralArrayElements(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype _map, modelica_metatype _idx_ptr);
+#define boxptr_NFExpression_replaceLiteralArrayElements omc_NFExpression_replaceLiteralArrayElements
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_replaceLiteralArrayElements,2,0) {(void*) boxptr_NFExpression_replaceLiteralArrayElements,0}};
+#define boxvar_NFExpression_replaceLiteralArrayElements MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_replaceLiteralArrayElements)
+
+
+#define boxptr_NFExpression_replaceLiteral_replace omc_NFExpression_replaceLiteral_replace
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_replaceLiteral(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype _map, modelica_metatype _idx_ptr);
+#define boxptr_NFExpression_replaceLiteral omc_NFExpression_replaceLiteral
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_replaceLiteral,2,0) {(void*) boxptr_NFExpression_replaceLiteral,0}};
+#define boxvar_NFExpression_replaceLiteral MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_replaceLiteral)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeUnary(threadData_t *threadData, modelica_metatype _op, modelica_metatype _exp);
+#define boxptr_NFExpression_makeUnary omc_NFExpression_makeUnary
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeUnary,2,0) {(void*) boxptr_NFExpression_makeUnary,0}};
+#define boxvar_NFExpression_makeUnary MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeUnary)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_repairOperator(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp);
+#define boxptr_NFExpression_repairOperator omc_NFExpression_repairOperator
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_repairOperator,2,0) {(void*) boxptr_NFExpression_repairOperator,0}};
+#define boxvar_NFExpression_repairOperator MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_repairOperator)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_wrapCall(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_fnptr _fun);
+#define boxptr_NFExpression_wrapCall omc_NFExpression_wrapCall
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_wrapCall,2,0) {(void*) boxptr_NFExpression_wrapCall,0}};
+#define boxvar_NFExpression_wrapCall MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_wrapCall)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_tupleElements(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_tupleElements omc_NFExpression_tupleElements
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_tupleElements,2,0) {(void*) boxptr_NFExpression_tupleElements,0}};
+#define boxvar_NFExpression_tupleElements MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_tupleElements)
+
+
+#define boxptr_NFExpression_toJSON_dump__arg omc_NFExpression_toJSON_dump__arg
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_toJSON(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_toJSON omc_NFExpression_toJSON
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_toJSON,2,0) {(void*) boxptr_NFExpression_toJSON,0}};
+#define boxvar_NFExpression_toJSON MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_toJSON)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_clone(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp);
+#define boxptr_NFExpression_clone omc_NFExpression_clone
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_clone,2,0) {(void*) boxptr_NFExpression_clone,0}};
+#define boxvar_NFExpression_clone MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_clone)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isComponentExpression(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isComponentExpression(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isComponentExpression,2,0) {(void*) boxptr_NFExpression_isComponentExpression,0}};
+#define boxvar_NFExpression_isComponentExpression MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isComponentExpression)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isConnector(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isConnector(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isConnector,2,0) {(void*) boxptr_NFExpression_isConnector,0}};
+#define boxvar_NFExpression_isConnector MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isConnector)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isClockOrSampleFunction(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isClockOrSampleFunction(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isClockOrSampleFunction,2,0) {(void*) boxptr_NFExpression_isClockOrSampleFunction,0}};
+#define boxvar_NFExpression_isClockOrSampleFunction MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isClockOrSampleFunction)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isFunctionPointer(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isFunctionPointer(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isFunctionPointer,2,0) {(void*) boxptr_NFExpression_isFunctionPointer,0}};
+#define boxvar_NFExpression_isFunctionPointer MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isFunctionPointer)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapCrefScalars2(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _mapFn);
+#define boxptr_NFExpression_mapCrefScalars2 omc_NFExpression_mapCrefScalars2
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapCrefScalars2,2,0) {(void*) boxptr_NFExpression_mapCrefScalars2,0}};
+#define boxvar_NFExpression_mapCrefScalars2 MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapCrefScalars2)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapCrefScalars(threadData_t *threadData, modelica_metatype _crefExp, modelica_fnptr _mapFn);
+#define boxptr_NFExpression_mapCrefScalars omc_NFExpression_mapCrefScalars
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapCrefScalars,2,0) {(void*) boxptr_NFExpression_mapCrefScalars,0}};
+#define boxvar_NFExpression_mapCrefScalars MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapCrefScalars)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapSplitExpressions3(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp);
+#define boxptr_NFExpression_mapSplitExpressions3 omc_NFExpression_mapSplitExpressions3
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapSplitExpressions3,2,0) {(void*) boxptr_NFExpression_mapSplitExpressions3,0}};
+#define boxvar_NFExpression_mapSplitExpressions3 MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapSplitExpressions3)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapSplitExpressions2(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _dimSizes, modelica_metatype _subExps, modelica_fnptr _func);
+#define boxptr_NFExpression_mapSplitExpressions2 omc_NFExpression_mapSplitExpressions2
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapSplitExpressions2,2,0) {(void*) boxptr_NFExpression_mapSplitExpressions2,0}};
+#define boxvar_NFExpression_mapSplitExpressions2 MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapSplitExpressions2)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_replaceSplitSubscripts2(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fsubscript, modelica_metatype __omcQ_24in_5FsubRepls, modelica_metatype *out_subRepls);
+#define boxptr_NFExpression_replaceSplitSubscripts2 omc_NFExpression_replaceSplitSubscripts2
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_replaceSplitSubscripts2,2,0) {(void*) boxptr_NFExpression_replaceSplitSubscripts2,0}};
+#define boxvar_NFExpression_replaceSplitSubscripts2 MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_replaceSplitSubscripts2)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_replaceSplitSubscripts(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype __omcQ_24in_5FsubRepls, modelica_metatype *out_subRepls);
+#define boxptr_NFExpression_replaceSplitSubscripts omc_NFExpression_replaceSplitSubscripts
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_replaceSplitSubscripts,2,0) {(void*) boxptr_NFExpression_replaceSplitSubscripts,0}};
+#define boxvar_NFExpression_replaceSplitSubscripts MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_replaceSplitSubscripts)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapSplitExpressions(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+#define boxptr_NFExpression_mapSplitExpressions omc_NFExpression_mapSplitExpressions
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapSplitExpressions,2,0) {(void*) boxptr_NFExpression_mapSplitExpressions,0}};
+#define boxvar_NFExpression_mapSplitExpressions MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapSplitExpressions)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isSplitSubscriptedExp(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isSplitSubscriptedExp(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isSplitSubscriptedExp,2,0) {(void*) boxptr_NFExpression_isSplitSubscriptedExp,0}};
+#define boxvar_NFExpression_isSplitSubscriptedExp MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isSplitSubscriptedExp)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_expandNonListedSplitIndices(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _indicesToKeep);
+#define boxptr_NFExpression_expandNonListedSplitIndices omc_NFExpression_expandNonListedSplitIndices
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_expandNonListedSplitIndices,2,0) {(void*) boxptr_NFExpression_expandNonListedSplitIndices,0}};
+#define boxvar_NFExpression_expandNonListedSplitIndices MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_expandNonListedSplitIndices)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_expandSplitIndices(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_expandSplitIndices omc_NFExpression_expandSplitIndices
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_expandSplitIndices,2,0) {(void*) boxptr_NFExpression_expandSplitIndices,0}};
+#define boxvar_NFExpression_expandSplitIndices MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_expandSplitIndices)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_filterSplitIndices2(threadData_t *threadData, modelica_metatype _sub, modelica_metatype _node);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_filterSplitIndices2(threadData_t *threadData, modelica_metatype _sub, modelica_metatype _node);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_filterSplitIndices2,2,0) {(void*) boxptr_NFExpression_filterSplitIndices2,0}};
+#define boxvar_NFExpression_filterSplitIndices2 MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_filterSplitIndices2)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_filterSplitIndices(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype _node);
+#define boxptr_NFExpression_filterSplitIndices omc_NFExpression_filterSplitIndices
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_filterSplitIndices,2,0) {(void*) boxptr_NFExpression_filterSplitIndices,0}};
+#define boxvar_NFExpression_filterSplitIndices MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_filterSplitIndices)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isCrefEqualSet(threadData_t *threadData, modelica_metatype _exp, modelica_boolean __omcQ_24in_5Fb, modelica_metatype _set);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isCrefEqualSet(threadData_t *threadData, modelica_metatype _exp, modelica_metatype __omcQ_24in_5Fb, modelica_metatype _set);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isCrefEqualSet,2,0) {(void*) boxptr_NFExpression_isCrefEqualSet,0}};
+#define boxvar_NFExpression_isCrefEqualSet MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isCrefEqualSet)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_containsCrefSet(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _set);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_containsCrefSet(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _set);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_containsCrefSet,2,0) {(void*) boxptr_NFExpression_containsCrefSet,0}};
+#define boxvar_NFExpression_containsCrefSet MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_containsCrefSet)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isCrefEqual(threadData_t *threadData, modelica_metatype _exp, modelica_boolean __omcQ_24in_5Fb, modelica_metatype _cref);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isCrefEqual(threadData_t *threadData, modelica_metatype _exp, modelica_metatype __omcQ_24in_5Fb, modelica_metatype _cref);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isCrefEqual,2,0) {(void*) boxptr_NFExpression_isCrefEqual,0}};
+#define boxvar_NFExpression_isCrefEqual MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isCrefEqual)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_containsCref(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _cref);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_containsCref(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _cref);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_containsCref,2,0) {(void*) boxptr_NFExpression_containsCref,0}};
+#define boxvar_NFExpression_containsCref MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_containsCref)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isPure(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isPure(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isPure,2,0) {(void*) boxptr_NFExpression_isPure,0}};
+#define boxvar_NFExpression_isPure MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isPure)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_foldReduction2(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _ranges, modelica_metatype _iterators, modelica_metatype _foldExp, modelica_fnptr _mapFn, modelica_fnptr _foldFn);
+#define boxptr_NFExpression_foldReduction2 omc_NFExpression_foldReduction2
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_foldReduction2,2,0) {(void*) boxptr_NFExpression_foldReduction2,0}};
+#define boxvar_NFExpression_foldReduction2 MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_foldReduction2)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_foldReduction(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _iterators, modelica_metatype _foldExp, modelica_fnptr _mapFn, modelica_fnptr _foldFn);
+#define boxptr_NFExpression_foldReduction omc_NFExpression_foldReduction
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_foldReduction,2,0) {(void*) boxptr_NFExpression_foldReduction,0}};
+#define boxvar_NFExpression_foldReduction MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_foldReduction)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_createIterationRanges(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype _iterators, modelica_metatype *out_ranges, modelica_metatype *out_iters);
+#define boxptr_NFExpression_createIterationRanges omc_NFExpression_createIterationRanges
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_createIterationRanges,2,0) {(void*) boxptr_NFExpression_createIterationRanges,0}};
+#define boxvar_NFExpression_createIterationRanges MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_createIterationRanges)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_nthEnumLiteral(threadData_t *threadData, modelica_metatype _ty, modelica_integer _n);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_nthEnumLiteral(threadData_t *threadData, modelica_metatype _ty, modelica_metatype _n);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_nthEnumLiteral,2,0) {(void*) boxptr_NFExpression_nthEnumLiteral,0}};
+#define boxvar_NFExpression_nthEnumLiteral MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_nthEnumLiteral)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_retype(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp);
+#define boxptr_NFExpression_retype omc_NFExpression_retype
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_retype,2,0) {(void*) boxptr_NFExpression_retype,0}};
+#define boxvar_NFExpression_retype MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_retype)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_getRecordElements(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_getRecordElements omc_NFExpression_getRecordElements
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_getRecordElements,2,0) {(void*) boxptr_NFExpression_getRecordElements,0}};
+#define boxvar_NFExpression_getRecordElements MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_getRecordElements)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_nthRecordElement(threadData_t *threadData, modelica_integer _index, modelica_metatype _recordExp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_nthRecordElement(threadData_t *threadData, modelica_metatype _index, modelica_metatype _recordExp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_nthRecordElement,2,0) {(void*) boxptr_NFExpression_nthRecordElement,0}};
+#define boxvar_NFExpression_nthRecordElement MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_nthRecordElement)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_recordElement(threadData_t *threadData, modelica_string _elementName, modelica_metatype _recordExp);
+#define boxptr_NFExpression_recordElement omc_NFExpression_recordElement
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_recordElement,2,0) {(void*) boxptr_NFExpression_recordElement,0}};
+#define boxvar_NFExpression_recordElement MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_recordElement)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_tupleElement(threadData_t *threadData, modelica_metatype _exp, modelica_integer _index);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_tupleElement(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _index);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_tupleElement,2,0) {(void*) boxptr_NFExpression_tupleElement,0}};
+#define boxvar_NFExpression_tupleElement MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_tupleElement)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_toScalar(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_toScalar omc_NFExpression_toScalar
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_toScalar,2,0) {(void*) boxptr_NFExpression_toScalar,0}};
+#define boxvar_NFExpression_toScalar MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_toScalar)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_enumIndexExp(threadData_t *threadData, modelica_metatype _enumExp);
+#define boxptr_NFExpression_enumIndexExp omc_NFExpression_enumIndexExp
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_enumIndexExp,2,0) {(void*) boxptr_NFExpression_enumIndexExp,0}};
+#define boxvar_NFExpression_enumIndexExp MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_enumIndexExp)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isEnd(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isEnd(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isEnd,2,0) {(void*) boxptr_NFExpression_isEnd,0}};
+#define boxvar_NFExpression_isEnd MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isEnd)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isEmpty(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isEmpty(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isEmpty,2,0) {(void*) boxptr_NFExpression_isEmpty,0}};
+#define boxvar_NFExpression_isEmpty MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isEmpty)
+
+
+DLLModelDirection
+void omc_NFExpression_applyMutable(threadData_t *threadData, modelica_metatype _mutableExp, modelica_fnptr _func);
+#define boxptr_NFExpression_applyMutable omc_NFExpression_applyMutable
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyMutable,2,0) {(void*) boxptr_NFExpression_applyMutable,0}};
+#define boxvar_NFExpression_applyMutable MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyMutable)
+
+
+DLLModelDirection
+void omc_NFExpression_updateMutable(threadData_t *threadData, modelica_metatype _mutableExp, modelica_metatype _value);
+#define boxptr_NFExpression_updateMutable omc_NFExpression_updateMutable
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_updateMutable,2,0) {(void*) boxptr_NFExpression_updateMutable,0}};
+#define boxvar_NFExpression_updateMutable MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_updateMutable)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isMutable(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isMutable(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isMutable,2,0) {(void*) boxptr_NFExpression_isMutable,0}};
+#define boxvar_NFExpression_isMutable MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isMutable)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeImmutable(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_makeImmutable omc_NFExpression_makeImmutable
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeImmutable,2,0) {(void*) boxptr_NFExpression_makeImmutable,0}};
+#define boxvar_NFExpression_makeImmutable MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeImmutable)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeMutable(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_makeMutable omc_NFExpression_makeMutable
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeMutable,2,0) {(void*) boxptr_NFExpression_makeMutable,0}};
+#define boxvar_NFExpression_makeMutable MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeMutable)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_purityList(threadData_t *threadData, modelica_metatype _expl, modelica_integer __omcQ_24in_5Fpur);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_purityList(threadData_t *threadData, modelica_metatype _expl, modelica_metatype __omcQ_24in_5Fpur);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_purityList,2,0) {(void*) boxptr_NFExpression_purityList,0}};
+#define boxvar_NFExpression_purityList MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_purityList)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_purityArray(threadData_t *threadData, modelica_metatype _expl, modelica_integer __omcQ_24in_5Fpur);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_purityArray(threadData_t *threadData, modelica_metatype _expl, modelica_metatype __omcQ_24in_5Fpur);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_purityArray,2,0) {(void*) boxptr_NFExpression_purityArray,0}};
+#define boxvar_NFExpression_purityArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_purityArray)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_purity(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_purity(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_purity,2,0) {(void*) boxptr_NFExpression_purity,0}};
+#define boxvar_NFExpression_purity MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_purity)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_variabilityList(threadData_t *threadData, modelica_metatype _expl, modelica_integer __omcQ_24in_5Fvar);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_variabilityList(threadData_t *threadData, modelica_metatype _expl, modelica_metatype __omcQ_24in_5Fvar);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_variabilityList,2,0) {(void*) boxptr_NFExpression_variabilityList,0}};
+#define boxvar_NFExpression_variabilityList MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_variabilityList)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_variabilityArray(threadData_t *threadData, modelica_metatype _expl, modelica_integer __omcQ_24in_5Fvar);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_variabilityArray(threadData_t *threadData, modelica_metatype _expl, modelica_metatype __omcQ_24in_5Fvar);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_variabilityArray,2,0) {(void*) boxptr_NFExpression_variabilityArray,0}};
+#define boxvar_NFExpression_variabilityArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_variabilityArray)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_variability(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_variability(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_variability,2,0) {(void*) boxptr_NFExpression_variability,0}};
+#define boxvar_NFExpression_variability MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_variability)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_promote2(threadData_t *threadData, modelica_metatype _exp, modelica_boolean _isArray, modelica_integer _dims, modelica_metatype _types);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_promote2(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _isArray, modelica_metatype _dims, modelica_metatype _types);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_promote2,2,0) {(void*) boxptr_NFExpression_promote2,0}};
+#define boxvar_NFExpression_promote2 MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_promote2)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_promote(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fe, modelica_metatype __omcQ_24in_5Fty, modelica_integer _n, modelica_metatype *out_ty);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_promote(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fe, modelica_metatype __omcQ_24in_5Fty, modelica_metatype _n, modelica_metatype *out_ty);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_promote,2,0) {(void*) boxptr_NFExpression_promote,0}};
+#define boxvar_NFExpression_promote MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_promote)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeTriuMask(threadData_t *threadData, modelica_integer _n, modelica_metatype _elTy);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_makeTriuMask(threadData_t *threadData, modelica_metatype _n, modelica_metatype _elTy);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeTriuMask,2,0) {(void*) boxptr_NFExpression_makeTriuMask,0}};
+#define boxvar_NFExpression_makeTriuMask MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeTriuMask)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeIdentityMatrix(threadData_t *threadData, modelica_integer _n, modelica_metatype _elementType);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_makeIdentityMatrix(threadData_t *threadData, modelica_metatype _n, modelica_metatype _elementType);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeIdentityMatrix,2,0) {(void*) boxptr_NFExpression_makeIdentityMatrix,0}};
+#define boxvar_NFExpression_makeIdentityMatrix MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeIdentityMatrix)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_transposeArray(threadData_t *threadData, modelica_metatype _arrayExp);
+#define boxptr_NFExpression_transposeArray omc_NFExpression_transposeArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_transposeArray,2,0) {(void*) boxptr_NFExpression_transposeArray,0}};
+#define boxvar_NFExpression_transposeArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_transposeArray)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_hasArrayCall2(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_hasArrayCall2(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_hasArrayCall2,2,0) {(void*) boxptr_NFExpression_hasArrayCall2,0}};
+#define boxvar_NFExpression_hasArrayCall2 MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_hasArrayCall2)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_hasArrayCall(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_hasArrayCall(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_hasArrayCall,2,0) {(void*) boxptr_NFExpression_hasArrayCall,0}};
+#define boxvar_NFExpression_hasArrayCall MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_hasArrayCall)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_arrayScalarElement(threadData_t *threadData, modelica_metatype _arrayExp);
+#define boxptr_NFExpression_arrayScalarElement omc_NFExpression_arrayScalarElement
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_arrayScalarElement,2,0) {(void*) boxptr_NFExpression_arrayScalarElement,0}};
+#define boxvar_NFExpression_arrayScalarElement MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_arrayScalarElement)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_arrayScalarElements__impl(threadData_t *threadData, modelica_metatype _exp, modelica_metatype __omcQ_24in_5Felements);
+#define boxptr_NFExpression_arrayScalarElements__impl omc_NFExpression_arrayScalarElements__impl
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_arrayScalarElements__impl,2,0) {(void*) boxptr_NFExpression_arrayScalarElements__impl,0}};
+#define boxvar_NFExpression_arrayScalarElements__impl MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_arrayScalarElements__impl)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_arrayScalarElements(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_arrayScalarElements omc_NFExpression_arrayScalarElements
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_arrayScalarElements,2,0) {(void*) boxptr_NFExpression_arrayScalarElements,0}};
+#define boxvar_NFExpression_arrayScalarElements MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_arrayScalarElements)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_arrayElementList(threadData_t *threadData, modelica_metatype _array);
+#define boxptr_NFExpression_arrayElementList omc_NFExpression_arrayElementList
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_arrayElementList,2,0) {(void*) boxptr_NFExpression_arrayElementList,0}};
+#define boxvar_NFExpression_arrayElementList MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_arrayElementList)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_arrayElements(threadData_t *threadData, modelica_metatype _array);
+#define boxptr_NFExpression_arrayElements omc_NFExpression_arrayElements
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_arrayElements,2,0) {(void*) boxptr_NFExpression_arrayElements,0}};
+#define boxvar_NFExpression_arrayElements MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_arrayElements)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_sliceRange(threadData_t *threadData, modelica_metatype __omcQ_24in_5Frange, modelica_metatype _slice);
+#define boxptr_NFExpression_sliceRange omc_NFExpression_sliceRange
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_sliceRange,2,0) {(void*) boxptr_NFExpression_sliceRange,0}};
+#define boxvar_NFExpression_sliceRange MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_sliceRange)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_revertRange(threadData_t *threadData, modelica_metatype __omcQ_24in_5Frange);
+#define boxptr_NFExpression_revertRange omc_NFExpression_revertRange
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_revertRange,2,0) {(void*) boxptr_NFExpression_revertRange,0}};
+#define boxvar_NFExpression_revertRange MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_revertRange)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_logicNegate(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_logicNegate omc_NFExpression_logicNegate
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_logicNegate,2,0) {(void*) boxptr_NFExpression_logicNegate,0}};
+#define boxvar_NFExpression_logicNegate MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_logicNegate)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_negate(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp);
+#define boxptr_NFExpression_negate omc_NFExpression_negate
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_negate,2,0) {(void*) boxptr_NFExpression_negate,0}};
+#define boxvar_NFExpression_negate MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_negate)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isNegated(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isNegated(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isNegated,2,0) {(void*) boxptr_NFExpression_isNegated,0}};
+#define boxvar_NFExpression_isNegated MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isNegated)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_unbox(threadData_t *threadData, modelica_metatype _boxedExp);
+#define boxptr_NFExpression_unbox omc_NFExpression_unbox
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_unbox,2,0) {(void*) boxptr_NFExpression_unbox,0}};
+#define boxvar_NFExpression_unbox MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_unbox)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_box(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_box omc_NFExpression_box
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_box,2,0) {(void*) boxptr_NFExpression_box,0}};
+#define boxvar_NFExpression_box MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_box)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeDefaultValue(threadData_t *threadData, modelica_metatype _ty, modelica_metatype _min, modelica_metatype _max);
+#define boxptr_NFExpression_makeDefaultValue omc_NFExpression_makeDefaultValue
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeDefaultValue,2,0) {(void*) boxptr_NFExpression_makeDefaultValue,0}};
+#define boxvar_NFExpression_makeDefaultValue MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeDefaultValue)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeMinValue(threadData_t *threadData, modelica_metatype _ty);
+#define boxptr_NFExpression_makeMinValue omc_NFExpression_makeMinValue
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeMinValue,2,0) {(void*) boxptr_NFExpression_makeMinValue,0}};
+#define boxvar_NFExpression_makeMinValue MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeMinValue)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeMaxValue(threadData_t *threadData, modelica_metatype _ty);
+#define boxptr_NFExpression_makeMaxValue omc_NFExpression_makeMaxValue
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeMaxValue,2,0) {(void*) boxptr_NFExpression_makeMaxValue,0}};
+#define boxvar_NFExpression_makeMaxValue MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeMaxValue)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeNaN(threadData_t *threadData, modelica_metatype _ty);
+#define boxptr_NFExpression_makeNaN omc_NFExpression_makeNaN
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeNaN,2,0) {(void*) boxptr_NFExpression_makeNaN,0}};
+#define boxvar_NFExpression_makeNaN MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeNaN)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeMinusOne(threadData_t *threadData, modelica_metatype _ty);
+#define boxptr_NFExpression_makeMinusOne omc_NFExpression_makeMinusOne
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeMinusOne,2,0) {(void*) boxptr_NFExpression_makeMinusOne,0}};
+#define boxvar_NFExpression_makeMinusOne MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeMinusOne)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeOne(threadData_t *threadData, modelica_metatype _ty);
+#define boxptr_NFExpression_makeOne omc_NFExpression_makeOne
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeOne,2,0) {(void*) boxptr_NFExpression_makeOne,0}};
+#define boxvar_NFExpression_makeOne MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeOne)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeOperatorRecordZero(threadData_t *threadData, modelica_metatype _recordNode);
+#define boxptr_NFExpression_makeOperatorRecordZero omc_NFExpression_makeOperatorRecordZero
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeOperatorRecordZero,2,0) {(void*) boxptr_NFExpression_makeOperatorRecordZero,0}};
+#define boxvar_NFExpression_makeOperatorRecordZero MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeOperatorRecordZero)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeZero(threadData_t *threadData, modelica_metatype _ty);
+#define boxptr_NFExpression_makeZero omc_NFExpression_makeZero
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeZero,2,0) {(void*) boxptr_NFExpression_makeZero,0}};
+#define boxvar_NFExpression_makeZero MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeZero)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_liftArrayList(threadData_t *threadData, modelica_metatype _dims, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype *out_arrayType);
+#define boxptr_NFExpression_liftArrayList omc_NFExpression_liftArrayList
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_liftArrayList,2,0) {(void*) boxptr_NFExpression_liftArrayList,0}};
+#define boxvar_NFExpression_liftArrayList MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_liftArrayList)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_liftArray(threadData_t *threadData, modelica_metatype _dim, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype *out_arrayType);
+#define boxptr_NFExpression_liftArray omc_NFExpression_liftArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_liftArray,2,0) {(void*) boxptr_NFExpression_liftArray,0}};
+#define boxvar_NFExpression_liftArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_liftArray)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_fillArray__impl(threadData_t *threadData, modelica_integer _n, modelica_metatype _fillExp, modelica_metatype _ty, modelica_boolean _isLiteral, modelica_metatype *out_resultType);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_fillArray__impl(threadData_t *threadData, modelica_metatype _n, modelica_metatype _fillExp, modelica_metatype _ty, modelica_metatype _isLiteral, modelica_metatype *out_resultType);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_fillArray__impl,2,0) {(void*) boxptr_NFExpression_fillArray__impl,0}};
+#define boxvar_NFExpression_fillArray__impl MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_fillArray__impl)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_fillArray(threadData_t *threadData, modelica_integer _n, modelica_metatype _fillExp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_fillArray(threadData_t *threadData, modelica_metatype _n, modelica_metatype _fillExp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_fillArray,2,0) {(void*) boxptr_NFExpression_fillArray,0}};
+#define boxvar_NFExpression_fillArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_fillArray)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_fillArgs(threadData_t *threadData, modelica_metatype _fillExp, modelica_metatype _dims);
+#define boxptr_NFExpression_fillArgs omc_NFExpression_fillArgs
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_fillArgs,2,0) {(void*) boxptr_NFExpression_fillArgs,0}};
+#define boxvar_NFExpression_fillArgs MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_fillArgs)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_fillType(threadData_t *threadData, modelica_metatype _ty, modelica_metatype _fillExp);
+#define boxptr_NFExpression_fillType omc_NFExpression_fillType
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_fillType,2,0) {(void*) boxptr_NFExpression_fillType,0}};
+#define boxvar_NFExpression_fillType MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_fillType)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isRecordOrRecordArray(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isRecordOrRecordArray(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isRecordOrRecordArray,2,0) {(void*) boxptr_NFExpression_isRecordOrRecordArray,0}};
+#define boxvar_NFExpression_isRecordOrRecordArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isRecordOrRecordArray)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isRecord(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isRecord(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isRecord,2,0) {(void*) boxptr_NFExpression_isRecord,0}};
+#define boxvar_NFExpression_isRecord MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isRecord)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isBoolean(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isBoolean(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isBoolean,2,0) {(void*) boxptr_NFExpression_isBoolean,0}};
+#define boxvar_NFExpression_isBoolean MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isBoolean)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isConstNumber(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isConstNumber(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isConstNumber,2,0) {(void*) boxptr_NFExpression_isConstNumber,0}};
+#define boxvar_NFExpression_isConstNumber MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isConstNumber)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isReal(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isReal(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isReal,2,0) {(void*) boxptr_NFExpression_isReal,0}};
+#define boxvar_NFExpression_isReal MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isReal)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isInteger(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isInteger(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isInteger,2,0) {(void*) boxptr_NFExpression_isInteger,0}};
+#define boxvar_NFExpression_isInteger MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isInteger)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isKnownSizeFill(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isKnownSizeFill(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isKnownSizeFill,2,0) {(void*) boxptr_NFExpression_isKnownSizeFill,0}};
+#define boxvar_NFExpression_isKnownSizeFill MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isKnownSizeFill)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isLiteralReplace(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isLiteralReplace(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isLiteralReplace,2,0) {(void*) boxptr_NFExpression_isLiteralReplace,0}};
+#define boxvar_NFExpression_isLiteralReplace MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isLiteralReplace)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isLiteralXML(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isLiteralXML(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isLiteralXML,2,0) {(void*) boxptr_NFExpression_isLiteralXML,0}};
+#define boxvar_NFExpression_isLiteralXML MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isLiteralXML)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isLiteral(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isLiteral(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isLiteral,2,0) {(void*) boxptr_NFExpression_isLiteral,0}};
+#define boxvar_NFExpression_isLiteral MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isLiteral)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isScalarLiteral(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isScalarLiteral(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isScalarLiteral,2,0) {(void*) boxptr_NFExpression_isScalarLiteral,0}};
+#define boxvar_NFExpression_isScalarLiteral MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isScalarLiteral)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isScalar(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isScalar(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isScalar,2,0) {(void*) boxptr_NFExpression_isScalar,0}};
+#define boxvar_NFExpression_isScalar MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isScalar)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_hasArrayType(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_hasArrayType(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_hasArrayType,2,0) {(void*) boxptr_NFExpression_hasArrayType,0}};
+#define boxvar_NFExpression_hasArrayType MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_hasArrayType)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isGreaterOrEqual(threadData_t *threadData, modelica_metatype _lhs, modelica_metatype _rhs);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isGreaterOrEqual(threadData_t *threadData, modelica_metatype _lhs, modelica_metatype _rhs);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isGreaterOrEqual,2,0) {(void*) boxptr_NFExpression_isGreaterOrEqual,0}};
+#define boxvar_NFExpression_isGreaterOrEqual MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isGreaterOrEqual)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isEven(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isEven(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isEven,2,0) {(void*) boxptr_NFExpression_isEven,0}};
+#define boxvar_NFExpression_isEven MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isEven)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isNonNegative(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isNonNegative(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isNonNegative,2,0) {(void*) boxptr_NFExpression_isNonNegative,0}};
+#define boxvar_NFExpression_isNonNegative MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isNonNegative)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isNonPositive(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isNonPositive(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isNonPositive,2,0) {(void*) boxptr_NFExpression_isNonPositive,0}};
+#define boxvar_NFExpression_isNonPositive MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isNonPositive)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isNegative(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isNegative(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isNegative,2,0) {(void*) boxptr_NFExpression_isNegative,0}};
+#define boxvar_NFExpression_isNegative MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isNegative)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isPositive(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isPositive(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isPositive,2,0) {(void*) boxptr_NFExpression_isPositive,0}};
+#define boxvar_NFExpression_isPositive MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isPositive)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isNaN(threadData_t *threadData, modelica_metatype _nan);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isNaN(threadData_t *threadData, modelica_metatype _nan);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isNaN,2,0) {(void*) boxptr_NFExpression_isNaN,0}};
+#define boxvar_NFExpression_isNaN MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isNaN)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isMinusOne(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isMinusOne(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isMinusOne,2,0) {(void*) boxptr_NFExpression_isMinusOne,0}};
+#define boxvar_NFExpression_isMinusOne MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isMinusOne)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isOne(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isOne(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isOne,2,0) {(void*) boxptr_NFExpression_isOne,0}};
+#define boxvar_NFExpression_isOne MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isOne)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isNonZero(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isNonZero(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isNonZero,2,0) {(void*) boxptr_NFExpression_isNonZero,0}};
+#define boxvar_NFExpression_isNonZero MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isNonZero)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isZero(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isZero(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isZero,2,0) {(void*) boxptr_NFExpression_isZero,0}};
+#define boxvar_NFExpression_isZero MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isZero)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isSubstitute(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isSubstitute(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isSubstitute,2,0) {(void*) boxptr_NFExpression_isSubstitute,0}};
+#define boxvar_NFExpression_isSubstitute MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isSubstitute)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isTime(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isTime(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isTime,2,0) {(void*) boxptr_NFExpression_isTime,0}};
+#define boxvar_NFExpression_isTime MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isTime)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_containsAnyIterator(threadData_t *threadData, modelica_metatype _exp, modelica_integer _context);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_containsAnyIterator(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _context);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_containsAnyIterator,2,0) {(void*) boxptr_NFExpression_containsAnyIterator,0}};
+#define boxvar_NFExpression_containsAnyIterator MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_containsAnyIterator)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isIterator(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isIterator(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isIterator,2,0) {(void*) boxptr_NFExpression_isIterator,0}};
+#define boxvar_NFExpression_isIterator MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isIterator)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isResizableCref(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isResizableCref(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isResizableCref,2,0) {(void*) boxptr_NFExpression_isResizableCref,0}};
+#define boxvar_NFExpression_isResizableCref MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isResizableCref)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_extractCref(threadData_t *threadData, modelica_metatype _exp, modelica_metatype __omcQ_24in_5Fcrefs);
+#define boxptr_NFExpression_extractCref omc_NFExpression_extractCref
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_extractCref,2,0) {(void*) boxptr_NFExpression_extractCref,0}};
+#define boxvar_NFExpression_extractCref MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_extractCref)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_extractCrefs(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_extractCrefs omc_NFExpression_extractCrefs
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_extractCrefs,2,0) {(void*) boxptr_NFExpression_extractCrefs,0}};
+#define boxvar_NFExpression_extractCrefs MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_extractCrefs)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_toCref(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_toCref omc_NFExpression_toCref
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_toCref,2,0) {(void*) boxptr_NFExpression_toCref,0}};
+#define boxvar_NFExpression_toCref MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_toCref)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_fromTypedCref(threadData_t *threadData, modelica_metatype _cref, modelica_metatype _ty);
+#define boxptr_NFExpression_fromTypedCref omc_NFExpression_fromTypedCref
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_fromTypedCref,2,0) {(void*) boxptr_NFExpression_fromTypedCref,0}};
+#define boxvar_NFExpression_fromTypedCref MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_fromTypedCref)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_fromCref(threadData_t *threadData, modelica_metatype _cref, modelica_boolean _includeScope);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_fromCref(threadData_t *threadData, modelica_metatype _cref, modelica_metatype _includeScope);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_fromCref,2,0) {(void*) boxptr_NFExpression_fromCref,0}};
+#define boxvar_NFExpression_fromCref MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_fromCref)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_arrayAllEqual2(threadData_t *threadData, modelica_metatype _arrayExp, modelica_metatype _element);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_arrayAllEqual2(threadData_t *threadData, modelica_metatype _arrayExp, modelica_metatype _element);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_arrayAllEqual2,2,0) {(void*) boxptr_NFExpression_arrayAllEqual2,0}};
+#define boxvar_NFExpression_arrayAllEqual2 MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_arrayAllEqual2)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_arrayAllEqual(threadData_t *threadData, modelica_metatype _arrayExp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_arrayAllEqual(threadData_t *threadData, modelica_metatype _arrayExp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_arrayAllEqual,2,0) {(void*) boxptr_NFExpression_arrayAllEqual,0}};
+#define boxvar_NFExpression_arrayAllEqual MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_arrayAllEqual)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_arrayFirstScalar(threadData_t *threadData, modelica_metatype _arrayExp);
+#define boxptr_NFExpression_arrayFirstScalar omc_NFExpression_arrayFirstScalar
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_arrayFirstScalar,2,0) {(void*) boxptr_NFExpression_arrayFirstScalar,0}};
+#define boxvar_NFExpression_arrayFirstScalar MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_arrayFirstScalar)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_containsShallow(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_containsShallow(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_containsShallow,2,0) {(void*) boxptr_NFExpression_containsShallow,0}};
+#define boxvar_NFExpression_containsShallow MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_containsShallow)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_listContains(threadData_t *threadData, modelica_metatype _expl, modelica_fnptr _func);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_listContains(threadData_t *threadData, modelica_metatype _expl, modelica_fnptr _func);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_listContains,2,0) {(void*) boxptr_NFExpression_listContains,0}};
+#define boxvar_NFExpression_listContains MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_listContains)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_arrayContains(threadData_t *threadData, modelica_metatype _expl, modelica_fnptr _func);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_arrayContains(threadData_t *threadData, modelica_metatype _expl, modelica_fnptr _func);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_arrayContains,2,0) {(void*) boxptr_NFExpression_arrayContains,0}};
+#define boxvar_NFExpression_arrayContains MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_arrayContains)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_contains(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_contains(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_contains,2,0) {(void*) boxptr_NFExpression_contains,0}};
+#define boxvar_NFExpression_contains MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_contains)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_containsOpt(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_containsOpt(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_containsOpt,2,0) {(void*) boxptr_NFExpression_containsOpt,0}};
+#define boxvar_NFExpression_containsOpt MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_containsOpt)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapFoldOptShallow(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func, modelica_metatype __omcQ_24in_5Farg, modelica_metatype *out_arg);
+#define boxptr_NFExpression_mapFoldOptShallow omc_NFExpression_mapFoldOptShallow
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapFoldOptShallow,2,0) {(void*) boxptr_NFExpression_mapFoldOptShallow,0}};
+#define boxvar_NFExpression_mapFoldOptShallow MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapFoldOptShallow)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapFoldShallow(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func, modelica_metatype __omcQ_24in_5Farg, modelica_metatype *out_arg);
+#define boxptr_NFExpression_mapFoldShallow omc_NFExpression_mapFoldShallow
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapFoldShallow,2,0) {(void*) boxptr_NFExpression_mapFoldShallow,0}};
+#define boxvar_NFExpression_mapFoldShallow MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapFoldShallow)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapFoldOpt(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func, modelica_metatype __omcQ_24in_5Farg, modelica_metatype *out_arg);
+#define boxptr_NFExpression_mapFoldOpt omc_NFExpression_mapFoldOpt
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapFoldOpt,2,0) {(void*) boxptr_NFExpression_mapFoldOpt,0}};
+#define boxvar_NFExpression_mapFoldOpt MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapFoldOpt)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapFold(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func, modelica_metatype __omcQ_24in_5Farg, modelica_metatype *out_arg);
+#define boxptr_NFExpression_mapFold omc_NFExpression_mapFold
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapFold,2,0) {(void*) boxptr_NFExpression_mapFold,0}};
+#define boxvar_NFExpression_mapFold MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapFold)
+
+
+DLLModelDirection
+void omc_NFExpression_applyShallowOpt(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+#define boxptr_NFExpression_applyShallowOpt omc_NFExpression_applyShallowOpt
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyShallowOpt,2,0) {(void*) boxptr_NFExpression_applyShallowOpt,0}};
+#define boxvar_NFExpression_applyShallowOpt MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyShallowOpt)
+
+
+DLLModelDirection
+void omc_NFExpression_applyShallow(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+#define boxptr_NFExpression_applyShallow omc_NFExpression_applyShallow
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyShallow,2,0) {(void*) boxptr_NFExpression_applyShallow,0}};
+#define boxvar_NFExpression_applyShallow MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyShallow)
+
+
+DLLModelDirection
+void omc_NFExpression_applyListShallow(threadData_t *threadData, modelica_metatype _expl, modelica_fnptr _func);
+#define boxptr_NFExpression_applyListShallow omc_NFExpression_applyListShallow
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyListShallow,2,0) {(void*) boxptr_NFExpression_applyListShallow,0}};
+#define boxvar_NFExpression_applyListShallow MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyListShallow)
+
+
+DLLModelDirection
+void omc_NFExpression_applyArrayShallow(threadData_t *threadData, modelica_metatype _expl, modelica_fnptr _func);
+#define boxptr_NFExpression_applyArrayShallow omc_NFExpression_applyArrayShallow
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyArrayShallow,2,0) {(void*) boxptr_NFExpression_applyArrayShallow,0}};
+#define boxvar_NFExpression_applyArrayShallow MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyArrayShallow)
+
+
+DLLModelDirection
+void omc_NFExpression_apply(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+#define boxptr_NFExpression_apply omc_NFExpression_apply
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_apply,2,0) {(void*) boxptr_NFExpression_apply,0}};
+#define boxvar_NFExpression_apply MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_apply)
+
+
+DLLModelDirection
+void omc_NFExpression_applyOpt(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+#define boxptr_NFExpression_applyOpt omc_NFExpression_applyOpt
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyOpt,2,0) {(void*) boxptr_NFExpression_applyOpt,0}};
+#define boxvar_NFExpression_applyOpt MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyOpt)
+
+
+DLLModelDirection
+void omc_NFExpression_applyList(threadData_t *threadData, modelica_metatype _expl, modelica_fnptr _func);
+#define boxptr_NFExpression_applyList omc_NFExpression_applyList
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyList,2,0) {(void*) boxptr_NFExpression_applyList,0}};
+#define boxvar_NFExpression_applyList MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyList)
+
+
+DLLModelDirection
+void omc_NFExpression_applyArray(threadData_t *threadData, modelica_metatype _expl, modelica_fnptr _func);
+#define boxptr_NFExpression_applyArray omc_NFExpression_applyArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyArray,2,0) {(void*) boxptr_NFExpression_applyArray,0}};
+#define boxvar_NFExpression_applyArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyArray)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_fold(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func, modelica_metatype _arg);
+#define boxptr_NFExpression_fold omc_NFExpression_fold
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_fold,2,0) {(void*) boxptr_NFExpression_fold,0}};
+#define boxvar_NFExpression_fold MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_fold)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_foldOpt(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func, modelica_metatype _arg);
+#define boxptr_NFExpression_foldOpt omc_NFExpression_foldOpt
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_foldOpt,2,0) {(void*) boxptr_NFExpression_foldOpt,0}};
+#define boxvar_NFExpression_foldOpt MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_foldOpt)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_foldList(threadData_t *threadData, modelica_metatype _expl, modelica_fnptr _func, modelica_metatype _arg);
+#define boxptr_NFExpression_foldList omc_NFExpression_foldList
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_foldList,2,0) {(void*) boxptr_NFExpression_foldList,0}};
+#define boxvar_NFExpression_foldList MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_foldList)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_foldArray(threadData_t *threadData, modelica_metatype _expl, modelica_fnptr _func, modelica_metatype _arg);
+#define boxptr_NFExpression_foldArray omc_NFExpression_foldArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_foldArray,2,0) {(void*) boxptr_NFExpression_foldArray,0}};
+#define boxvar_NFExpression_foldArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_foldArray)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapArrayElements(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+#define boxptr_NFExpression_mapArrayElements omc_NFExpression_mapArrayElements
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapArrayElements,2,0) {(void*) boxptr_NFExpression_mapArrayElements,0}};
+#define boxvar_NFExpression_mapArrayElements MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapArrayElements)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapShallowOpt(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+#define boxptr_NFExpression_mapShallowOpt omc_NFExpression_mapShallowOpt
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapShallowOpt,2,0) {(void*) boxptr_NFExpression_mapShallowOpt,0}};
+#define boxvar_NFExpression_mapShallowOpt MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapShallowOpt)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapShallow(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+#define boxptr_NFExpression_mapShallow omc_NFExpression_mapShallow
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapShallow,2,0) {(void*) boxptr_NFExpression_mapShallow,0}};
+#define boxvar_NFExpression_mapShallow MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapShallow)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapReverse(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_fnptr _func);
+#define boxptr_NFExpression_mapReverse omc_NFExpression_mapReverse
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapReverse,2,0) {(void*) boxptr_NFExpression_mapReverse,0}};
+#define boxvar_NFExpression_mapReverse MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapReverse)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_mapOpt(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+#define boxptr_NFExpression_mapOpt omc_NFExpression_mapOpt
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_mapOpt,2,0) {(void*) boxptr_NFExpression_mapOpt,0}};
+#define boxvar_NFExpression_mapOpt MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_mapOpt)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_fakeMap(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+#define boxptr_NFExpression_fakeMap omc_NFExpression_fakeMap
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_fakeMap,2,0) {(void*) boxptr_NFExpression_fakeMap,0}};
+#define boxvar_NFExpression_fakeMap MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_fakeMap)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_map(threadData_t *threadData, modelica_metatype _exp, modelica_fnptr _func);
+#define boxptr_NFExpression_map omc_NFExpression_map
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_map,2,0) {(void*) boxptr_NFExpression_map,0}};
+#define boxvar_NFExpression_map MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_map)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_dimensions(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_dimensions omc_NFExpression_dimensions
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_dimensions,2,0) {(void*) boxptr_NFExpression_dimensions,0}};
+#define boxvar_NFExpression_dimensions MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_dimensions)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_dimensionCount(threadData_t *threadData, modelica_metatype _exp, modelica_boolean _isDim);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_dimensionCount(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _isDim);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_dimensionCount,2,0) {(void*) boxptr_NFExpression_dimensionCount,0}};
+#define boxvar_NFExpression_dimensionCount MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_dimensionCount)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_toDAEValueRecord(threadData_t *threadData, modelica_metatype _ty, modelica_metatype _path, modelica_metatype _args);
+#define boxptr_NFExpression_toDAEValueRecord omc_NFExpression_toDAEValueRecord
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_toDAEValueRecord,2,0) {(void*) boxptr_NFExpression_toDAEValueRecord,0}};
+#define boxvar_NFExpression_toDAEValueRecord MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_toDAEValueRecord)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_toDAEValue(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_toDAEValue omc_NFExpression_toDAEValue
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_toDAEValue,2,0) {(void*) boxptr_NFExpression_toDAEValue,0}};
+#define boxvar_NFExpression_toDAEValue MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_toDAEValue)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_toDAERecord(threadData_t *threadData, modelica_metatype _ty, modelica_metatype _path, modelica_metatype _args);
+#define boxptr_NFExpression_toDAERecord omc_NFExpression_toDAERecord
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_toDAERecord,2,0) {(void*) boxptr_NFExpression_toDAERecord,0}};
+#define boxvar_NFExpression_toDAERecord MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_toDAERecord)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_toDAE(threadData_t *threadData, modelica_metatype _exp, modelica_boolean _allowEmpty);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_toDAE(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _allowEmpty);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_toDAE,2,0) {(void*) boxptr_NFExpression_toDAE,0}};
+#define boxvar_NFExpression_toDAE MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_toDAE)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_toAbsyn(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_toAbsyn omc_NFExpression_toAbsyn
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_toAbsyn,2,0) {(void*) boxptr_NFExpression_toAbsyn,0}};
+#define boxvar_NFExpression_toAbsyn MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_toAbsyn)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_computeNominal(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp);
+#define boxptr_NFExpression_computeNominal omc_NFExpression_computeNominal
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_computeNominal,2,0) {(void*) boxptr_NFExpression_computeNominal,0}};
+#define boxvar_NFExpression_computeNominal MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_computeNominal)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_getNominal(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp);
+#define boxptr_NFExpression_getNominal omc_NFExpression_getNominal
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_getNominal,2,0) {(void*) boxptr_NFExpression_getNominal,0}};
+#define boxvar_NFExpression_getNominal MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_getNominal)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_enumLiteralPath(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_enumLiteralPath omc_NFExpression_enumLiteralPath
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_enumLiteralPath,2,0) {(void*) boxptr_NFExpression_enumLiteralPath,0}};
+#define boxvar_NFExpression_enumLiteralPath MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_enumLiteralPath)
+
+
+DLLModelDirection
+modelica_string omc_NFExpression_getName(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_getName omc_NFExpression_getName
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_getName,2,0) {(void*) boxptr_NFExpression_getName,0}};
+#define boxvar_NFExpression_getName MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_getName)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isNonAssociativeExp(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isNonAssociativeExp(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isNonAssociativeExp,2,0) {(void*) boxptr_NFExpression_isNonAssociativeExp,0}};
+#define boxvar_NFExpression_isNonAssociativeExp MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isNonAssociativeExp)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isAssociativeExp(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isAssociativeExp(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isAssociativeExp,2,0) {(void*) boxptr_NFExpression_isAssociativeExp,0}};
+#define boxvar_NFExpression_isAssociativeExp MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isAssociativeExp)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_priority(threadData_t *threadData, modelica_metatype _exp, modelica_boolean _lhs);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_priority(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _lhs);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_priority,2,0) {(void*) boxptr_NFExpression_priority,0}};
+#define boxvar_NFExpression_priority MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_priority)
+
+
+DLLModelDirection
+modelica_string omc_NFExpression_multaryFlatString(threadData_t *threadData, modelica_metatype _arguments, modelica_metatype _exp, modelica_metatype _operator, modelica_metatype _format, modelica_boolean _parenthesize);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_multaryFlatString(threadData_t *threadData, modelica_metatype _arguments, modelica_metatype _exp, modelica_metatype _operator, modelica_metatype _format, modelica_metatype _parenthesize);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_multaryFlatString,2,0) {(void*) boxptr_NFExpression_multaryFlatString,0}};
+#define boxvar_NFExpression_multaryFlatString MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_multaryFlatString)
+
+
+DLLModelDirection
+modelica_string omc_NFExpression_multaryString(threadData_t *threadData, modelica_metatype _arguments, modelica_metatype _exp, modelica_metatype _operator, modelica_boolean _parenthesize);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_multaryString(threadData_t *threadData, modelica_metatype _arguments, modelica_metatype _exp, modelica_metatype _operator, modelica_metatype _parenthesize);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_multaryString,2,0) {(void*) boxptr_NFExpression_multaryString,0}};
+#define boxvar_NFExpression_multaryString MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_multaryString)
+
+
+DLLModelDirection
+modelica_string omc_NFExpression_operandFlatString(threadData_t *threadData, modelica_metatype _operand, modelica_metatype _operator, modelica_boolean _lhs, modelica_metatype _format);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_operandFlatString(threadData_t *threadData, modelica_metatype _operand, modelica_metatype _operator, modelica_metatype _lhs, modelica_metatype _format);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_operandFlatString,2,0) {(void*) boxptr_NFExpression_operandFlatString,0}};
+#define boxvar_NFExpression_operandFlatString MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_operandFlatString)
+
+
+DLLModelDirection
+modelica_string omc_NFExpression_operandString(threadData_t *threadData, modelica_metatype _operand, modelica_metatype _operator, modelica_boolean _lhs);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_operandString(threadData_t *threadData, modelica_metatype _operand, modelica_metatype _operator, modelica_metatype _lhs);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_operandString,2,0) {(void*) boxptr_NFExpression_operandString,0}};
+#define boxvar_NFExpression_operandString MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_operandString)
+
+
+DLLModelDirection
+modelica_string omc_NFExpression_toFlatString(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _format);
+#define boxptr_NFExpression_toFlatString omc_NFExpression_toFlatString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_toFlatString,2,0) {(void*) boxptr_NFExpression_toFlatString,0}};
+#define boxvar_NFExpression_toFlatString MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_toFlatString)
+
+
+DLLModelDirection
+modelica_string omc_NFExpression_toString(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_toString omc_NFExpression_toString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_toString,2,0) {(void*) boxptr_NFExpression_toString,0}};
+#define boxvar_NFExpression_toString MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_toString)
+
+
+DLLModelDirection
+modelica_string omc_NFExpression_toStringTyped(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_toStringTyped omc_NFExpression_toStringTyped
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_toStringTyped,2,0) {(void*) boxptr_NFExpression_toStringTyped,0}};
+#define boxvar_NFExpression_toStringTyped MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_toStringTyped)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_toInteger(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_toInteger(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_toInteger,2,0) {(void*) boxptr_NFExpression_toInteger,0}};
+#define boxvar_NFExpression_toInteger MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_toInteger)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isIntegerValue(threadData_t *threadData, modelica_metatype _exp, modelica_integer _value);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isIntegerValue(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _value);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isIntegerValue,2,0) {(void*) boxptr_NFExpression_isIntegerValue,0}};
+#define boxvar_NFExpression_isIntegerValue MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isIntegerValue)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeEnumLiterals(threadData_t *threadData, modelica_metatype _enumType);
+#define boxptr_NFExpression_makeEnumLiterals omc_NFExpression_makeEnumLiterals
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeEnumLiterals,2,0) {(void*) boxptr_NFExpression_makeEnumLiterals,0}};
+#define boxvar_NFExpression_makeEnumLiterals MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeEnumLiterals)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeEnumLiteral(threadData_t *threadData, modelica_metatype _enumType, modelica_integer _index);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_makeEnumLiteral(threadData_t *threadData, modelica_metatype _enumType, modelica_metatype _index);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeEnumLiteral,2,0) {(void*) boxptr_NFExpression_makeEnumLiteral,0}};
+#define boxvar_NFExpression_makeEnumLiteral MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeEnumLiteral)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_arrayFromList__impl(threadData_t *threadData, modelica_metatype _inExps, modelica_metatype _elemTy, modelica_metatype _inDims);
+#define boxptr_NFExpression_arrayFromList__impl omc_NFExpression_arrayFromList__impl
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_arrayFromList__impl,2,0) {(void*) boxptr_NFExpression_arrayFromList__impl,0}};
+#define boxvar_NFExpression_arrayFromList__impl MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_arrayFromList__impl)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_arrayFromList(threadData_t *threadData, modelica_metatype _inExps, modelica_metatype _elemTy, modelica_metatype _inDims);
+#define boxptr_NFExpression_arrayFromList omc_NFExpression_arrayFromList
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_arrayFromList,2,0) {(void*) boxptr_NFExpression_arrayFromList,0}};
+#define boxvar_NFExpression_arrayFromList MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_arrayFromList)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_containsIterator(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _iterator);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_containsIterator(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _iterator);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_containsIterator,2,0) {(void*) boxptr_NFExpression_containsIterator,0}};
+#define boxvar_NFExpression_containsIterator MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_containsIterator)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_replaceIterator2(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _iterator, modelica_metatype _iteratorValue);
+#define boxptr_NFExpression_replaceIterator2 omc_NFExpression_replaceIterator2
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_replaceIterator2,2,0) {(void*) boxptr_NFExpression_replaceIterator2,0}};
+#define boxvar_NFExpression_replaceIterator2 MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_replaceIterator2)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_replaceIterator(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype _iterator, modelica_metatype _iteratorValue);
+#define boxptr_NFExpression_replaceIterator omc_NFExpression_replaceIterator
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_replaceIterator,2,0) {(void*) boxptr_NFExpression_replaceIterator,0}};
+#define boxvar_NFExpression_replaceIterator MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_replaceIterator)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeSubscriptedExp(threadData_t *threadData, modelica_metatype _subscripts, modelica_metatype _exp, modelica_boolean _backend);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_makeSubscriptedExp(threadData_t *threadData, modelica_metatype _subscripts, modelica_metatype _exp, modelica_metatype _backend);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeSubscriptedExp,2,0) {(void*) boxptr_NFExpression_makeSubscriptedExp,0}};
+#define boxvar_NFExpression_makeSubscriptedExp MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeSubscriptedExp)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applySubscriptIf(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _exp, modelica_metatype _restSubscripts, modelica_boolean _applyToScope);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_applySubscriptIf(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _exp, modelica_metatype _restSubscripts, modelica_metatype _applyToScope);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptIf,2,0) {(void*) boxptr_NFExpression_applySubscriptIf,0}};
+#define boxvar_NFExpression_applySubscriptIf MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptIf)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applyIndexSubscriptArrayConstructor(threadData_t *threadData, modelica_metatype _call, modelica_metatype _index);
+#define boxptr_NFExpression_applyIndexSubscriptArrayConstructor omc_NFExpression_applyIndexSubscriptArrayConstructor
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyIndexSubscriptArrayConstructor,2,0) {(void*) boxptr_NFExpression_applyIndexSubscriptArrayConstructor,0}};
+#define boxvar_NFExpression_applyIndexSubscriptArrayConstructor MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyIndexSubscriptArrayConstructor)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applySubscriptArrayConstructor(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _call, modelica_metatype _restSubscripts);
+#define boxptr_NFExpression_applySubscriptArrayConstructor omc_NFExpression_applySubscriptArrayConstructor
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptArrayConstructor,2,0) {(void*) boxptr_NFExpression_applySubscriptArrayConstructor,0}};
+#define boxvar_NFExpression_applySubscriptArrayConstructor MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptArrayConstructor)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applySubscriptCall(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _exp, modelica_metatype _restSubscripts, modelica_boolean _applyToScope);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_applySubscriptCall(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _exp, modelica_metatype _restSubscripts, modelica_metatype _applyToScope);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptCall,2,0) {(void*) boxptr_NFExpression_applySubscriptCall,0}};
+#define boxvar_NFExpression_applySubscriptCall MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptCall)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applyIndexSubscriptRange2(threadData_t *threadData, modelica_metatype _startExp, modelica_metatype _stepExp, modelica_metatype _stopExp, modelica_integer _index);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_applyIndexSubscriptRange2(threadData_t *threadData, modelica_metatype _startExp, modelica_metatype _stepExp, modelica_metatype _stopExp, modelica_metatype _index);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyIndexSubscriptRange2,2,0) {(void*) boxptr_NFExpression_applyIndexSubscriptRange2,0}};
+#define boxvar_NFExpression_applyIndexSubscriptRange2 MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyIndexSubscriptRange2)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applyIndexSubscriptRange(threadData_t *threadData, modelica_metatype _rangeExp, modelica_metatype _index);
+#define boxptr_NFExpression_applyIndexSubscriptRange omc_NFExpression_applyIndexSubscriptRange
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyIndexSubscriptRange,2,0) {(void*) boxptr_NFExpression_applyIndexSubscriptRange,0}};
+#define boxvar_NFExpression_applyIndexSubscriptRange MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyIndexSubscriptRange)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applySubscriptRange(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _exp);
+#define boxptr_NFExpression_applySubscriptRange omc_NFExpression_applySubscriptRange
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptRange,2,0) {(void*) boxptr_NFExpression_applySubscriptRange,0}};
+#define boxvar_NFExpression_applySubscriptRange MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptRange)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applyIndexExpArray(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _index, modelica_metatype _restSubscripts);
+#define boxptr_NFExpression_applyIndexExpArray omc_NFExpression_applyIndexExpArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyIndexExpArray,2,0) {(void*) boxptr_NFExpression_applyIndexExpArray,0}};
+#define boxvar_NFExpression_applyIndexExpArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyIndexExpArray)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applyIndexSubscriptArray(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _index, modelica_metatype _restSubscripts);
+#define boxptr_NFExpression_applyIndexSubscriptArray omc_NFExpression_applyIndexSubscriptArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyIndexSubscriptArray,2,0) {(void*) boxptr_NFExpression_applyIndexSubscriptArray,0}};
+#define boxvar_NFExpression_applyIndexSubscriptArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyIndexSubscriptArray)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_typeSubscriptedArray(threadData_t *threadData, modelica_metatype _elements, modelica_metatype _subscripts, modelica_metatype __omcQ_24in_5Fty, modelica_boolean __omcQ_24in_5Fliteral, modelica_boolean *out_literal);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_typeSubscriptedArray(threadData_t *threadData, modelica_metatype _elements, modelica_metatype _subscripts, modelica_metatype __omcQ_24in_5Fty, modelica_metatype __omcQ_24in_5Fliteral, modelica_metatype *out_literal);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_typeSubscriptedArray,2,0) {(void*) boxptr_NFExpression_typeSubscriptedArray,0}};
+#define boxvar_NFExpression_typeSubscriptedArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_typeSubscriptedArray)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applySubscriptArray(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _exp, modelica_metatype _restSubscripts, modelica_boolean _applyToScope);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_applySubscriptArray(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _exp, modelica_metatype _restSubscripts, modelica_metatype _applyToScope);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptArray,2,0) {(void*) boxptr_NFExpression_applySubscriptArray,0}};
+#define boxvar_NFExpression_applySubscriptArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptArray)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applyIndexSubscriptTypename(threadData_t *threadData, modelica_metatype _ty, modelica_metatype _index);
+#define boxptr_NFExpression_applyIndexSubscriptTypename omc_NFExpression_applyIndexSubscriptTypename
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyIndexSubscriptTypename,2,0) {(void*) boxptr_NFExpression_applyIndexSubscriptTypename,0}};
+#define boxvar_NFExpression_applyIndexSubscriptTypename MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyIndexSubscriptTypename)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applySubscriptTypename(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _ty);
+#define boxptr_NFExpression_applySubscriptTypename omc_NFExpression_applySubscriptTypename
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptTypename,2,0) {(void*) boxptr_NFExpression_applySubscriptTypename,0}};
+#define boxvar_NFExpression_applySubscriptTypename MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptTypename)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applySubscriptCref(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _cref, modelica_metatype _restSubscripts, modelica_boolean _applyToScope);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_applySubscriptCref(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _cref, modelica_metatype _restSubscripts, modelica_metatype _applyToScope);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptCref,2,0) {(void*) boxptr_NFExpression_applySubscriptCref,0}};
+#define boxvar_NFExpression_applySubscriptCref MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applySubscriptCref)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applySubscript(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _exp, modelica_metatype _restSubscripts, modelica_boolean _applyToScope);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_applySubscript(threadData_t *threadData, modelica_metatype _subscript, modelica_metatype _exp, modelica_metatype _restSubscripts, modelica_metatype _applyToScope);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applySubscript,2,0) {(void*) boxptr_NFExpression_applySubscript,0}};
+#define boxvar_NFExpression_applySubscript MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applySubscript)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applySubscripts(threadData_t *threadData, modelica_metatype _subscripts, modelica_metatype _exp, modelica_boolean _applyToScope);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_applySubscripts(threadData_t *threadData, modelica_metatype _subscripts, modelica_metatype _exp, modelica_metatype _applyToScope);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applySubscripts,2,0) {(void*) boxptr_NFExpression_applySubscripts,0}};
+#define boxvar_NFExpression_applySubscripts MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applySubscripts)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_rangeSizeExp(threadData_t *threadData, modelica_metatype _range);
+#define boxptr_NFExpression_rangeSizeExp omc_NFExpression_rangeSizeExp
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_rangeSizeExp,2,0) {(void*) boxptr_NFExpression_rangeSizeExp,0}};
+#define boxvar_NFExpression_rangeSizeExp MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_rangeSizeExp)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_rangeSize(threadData_t *threadData, modelica_metatype _range, modelica_boolean _resize);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_rangeSize(threadData_t *threadData, modelica_metatype _range, modelica_metatype _resize);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_rangeSize,2,0) {(void*) boxptr_NFExpression_rangeSize,0}};
+#define boxvar_NFExpression_rangeSize MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_rangeSize)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeTuple(threadData_t *threadData, modelica_metatype _expl);
+#define boxptr_NFExpression_makeTuple omc_NFExpression_makeTuple
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeTuple,2,0) {(void*) boxptr_NFExpression_makeTuple,0}};
+#define boxvar_NFExpression_makeTuple MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeTuple)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_getInteger(threadData_t *threadData, modelica_metatype _exp, modelica_boolean _resize);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_getInteger(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _resize);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_getInteger,2,0) {(void*) boxptr_NFExpression_getInteger,0}};
+#define boxvar_NFExpression_getInteger MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_getInteger)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_getIntegerRange(threadData_t *threadData, modelica_metatype _range, modelica_boolean _resize, modelica_integer *out_step, modelica_integer *out_stop);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_getIntegerRange(threadData_t *threadData, modelica_metatype _range, modelica_metatype _resize, modelica_metatype *out_step, modelica_metatype *out_stop);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_getIntegerRange,2,0) {(void*) boxptr_NFExpression_getIntegerRange,0}};
+#define boxvar_NFExpression_getIntegerRange MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_getIntegerRange)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeIntegerRange(threadData_t *threadData, modelica_integer _start, modelica_integer _step, modelica_integer _stop);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_makeIntegerRange(threadData_t *threadData, modelica_metatype _start, modelica_metatype _step, modelica_metatype _stop);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeIntegerRange,2,0) {(void*) boxptr_NFExpression_makeIntegerRange,0}};
+#define boxvar_NFExpression_makeIntegerRange MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeIntegerRange)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeRange(threadData_t *threadData, modelica_metatype _start, modelica_metatype _step, modelica_metatype _stop);
+#define boxptr_NFExpression_makeRange omc_NFExpression_makeRange
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeRange,2,0) {(void*) boxptr_NFExpression_makeRange,0}};
+#define boxvar_NFExpression_makeRange MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeRange)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeRecord(threadData_t *threadData, modelica_metatype _recordName, modelica_metatype _recordType, modelica_metatype _fields);
+#define boxptr_NFExpression_makeRecord omc_NFExpression_makeRecord
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeRecord,2,0) {(void*) boxptr_NFExpression_makeRecord,0}};
+#define boxvar_NFExpression_makeRecord MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeRecord)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeExpArray(threadData_t *threadData, modelica_metatype _elements, modelica_metatype _elementType, modelica_boolean _isLiteral);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_makeExpArray(threadData_t *threadData, modelica_metatype _elements, modelica_metatype _elementType, modelica_metatype _isLiteral);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeExpArray,2,0) {(void*) boxptr_NFExpression_makeExpArray,0}};
+#define boxvar_NFExpression_makeExpArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeExpArray)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeRealMatrix(threadData_t *threadData, modelica_metatype _values);
+#define boxptr_NFExpression_makeRealMatrix omc_NFExpression_makeRealMatrix
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeRealMatrix,2,0) {(void*) boxptr_NFExpression_makeRealMatrix,0}};
+#define boxvar_NFExpression_makeRealMatrix MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeRealMatrix)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeRealArray(threadData_t *threadData, modelica_metatype _values);
+#define boxptr_NFExpression_makeRealArray omc_NFExpression_makeRealArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeRealArray,2,0) {(void*) boxptr_NFExpression_makeRealArray,0}};
+#define boxvar_NFExpression_makeRealArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeRealArray)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeIntegerArray(threadData_t *threadData, modelica_metatype _values);
+#define boxptr_NFExpression_makeIntegerArray omc_NFExpression_makeIntegerArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeIntegerArray,2,0) {(void*) boxptr_NFExpression_makeIntegerArray,0}};
+#define boxvar_NFExpression_makeIntegerArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeIntegerArray)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeEmptyArray(threadData_t *threadData, modelica_metatype _ty);
+#define boxptr_NFExpression_makeEmptyArray omc_NFExpression_makeEmptyArray
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeEmptyArray,2,0) {(void*) boxptr_NFExpression_makeEmptyArray,0}};
+#define boxvar_NFExpression_makeEmptyArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeEmptyArray)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeArrayCheckLiteral(threadData_t *threadData, modelica_metatype _ty, modelica_metatype _expl);
+#define boxptr_NFExpression_makeArrayCheckLiteral omc_NFExpression_makeArrayCheckLiteral
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeArrayCheckLiteral,2,0) {(void*) boxptr_NFExpression_makeArrayCheckLiteral,0}};
+#define boxvar_NFExpression_makeArrayCheckLiteral MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeArrayCheckLiteral)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeArray(threadData_t *threadData, modelica_metatype _ty, modelica_metatype _expl, modelica_boolean _literal);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_makeArray(threadData_t *threadData, modelica_metatype _ty, modelica_metatype _expl, modelica_metatype _literal);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeArray,2,0) {(void*) boxptr_NFExpression_makeArray,0}};
+#define boxvar_NFExpression_makeArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeArray)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_booleanValue(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_booleanValue(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_booleanValue,2,0) {(void*) boxptr_NFExpression_booleanValue,0}};
+#define boxvar_NFExpression_booleanValue MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_booleanValue)
+
+
+DLLModelDirection
+modelica_string omc_NFExpression_stringValue(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_stringValue omc_NFExpression_stringValue
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_stringValue,2,0) {(void*) boxptr_NFExpression_stringValue,0}};
+#define boxvar_NFExpression_stringValue MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_stringValue)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeInteger(threadData_t *threadData, modelica_integer _value);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_makeInteger(threadData_t *threadData, modelica_metatype _value);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeInteger,2,0) {(void*) boxptr_NFExpression_makeInteger,0}};
+#define boxvar_NFExpression_makeInteger MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeInteger)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_integerValueOrDefault(threadData_t *threadData, modelica_metatype _exp, modelica_integer __omcQ_24in_5Fvalue);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_integerValueOrDefault(threadData_t *threadData, modelica_metatype _exp, modelica_metatype __omcQ_24in_5Fvalue);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_integerValueOrDefault,2,0) {(void*) boxptr_NFExpression_integerValueOrDefault,0}};
+#define boxvar_NFExpression_integerValueOrDefault MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_integerValueOrDefault)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_integerValue(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_integerValue(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_integerValue,2,0) {(void*) boxptr_NFExpression_integerValue,0}};
+#define boxvar_NFExpression_integerValue MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_integerValue)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_makeReal(threadData_t *threadData, modelica_real _value);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_makeReal(threadData_t *threadData, modelica_metatype _value);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_makeReal,2,0) {(void*) boxptr_NFExpression_makeReal,0}};
+#define boxvar_NFExpression_makeReal MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_makeReal)
+
+
+DLLModelDirection
+modelica_real omc_NFExpression_realValue(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_realValue(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_realValue,2,0) {(void*) boxptr_NFExpression_realValue,0}};
+#define boxvar_NFExpression_realValue MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_realValue)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_typeCastGeneric(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype _ty);
+#define boxptr_NFExpression_typeCastGeneric omc_NFExpression_typeCastGeneric
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_typeCastGeneric,2,0) {(void*) boxptr_NFExpression_typeCastGeneric,0}};
+#define boxvar_NFExpression_typeCastGeneric MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_typeCastGeneric)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_typeCast(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_metatype _ty);
+#define boxptr_NFExpression_typeCast omc_NFExpression_typeCast
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_typeCast,2,0) {(void*) boxptr_NFExpression_typeCast,0}};
+#define boxvar_NFExpression_typeCast MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_typeCast)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_typeCastOpt(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _ty);
+#define boxptr_NFExpression_typeCastOpt omc_NFExpression_typeCastOpt
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_typeCastOpt,2,0) {(void*) boxptr_NFExpression_typeCastOpt,0}};
+#define boxvar_NFExpression_typeCastOpt MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_typeCastOpt)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_applyToType(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fexp, modelica_fnptr _func);
+#define boxptr_NFExpression_applyToType omc_NFExpression_applyToType
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_applyToType,2,0) {(void*) boxptr_NFExpression_applyToType,0}};
+#define boxvar_NFExpression_applyToType MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_applyToType)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_setType(threadData_t *threadData, modelica_metatype _ty, modelica_metatype __omcQ_24in_5Fexp);
+#define boxptr_NFExpression_setType omc_NFExpression_setType
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_setType,2,0) {(void*) boxptr_NFExpression_setType,0}};
+#define boxvar_NFExpression_setType MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_setType)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_sizeZero(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_sizeZero(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_sizeZero,2,0) {(void*) boxptr_NFExpression_sizeZero,0}};
+#define boxvar_NFExpression_sizeZero MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_sizeZero)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_callOf(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_callOf omc_NFExpression_callOf
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_callOf,2,0) {(void*) boxptr_NFExpression_callOf,0}};
+#define boxvar_NFExpression_callOf MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_callOf)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_sizeOf(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_sizeOf(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_sizeOf,2,0) {(void*) boxptr_NFExpression_sizeOf,0}};
+#define boxvar_NFExpression_sizeOf MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_sizeOf)
+
+
+DLLModelDirection
+modelica_metatype omc_NFExpression_typeOf(threadData_t *threadData, modelica_metatype _exp);
+#define boxptr_NFExpression_typeOf omc_NFExpression_typeOf
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_typeOf,2,0) {(void*) boxptr_NFExpression_typeOf,0}};
+#define boxvar_NFExpression_typeOf MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_typeOf)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_compareList(threadData_t *threadData, modelica_metatype _expl1, modelica_metatype _expl2);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_compareList(threadData_t *threadData, modelica_metatype _expl1, modelica_metatype _expl2);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_compareList,2,0) {(void*) boxptr_NFExpression_compareList,0}};
+#define boxvar_NFExpression_compareList MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_compareList)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_compareOpt(threadData_t *threadData, modelica_metatype _expl1, modelica_metatype _expl2);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_compareOpt(threadData_t *threadData, modelica_metatype _expl1, modelica_metatype _expl2);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_compareOpt,2,0) {(void*) boxptr_NFExpression_compareOpt,0}};
+#define boxvar_NFExpression_compareOpt MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_compareOpt)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_compare(threadData_t *threadData, modelica_metatype _exp1, modelica_metatype _exp2);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_compare(threadData_t *threadData, modelica_metatype _exp1, modelica_metatype _exp2);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_compare,2,0) {(void*) boxptr_NFExpression_compare,0}};
+#define boxvar_NFExpression_compare MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_compare)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isEqual(threadData_t *threadData, modelica_metatype _exp1, modelica_metatype _exp2);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isEqual(threadData_t *threadData, modelica_metatype _exp1, modelica_metatype _exp2);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isEqual,2,0) {(void*) boxptr_NFExpression_isEqual,0}};
+#define boxvar_NFExpression_isEqual MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isEqual)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_hashContinue(threadData_t *threadData, modelica_metatype _exp, modelica_integer __omcQ_24in_5Fhash);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_hashContinue(threadData_t *threadData, modelica_metatype _exp, modelica_metatype __omcQ_24in_5Fhash);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_hashContinue,2,0) {(void*) boxptr_NFExpression_hashContinue,0}};
+#define boxvar_NFExpression_hashContinue MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_hashContinue)
+
+
+DLLModelDirection
+modelica_integer omc_NFExpression_hash(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_hash(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_hash,2,0) {(void*) boxptr_NFExpression_hash,0}};
+#define boxvar_NFExpression_hash MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_hash)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isTrivialCref(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isTrivialCref(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isTrivialCref,2,0) {(void*) boxptr_NFExpression_isTrivialCref,0}};
+#define boxvar_NFExpression_isTrivialCref MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isTrivialCref)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isFalse(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isFalse(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isFalse,2,0) {(void*) boxptr_NFExpression_isFalse,0}};
+#define boxvar_NFExpression_isFalse MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isFalse)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isAllTrue(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isAllTrue(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isAllTrue,2,0) {(void*) boxptr_NFExpression_isAllTrue,0}};
+#define boxvar_NFExpression_isAllTrue MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isAllTrue)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isTrue(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isTrue(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isTrue,2,0) {(void*) boxptr_NFExpression_isTrue,0}};
+#define boxvar_NFExpression_isTrue MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isTrue)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isConnectionCall(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isConnectionCall(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isConnectionCall,2,0) {(void*) boxptr_NFExpression_isConnectionCall,0}};
+#define boxvar_NFExpression_isConnectionCall MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isConnectionCall)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isCallNamed(threadData_t *threadData, modelica_metatype _exp, modelica_string _name);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isCallNamed(threadData_t *threadData, modelica_metatype _exp, modelica_metatype _name);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isCallNamed,2,0) {(void*) boxptr_NFExpression_isCallNamed,0}};
+#define boxvar_NFExpression_isCallNamed MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isCallNamed)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isExternalCall(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isExternalCall(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isExternalCall,2,0) {(void*) boxptr_NFExpression_isExternalCall,0}};
+#define boxvar_NFExpression_isExternalCall MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isExternalCall)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isImpureCall(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isImpureCall(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isImpureCall,2,0) {(void*) boxptr_NFExpression_isImpureCall,0}};
+#define boxvar_NFExpression_isImpureCall MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isImpureCall)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isCall(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isCall(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isCall,2,0) {(void*) boxptr_NFExpression_isCall,0}};
+#define boxvar_NFExpression_isCall MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isCall)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isWildCref(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isWildCref(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isWildCref,2,0) {(void*) boxptr_NFExpression_isWildCref,0}};
+#define boxvar_NFExpression_isWildCref MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isWildCref)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isFunctionInputCref(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isFunctionInputCref(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isFunctionInputCref,2,0) {(void*) boxptr_NFExpression_isFunctionInputCref,0}};
+#define boxvar_NFExpression_isFunctionInputCref MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isFunctionInputCref)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isCref(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isCref(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isCref,2,0) {(void*) boxptr_NFExpression_isCref,0}};
+#define boxvar_NFExpression_isCref MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isCref)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isVector(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isVector(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isVector,2,0) {(void*) boxptr_NFExpression_isVector,0}};
+#define boxvar_NFExpression_isVector MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isVector)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isEmptyArray(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isEmptyArray(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isEmptyArray,2,0) {(void*) boxptr_NFExpression_isEmptyArray,0}};
+#define boxvar_NFExpression_isEmptyArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isEmptyArray)
+
+
+DLLModelDirection
+modelica_boolean omc_NFExpression_isArray(threadData_t *threadData, modelica_metatype _exp);
+DLLModelDirection
+modelica_metatype boxptr_NFExpression_isArray(threadData_t *threadData, modelica_metatype _exp);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NFExpression_isArray,2,0) {(void*) boxptr_NFExpression_isArray,0}};
+#define boxvar_NFExpression_isArray MMC_REFSTRUCTLIT(boxvar_lit_NFExpression_isArray)
+
+#ifdef __cplusplus
+}
+#endif
+#endif

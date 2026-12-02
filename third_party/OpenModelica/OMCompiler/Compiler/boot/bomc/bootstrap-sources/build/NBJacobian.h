@@ -1,0 +1,197 @@
+#ifndef NBJacobian__H
+#define NBJacobian__H
+#include "meta/meta_modelica.h"
+#include "util/modelica.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <errno.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+extern struct record_description DAE_ComponentPrefix_NOCOMPPRE__desc;
+
+extern struct record_description DAE_ElementSource_SOURCE__desc;
+
+extern struct record_description ErrorTypes_Message_MESSAGE__desc;
+
+extern struct record_description ErrorTypes_MessageType_TRANSLATION__desc;
+
+extern struct record_description ErrorTypes_Severity_ERROR__desc;
+
+extern struct record_description Flags_ConfigFlag_CONFIG__FLAG__desc;
+
+extern struct record_description Flags_DebugFlag_DEBUG__FLAG__desc;
+
+extern struct record_description Flags_FlagData_BOOL__FLAG__desc;
+
+extern struct record_description Flags_FlagData_STRING__FLAG__desc;
+
+extern struct record_description Flags_FlagVisibility_EXTERNAL__desc;
+
+extern struct record_description Flags_ValidOptions_STRING__DESC__OPTION__desc;
+
+extern struct record_description NBDifferentiate_DifferentiationArguments_DIFFERENTIATION__ARGUMENTS__desc;
+
+extern struct record_description NBEquation_Iterator_EMPTY__desc;
+
+extern struct record_description NBPartition_Association_CONTINUOUS__desc;
+
+extern struct record_description NBSlice_SLICE__desc;
+
+extern struct record_description NBStrongComponent_ALGEBRAIC__LOOP__desc;
+
+extern struct record_description NBStrongComponent_MULTI__COMPONENT__desc;
+
+extern struct record_description NBStrongComponent_SINGLE__COMPONENT__desc;
+
+extern struct record_description NBStrongComponent_SLICED__COMPONENT__desc;
+
+extern struct record_description NBTearing_TEARING__SET__desc;
+
+extern struct record_description NBVariable_VarData_VAR__DATA__JAC__desc;
+
+extern struct record_description NBackendDAE_JACOBIAN__desc;
+
+extern struct record_description NFAttributes_ATTRIBUTES__desc;
+
+extern struct record_description NFBackendExtension_Annotations_ANNOTATIONS__desc;
+
+extern struct record_description NFBackendExtension_BackendInfo_BACKEND__INFO__desc;
+
+extern struct record_description NFBackendExtension_VariableAttributes_VAR__ATTR__REAL__desc;
+
+extern struct record_description NFBackendExtension_VariableKind_FRONTEND__DUMMY__desc;
+
+extern struct record_description NFBinding_UNBOUND__desc;
+
+extern struct record_description NFComponentRef_EMPTY__desc;
+
+extern struct record_description NFExpression_EMPTY__desc;
+
+extern struct record_description NFExpression_MULTARY__desc;
+
+extern struct record_description NFInstNode_InstNode_VAR__NODE__desc;
+
+extern struct record_description NFPrefixes_Replaceable_NOT__REPLACEABLE__desc;
+
+extern struct record_description NFStatement_ASSIGNMENT__desc;
+
+extern struct record_description NFType_ANY__desc;
+
+extern struct record_description NFType_REAL__desc;
+
+extern struct record_description NFVariable_VARIABLE__desc;
+
+extern struct record_description SCode_Comment_COMMENT__desc;
+
+extern struct record_description SourceInfo_SOURCEINFO__desc;
+
+
+#define boxptr_NBJacobian_algorithmToSSA omc_NBJacobian_algorithmToSSA
+
+
+#define boxptr_NBJacobian_diffMapToString omc_NBJacobian_diffMapToString
+
+
+#define boxptr_NBJacobian_collectAdjointVarSlices omc_NBJacobian_collectAdjointVarSlices
+
+
+#define boxptr_NBJacobian_populateDiffMap omc_NBJacobian_populateDiffMap
+
+
+#define boxptr_NBJacobian_getBaseTmpVarCandidates omc_NBJacobian_getBaseTmpVarCandidates
+
+
+#define boxptr_NBJacobian_addEntryToLPAMap omc_NBJacobian_addEntryToLPAMap
+
+
+#define boxptr_NBJacobian_buildAdjointRhs omc_NBJacobian_buildAdjointRhs
+
+
+#define boxptr_NBJacobian_partialSliceSeedCandidates omc_NBJacobian_partialSliceSeedCandidates
+
+
+#define boxptr_NBJacobian_partJacobianDynamicOptimization omc_NBJacobian_partJacobianDynamicOptimization
+
+
+#define boxptr_NBJacobian_getR0PartialCandidates omc_NBJacobian_getR0PartialCandidates
+
+
+#define boxptr_NBJacobian_getMrfPartialCandidates omc_NBJacobian_getMrfPartialCandidates
+
+
+#define boxptr_NBJacobian_getLfgPartialCandidates omc_NBJacobian_getLfgPartialCandidates
+
+
+#define boxptr_NBJacobian_getSeedCandidatesDynamicOptimization omc_NBJacobian_getSeedCandidatesDynamicOptimization
+
+
+#define boxptr_NBJacobian_getOptimizableVars omc_NBJacobian_getOptimizableVars
+
+
+DLLModelDirection
+modelica_string omc_NBJacobian_jacobianTypeString(threadData_t *threadData, modelica_integer _jacType);
+DLLModelDirection
+modelica_metatype boxptr_NBJacobian_jacobianTypeString(threadData_t *threadData, modelica_metatype _jacType);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBJacobian_jacobianTypeString,2,0) {(void*) boxptr_NBJacobian_jacobianTypeString,0}};
+#define boxvar_NBJacobian_jacobianTypeString MMC_REFSTRUCTLIT(boxvar_lit_NBJacobian_jacobianTypeString)
+
+
+DLLModelDirection
+modelica_string omc_NBJacobian_toString(threadData_t *threadData, modelica_metatype _jacobian, modelica_string __omcQ_24in_5Fstr);
+#define boxptr_NBJacobian_toString omc_NBJacobian_toString
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBJacobian_toString,2,0) {(void*) boxptr_NBJacobian_toString,0}};
+#define boxvar_NBJacobian_toString MMC_REFSTRUCTLIT(boxvar_lit_NBJacobian_toString)
+
+
+DLLModelDirection
+modelica_fnptr omc_NBJacobian_getModule(threadData_t *threadData);
+#define boxptr_NBJacobian_getModule omc_NBJacobian_getModule
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBJacobian_getModule,2,0) {(void*) boxptr_NBJacobian_getModule,0}};
+#define boxvar_NBJacobian_getModule MMC_REFSTRUCTLIT(boxvar_lit_NBJacobian_getModule)
+
+
+DLLModelDirection
+modelica_metatype omc_NBJacobian_combine(threadData_t *threadData, modelica_metatype _jacobians, modelica_string _name);
+#define boxptr_NBJacobian_combine omc_NBJacobian_combine
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBJacobian_combine,2,0) {(void*) boxptr_NBJacobian_combine,0}};
+#define boxvar_NBJacobian_combine MMC_REFSTRUCTLIT(boxvar_lit_NBJacobian_combine)
+
+
+DLLModelDirection
+modelica_metatype omc_NBJacobian_nonlinear(threadData_t *threadData, modelica_metatype _seedCandidates, modelica_metatype _partialCandidates, modelica_metatype _equations, modelica_metatype _comps, modelica_metatype _full, modelica_metatype _funcMap, modelica_string _name, modelica_boolean _staticAsContinuous);
+DLLModelDirection
+modelica_metatype boxptr_NBJacobian_nonlinear(threadData_t *threadData, modelica_metatype _seedCandidates, modelica_metatype _partialCandidates, modelica_metatype _equations, modelica_metatype _comps, modelica_metatype _full, modelica_metatype _funcMap, modelica_metatype _name, modelica_metatype _staticAsContinuous);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBJacobian_nonlinear,2,0) {(void*) boxptr_NBJacobian_nonlinear,0}};
+#define boxvar_NBJacobian_nonlinear MMC_REFSTRUCTLIT(boxvar_lit_NBJacobian_nonlinear)
+
+
+DLLModelDirection
+modelica_metatype omc_NBJacobian_applyToPartitions(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fpartitions, modelica_metatype __omcQ_24in_5FfuncMap, modelica_metatype _knowns, modelica_string _name, modelica_fnptr _func, modelica_boolean _simJacobian, modelica_metatype *out_funcMap);
+DLLModelDirection
+modelica_metatype boxptr_NBJacobian_applyToPartitions(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fpartitions, modelica_metatype __omcQ_24in_5FfuncMap, modelica_metatype _knowns, modelica_metatype _name, modelica_fnptr _func, modelica_metatype _simJacobian, modelica_metatype *out_funcMap);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBJacobian_applyToPartitions,2,0) {(void*) boxptr_NBJacobian_applyToPartitions,0}};
+#define boxvar_NBJacobian_applyToPartitions MMC_REFSTRUCTLIT(boxvar_lit_NBJacobian_applyToPartitions)
+
+
+DLLModelDirection
+modelica_metatype omc_NBJacobian_main(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fbdae, modelica_integer _kind);
+DLLModelDirection
+modelica_metatype boxptr_NBJacobian_main(threadData_t *threadData, modelica_metatype __omcQ_24in_5Fbdae, modelica_metatype _kind);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBJacobian_main,2,0) {(void*) boxptr_NBJacobian_main,0}};
+#define boxvar_NBJacobian_main MMC_REFSTRUCTLIT(boxvar_lit_NBJacobian_main)
+
+
+DLLModelDirection
+modelica_boolean omc_NBJacobian_isDynamic(threadData_t *threadData, modelica_integer _jacType);
+DLLModelDirection
+modelica_metatype boxptr_NBJacobian_isDynamic(threadData_t *threadData, modelica_metatype _jacType);
+static const MMC_DEFSTRUCTLIT(boxvar_lit_NBJacobian_isDynamic,2,0) {(void*) boxptr_NBJacobian_isDynamic,0}};
+#define boxvar_NBJacobian_isDynamic MMC_REFSTRUCTLIT(boxvar_lit_NBJacobian_isDynamic)
+
+#ifdef __cplusplus
+}
+#endif
+#endif
